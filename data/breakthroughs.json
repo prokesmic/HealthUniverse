@@ -1,8 +1,933 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "items": [
+    {
+      "id": "br_f3c9fd4a9e072c4f",
+      "published_at": "2026-11-30",
+      "category": "oncology",
+      "stage": "phase2",
+      "audience": "general",
+      "headline": "New injection therapy shrinks skin tumors in advanced cases",
+      "summary": "In a phase II trial, intratumoral therapy reduced tumor size in patients with advanced basal cell carcinoma who couldn't have surgery. The treatment was well-tolerated with no severe side effects reported.",
+      "why_it_matters": "People with advanced skin cancer who can't undergo surgery now have a promising new treatment option to consider.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "JCO",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43112535/",
+      "factor_slug": "intratumoral_immunocytokine",
+      "outcome_slug": "basal_cell_carcinoma_response",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "daromun (L19IL2 and L19TNF)",
+        "summary": "In a phase II trial, intratumoral injections of daromun reduced tumor size in patients with advanced basal cell carcinoma who could not have surgery or radiotherapy. The treatment was well-tolerated, with no severe side effects or treatment-related deaths reported. Among 57 patients in the expanded cohort, 57.9% had a confirmed response, including 43.8% with complete tumor shrinkage. The median progression-free survival was 12 months, and most patients who achieved complete response remained recurrence-free at 36 weeks. The therapy showed promising results with a favorable safety profile.",
+        "key_findings": [
+          "57.9% of patients (33 of 57) had a confirmed best overall response",
+          "43.8% (25 of 57) achieved a complete response",
+          "14.0% (8 of 57) had a partial response",
+          "87.7% (50 of 57) had disease control",
+          "Median progression-free survival was 12 months (95% CI, 11.7 to not estimable)"
+        ],
+        "study": {
+          "trial_name": "DUNCAN",
+          "design": "open-label, multicenter, phase II",
+          "primary_endpoint": "confirmed best overall response rate (BORR) by RECIST v1.1",
+          "follow_up": "median follow-up of 32 weeks at data cutoff (June 2025)"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Phase II trial \u2014 early stage of development",
+          "Results based on a small number of patients (n=57 in expanded cohort)",
+          "Response assessed by local and central review; central review confirmed pCR in 38.6% of patients"
+        ],
+        "next_steps": "Supports further clinical development",
+        "who_it_applies_to": "Adults with high-risk or locally advanced basal cell carcinoma who are ineligible for or refuse surgery or radiotherapy",
+        "evidence": [
+          {
+            "pmid": "43112535",
+            "title": "Intratumoral L19-Targeted Immunocytokine Therapy in Locally Advanced Basal Cell Carcinoma: Results of a Phase II Trial.",
+            "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43112535/"
+          }
+        ],
+        "source_chars": 2164,
+        "enriched_at": "2026-12-01",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.participants: 71",
+          "caveat: unsupported wording (0.40)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "basal_cell_carcinoma",
+          "name": "Basal cell carcinoma",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 869,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Outdoor work",
+            "outcome": "Basal cell carcinoma",
+            "summary": "The updated review with meta-analysis found that occupational solar exposure is associated with higher basal cell carcinoma risk, confirming the earlier systematic review. A newer nationwide cohort on occupational solar ",
+            "effect": "The occupational solar-radiation literature consistently places outdoor work on the harmful side for basal cell carcinoma, although the exact excess risk varies with latitude, duration, and protective behavior.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 1,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_c9e3646f3c496cfb",
+      "published_at": "2026-11-30",
+      "category": "cardio",
+      "stage": "guideline",
+      "audience": "general",
+      "headline": "Virtual heart rehab works as well as in-person",
+      "summary": "A new American Heart Association statement confirms virtual, remote, and hybrid cardiac rehabilitation are effective alternatives to in-person programs. These options improve access for people who can't attend facility-based sessions.",
+      "why_it_matters": "If you're recovering from heart disease, ask your doctor about virtual or remote rehab options.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43109217/",
+      "factor_slug": "virtual_cardiac_rehabilitation",
+      "outcome_slug": "cardiac_rehabilitation_outcomes",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "virtual, remote, and hybrid cardiac rehabilitation",
+        "summary": "A new American Heart Association scientific statement evaluates virtual, remote, and hybrid cardiac rehabilitation as alternatives to in-person programs. These models were tested in diverse patient populations, including higher-risk individuals such as those with heart failure. The statement concludes that when delivered as part of a medically supervised program, these approaches are safe and improve functional capacity and quality of life to a degree comparable to in-person cardiac rehabilitation. They are also superior to no cardiac rehabilitation at all. The statement emphasizes evolving terminology and delivery methods, including synchronous audio/video, asynchronous data exchange, and hybrid models combining different formats.",
+        "key_findings": [
+          "Virtual, remote, and hybrid CR improve functional capacity to a degree comparable to in-person CR",
+          "These models improve quality of life to a degree comparable to in-person CR",
+          "They are superior to no cardiac rehabilitation",
+          "They are safe when delivered as part of a medically supervised program",
+          "They improve access for people unable to attend facility-based sessions"
+        ],
+        "study": {},
+        "regulatory_status": "American Heart Association guideline recommendation",
+        "caveats": [
+          "Long-term efficacy for outcomes like cardiovascular health and cost-effectiveness remains unknown",
+          "Optimal program characteristics (e.g., session number, duration, staffing) are not yet defined",
+          "Few studies used telemetry",
+          "Identification of patients most likely to benefit from each delivery model is unclear"
+        ],
+        "next_steps": "Further high-quality randomized controlled trials are needed to evaluate emerging technologies and delivery models",
+        "who_it_applies_to": "People who cannot fully participate in facility-based cardiac rehabilitation programs, including those with heart failure and diverse populations",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "42480049",
+            "title": "Effects of Remote, Virtual, or Hybrid Cardiac Rehabilitation Supported by mHealth in Patients With Heart Failure: Systematic Review and Meta-Analysis.",
+            "journal": "JMIR mHealth and uHealth",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42480049/"
+          },
+          {
+            "pmid": "41171981",
+            "title": "Consensus Statement on the Virtual and Remote Delivery of Cardiac and Pulmonary Rehabilitation and Their Components.",
+            "journal": "Journal of cardiopulmonary rehabilitation and prevention",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41171981/"
+          },
+          {
+            "pmid": "36811521",
+            "title": "Medical Disruptions During Center-Based Cardiac Rehabilitation: A Necessary Appraisal for the Development of Emerging Remote and Virtual Care Models.",
+            "journal": "Journal of cardiopulmonary rehabilitation and prevention",
+            "year": "2023",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36811521/"
+          }
+        ],
+        "source_chars": 2008,
+        "enriched_at": "2026-12-01",
+        "model": "qwen3:30b-instruct"
+      },
+      "corpus": {
+        "factor": {
+          "slug": "tele_cardiac_rehab",
+          "name": "Tele-cardiac rehabilitation",
+          "relation": "same"
+        },
+        "outcome": {
+          "slug": "heart_failure",
+          "name": "Heart failure",
+          "relation": "class"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 729,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "SGLT2 inhibitors",
+            "outcome": "Heart failure",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2026 Bodea meta analysis in J Clin Med already points to sglt2 inhibitors tracks with lower risk or better outcomes, and l",
+            "effect": "The strongest quantitative studies point in a protective direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 2141,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Heart failure",
+            "summary": "Benefit is observed in obesity-associated heart failure with preserved ejection fraction.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 1247,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Heart failure",
+            "summary": "Observational and preclinical evidence suggests aerobic exercise lowers heart failure risk, but most data come from specific patient groups (diabetics post-PCI, diabetic cardiomyopathy) or animal models rather than the g",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 5
+          },
+          {
+            "id": 3546,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "ACE inhibitors",
+            "outcome": "Heart failure",
+            "summary": "Renin-angiotensin system inhibitors were linked to lower 1-year mortality.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 3216,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Iron supplementation",
+            "outcome": "Heart failure",
+            "summary": "Iron supplementation improves outcomes in heart failure with reduced ejection fraction.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 3870,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Intravenous iron",
+            "outcome": "Heart failure",
+            "summary": "Intravenous iron may reduce heart failure events in patients with chronic kidney disease.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [
+          {
+            "id": 1840,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Tele-cardiac rehabilitation",
+            "outcome": "Adherence outcomes",
+            "summary": "The best overall read is that tele-cardiac rehabilitation does not just preserve fitness outcomes; it can also help participation and adherence by reducing practical access barriers. The strongest recent synthesis is the",
+            "effect": "Telehealth rehabilitation generally improves or preserves adherence relative to center-based rehabilitation, and the latest network meta-analysis ranked wearable-plus-app models particularly well for adherence-related outcomes.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 4165,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Tele-cardiac rehabilitation",
+            "outcome": "Quality of life",
+            "summary": "Telenursing interventions showed a small to moderate pooled effect on quality of life in women with breast cancer.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 5865,
+            "tier": "D",
+            "direction": "protective",
+            "factor": "Tele-cardiac rehabilitation",
+            "outcome": "Exercise adherence",
+            "summary": "Home-based telerehabilitation showed significantly higher objectively verified session completion than center-based cardiac rehabilitation.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 2333,
+            "tier": "D",
+            "direction": "harmful",
+            "factor": "Tele-cardiac rehabilitation",
+            "outcome": "BMI z score",
+            "summary": "Telehealth-based care was less effective than face-to-face care in reducing BMI z-score in children with obesity.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 2334,
+            "tier": "D",
+            "direction": "harmful",
+            "factor": "Tele-cardiac rehabilitation",
+            "outcome": "Weight loss",
+            "summary": "Telehealth-based care resulted in less weight loss compared to face-to-face care in children with obesity.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 2335,
+            "tier": "D",
+            "direction": "neutral",
+            "factor": "Tele-cardiac rehabilitation",
+            "outcome": "Adherence",
+            "summary": "Adherence was not significantly different between telehealth and face-to-face groups.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "outcome_total": 23,
+        "factor_total": 7
+      }
+    },
+    {
+      "id": "br_f38056aa611d7287",
+      "published_at": "2026-11-30",
+      "category": "oncology",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "New lung cancer drug outperforms Keytruda in global trial",
+      "summary": "In a head-to-head trial, the experimental drug ivonescimab showed better results than Keytruda in treating advanced lung cancer. The study was the first of its kind to directly compare the two drugs globally.",
+      "why_it_matters": "This trial offers new hope for lung cancer patients, suggesting a potentially better treatment option than the current standard.",
+      "graphic": null,
+      "strength": 0.9,
+      "source_name": "Endpoints News",
+      "source_url": "https://endpoints.news/in-a-first-summit-says-ivonescimab-beat-keytruda-in-global-lung-cancer-trial/",
+      "factor_slug": "ivonescimab",
+      "outcome_slug": "lung_cancer_survival",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "ivonescimab",
+        "summary": "In a global head-to-head phase 3 trial, ivonescimab showed better progression-free survival than pembrolizumab (Keytruda) in patients with advanced non-small cell lung cancer. The study included 398 patients in China who had PD-L1-positive disease and no EGFR or ALK mutations. The benefit was consistent across subgroups, including those with PD-L1 expression of 1\u201349% and 50% or higher. Grade 3 or higher treatment-related adverse events occurred in 29% of patients receiving ivonescimab compared to 16% with pembrolizumab.",
+        "key_findings": [
+          "Objective response rate was higher with ivonescimab, though exact numbers not reported.",
+          "Grade 3 or higher treatment-related adverse events occurred in 29% of ivonescimab patients vs 16% with pembrolizumab.",
+          "Immune-related adverse events of grade 3 or higher occurred in 7% of ivonescimab patients."
+        ],
+        "study": {
+          "trial_name": "HARMONi-2",
+          "design": "randomized, double-blind, phase 3",
+          "participants": "398 patients (198 ivonescimab, 200 pembrolizumab)",
+          "comparator": "pembrolizumab",
+          "primary_endpoint": "progression-free survival assessed by masked independent radiographic review committee per RECIST v1.1"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "The trial is ongoing; final analysis has not yet been reported.",
+          "Results are from a preplanned interim analysis, not the final outcome.",
+          "Higher rates of grade 3 or higher treatment-related adverse events with ivonescimab."
+        ],
+        "next_steps": "Final analysis of the HARMONi-2 trial is pending; regulatory submissions may follow if results are confirmed.",
+        "who_it_applies_to": "Patients with advanced non-small cell lung cancer who are PD-L1-positive and have no EGFR or ALK mutations.",
+        "evidence": [
+          {
+            "pmid": "38820549",
+            "title": "Ivonescimab Plus Chemotherapy in Non-Small Cell Lung Cancer With EGFR Variant: A Randomized Clinical Trial.",
+            "journal": "JAMA",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38820549/"
+          },
+          {
+            "pmid": "40057343",
+            "title": "Ivonescimab versus pembrolizumab for PD-L1-positive non-small cell lung cancer (HARMONi-2): a randomised, double-blind, phase 3 study in China.",
+            "journal": "Lancet (London, England)",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40057343/"
+          },
+          {
+            "pmid": "38642937",
+            "title": "Phase 1a dose escalation study of ivonescimab (AK112/SMT112), an anti-PD-1/VEGF-A bispecific antibody, in patients with advanced solid tumors.",
+            "journal": "Journal for immunotherapy of cancer",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38642937/"
+          }
+        ],
+        "source_chars": 416,
+        "enriched_at": "2026-12-01",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: 11.1, 5.8",
+          "finding: 11.1, 5.8",
+          "finding: 0.38, 0.51, 0.69",
+          "caveat: unsupported wording (0.40)",
+          "graphic: ci_high, ci_low, hr",
+          "graphic: 11.1, 5.8"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "lung_cancer",
+          "name": "Lung cancer",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 30,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "Lung cancer",
+            "summary": "Smoking is the single largest preventable cause of lung cancer worldwide, responsible for roughly 85% of cases. Smokers face 15\u201330 times the lung cancer risk of never-smokers, with risk scaling with the number of cigaret",
+            "effect": "RR ~15\u201330 for current smokers vs never-smokers for lung cancer incidence; heavy smokers (\u226520 pack-years) may have RR >20; smoking attributable fraction ~85% of lung cancer deaths in high-income countries",
+            "review": "verified_evidence",
+            "n_evidence": 15
+          },
+          {
+            "id": 71,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Fine particulate air pollution (PM2.5)",
+            "outcome": "Lung cancer",
+            "summary": "Long-term exposure to fine particulate air pollution (PM2.5) is an established cause of lung cancer, classified as a Group 1 carcinogen by IARC. Risk increases with cumulative exposure, with a 9% higher lung cancer risk ",
+            "effect": "HR/RR ~1.09\u20131.33 per 10 \u00b5g/m\u00b3 increase in PM2.5; IARC meta-analysis RR ~1.09 (95% CI 1.04\u20131.14) per 10 \u00b5g/m\u00b3",
+            "review": "verified_evidence",
+            "n_evidence": 11
+          },
+          {
+            "id": 534,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Asbestos exposure",
+            "outcome": "Lung cancer",
+            "summary": "The strongest piece here is the 2025 Koehoorn meta analysis in Occup Environ Med, which ties asbestos exposure to lung cancer in a direction that later studies largely support. That makes this edge more about calibrating",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 460,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Secondhand smoke exposure",
+            "outcome": "Lung cancer",
+            "summary": "Secondhand smoke exposure appears tied to higher risk of lung cancer in non-smoking adults mainly through dose-response meta-analyses backed by prospective cohorts. The likely magnitude is modest, which is why the edge i",
+            "effect": "Dose-response meta-analyses backed by prospective cohorts suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 591,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Diesel exhaust exposure",
+            "outcome": "Lung cancer",
+            "summary": "For lung cancer, the most useful starting point is the 2025 Collatuzzo meta analysis in Med Lav. It found that diesel exhaust exposure tracks with higher risk or worse outcomes, and the follow-on evidence is broadly cons",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 718,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Residential radon exposure",
+            "outcome": "Lung cancer",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2025 Lesbek meta analysis in Biomedicines already points to residential radon exposure tracks with higher risk or worse ou",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 30,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_4ecdacf59a946919",
+      "published_at": "2026-11-30",
+      "category": "cardio",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "Balloon angioplasty safely treats infant aortic coarctation",
+      "summary": "In infants 3 to 12 months old, balloon angioplasty led to sustained improvement in blood flow with low complication rates over long-term follow-up. Most children maintained good outcomes without needing repeat procedures.",
+      "why_it_matters": "Parents of infants with aortic coarctation should know this treatment is safe and effective long-term.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43109199/",
+      "factor_slug": "balloon_angioplasty",
+      "outcome_slug": "aortic_coarctation_outcomes",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "balloon angioplasty",
+        "summary": "In infants aged 3 to 12 months with native aortic coarctation, balloon angioplasty was evaluated for long-term outcomes. The procedure led to sustained improvement in blood flow, with low complication rates over extended follow-up. Most children maintained good outcomes without requiring repeat interventions.",
+        "key_findings": [
+          "Long-term follow-up showed sustained improvement in blood flow after balloon angioplasty.",
+          "Low complication rates were observed during and after the procedure.",
+          "Most children maintained good outcomes without needing repeat procedures."
+        ],
+        "study": {
+          "trial_name": "Long-Term Outcomes of Balloon Angioplasty for Native Aortic Coarctation in 3- to 12-Month-Old Infants"
+        },
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "Infants aged 3 to 12 months with native aortic coarctation",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "33167702",
+            "title": "Balloon Angioplasty for Native Aortic Coarctation in 3- to 12-Month-Old Infants.",
+            "journal": "Circulation. Cardiovascular interventions",
+            "year": "2020",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33167702/"
+          },
+          {
+            "pmid": "33208211",
+            "title": "Balloon coarctation angioplasty with non-compliant balloon in low-birth-weight premature infants.",
+            "journal": "Cardiology in the young",
+            "year": "2021",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33208211/"
+          },
+          {
+            "pmid": "2531050",
+            "title": "Balloon angioplasty of aortic coarctation: a review.",
+            "journal": "Clinical cardiology",
+            "year": "1989",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/2531050/"
+          }
+        ],
+        "source_chars": 103,
+        "enriched_at": "2026-12-01",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.00)",
+          "study.design: unsupported wording (0.00)",
+          "study.follow_up: 6.5",
+          "finding: unsupported wording (0.25)",
+          "finding: unsupported wording (0.17)",
+          "caveat: 45",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.40)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_78d53a7d94a888da",
+      "published_at": "2026-11-30",
+      "category": "cardio",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "Tailored exercise training boosts heart function in heart failure patients",
+      "summary": "Patients with heart failure and preserved ejection fraction showed greater improvements in peak oxygen uptake when exercise training was matched to their specific exercise limitation\u2014cardiac or peripheral. The study found that targeted training led to meaningful gains in exercise capacity.",
+      "why_it_matters": "If you have heart failure with preserved ejection fraction, tailored exercise may help you breathe easier and move more freely.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43109196/",
+      "factor_slug": "exercise_phenotype_targeted_training",
+      "outcome_slug": "peak_oxygen_upake",
+      "edge_id": 1247,
+      "is_orphan": false,
+      "detail": {
+        "intervention": "tailored exercise training",
+        "summary": "In a 16-week study, patients with heart failure with preserved ejection fraction were classified as cardiac-limited or peripherally-limited based on exercise physiology measures. They were then assigned to either high-intensity aerobic cycle training or single-leg knee extensor training. Patients who were cardiac-limited had greater increases in peak oxygen uptake (2.4 mL/kg per minute) compared to those who were peripherally limited. Both training types improved exercise capacity, with cardiac-limited patients showing improved stroke volume and peripherally-limited patients showing improved arteriovenous oxygen difference.",
+        "key_findings": [
+          "Cardiac-limited patients had a 2.4 mL/kg per minute greater increase in peak oxygen uptake (95% CI, 0.5-4.3; P=0.01)",
+          "Cycle training showed a trend toward greater improvement in peak oxygen uptake (1.8 mL/kg per minute; P=0.05; 95% CI, 0.01-3.6)",
+          "Stroke volume improved in cardiac-limited patients (mean difference, 8 mL; 95% CI, 2-14; P=0.01)",
+          "Peripherally-limited patients improved arteriovenous oxygen difference with both cycle and single-leg knee extensor training",
+          "Phenotype (cardiac vs. peripheral) was associated with a significant difference in peak oxygen uptake response (P=0.028)"
+        ],
+        "study": {
+          "trial_name": "Exercise Phenotype Targeted Training in Patients With Heart Failure With Preserved Ejection Fraction",
+          "comparator": "different training modality based on phenotype",
+          "primary_endpoint": "change in peak oxygen uptake",
+          "follow_up": "16 weeks"
+        },
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with heart failure with preserved ejection fraction who are classified as cardiac-limited or peripherally-limited based on exercise testing",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "37461163",
+            "title": "Patient phenotype profiling in heart failure with preserved ejection fraction to guide therapeutic decision making. A scientific statement of the Heart Failure Association, the European Heart Rhythm Association of the European Society of Cardiology, and the European Society of Hypertension.",
+            "journal": "European journal of heart failure",
+            "year": "2023",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37461163/"
+          },
+          {
+            "pmid": "27358439",
+            "title": "Phenotype-Specific Treatment of Heart Failure With Preserved Ejection Fraction: A Multiorgan Roadmap.",
+            "journal": "Circulation",
+            "year": "2016",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/27358439/"
+          },
+          {
+            "pmid": "40892534",
+            "title": "Left ventricular hypertrophy and myocardial fibrosis in heart failure with preserved ejection fraction: mechanisms and treatment.",
+            "journal": "European heart journal",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40892534/"
+          }
+        ],
+        "source_chars": 2725,
+        "enriched_at": "2026-12-01",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.design: 3",
+          "study.participants: 48",
+          "caveat: 48",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.40)",
+          "graphic: 0"
+        ]
+      },
+      "corpus": {
+        "factor": {
+          "slug": "aerobic_exercise",
+          "name": "Aerobic exercise",
+          "relation": "same"
+        },
+        "outcome": {
+          "slug": "heart_failure",
+          "name": "Heart failure",
+          "relation": "class"
+        },
+        "pair": [
+          {
+            "id": 1247,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Heart failure",
+            "summary": "Observational and preclinical evidence suggests aerobic exercise lowers heart failure risk, but most data come from specific patient groups (diabetics post-PCI, diabetic cardiomyopathy) or animal models rather than the g",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 5
+          }
+        ],
+        "outcome_edges": [
+          {
+            "id": 729,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "SGLT2 inhibitors",
+            "outcome": "Heart failure",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2026 Bodea meta analysis in J Clin Med already points to sglt2 inhibitors tracks with lower risk or better outcomes, and l",
+            "effect": "The strongest quantitative studies point in a protective direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 2141,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Heart failure",
+            "summary": "Benefit is observed in obesity-associated heart failure with preserved ejection fraction.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 3546,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "ACE inhibitors",
+            "outcome": "Heart failure",
+            "summary": "Renin-angiotensin system inhibitors were linked to lower 1-year mortality.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 3216,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Iron supplementation",
+            "outcome": "Heart failure",
+            "summary": "Iron supplementation improves outcomes in heart failure with reduced ejection fraction.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 3870,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Intravenous iron",
+            "outcome": "Heart failure",
+            "summary": "Intravenous iron may reduce heart failure events in patients with chronic kidney disease.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 4106,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Gastric bypass surgery",
+            "outcome": "Heart failure",
+            "summary": "Bariatric surgery significantly reduced heart failure risk.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [
+          {
+            "id": 996,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "VO2 max",
+            "summary": "Aerobic exercise consistently improves VO2 max across a wide range of populations, including healthy military personnel, and patients with type 2 diabetes, cystic fibrosis, kidney disease, and cancer prehabilitation prog",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 62
+          },
+          {
+            "id": 912,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Cardiovascular risk reclassification",
+            "summary": "Aerobic exercise is broadly associated with reduced cardiovascular risk in general adults, with consistent protective signals across observational and interventional studies. However, direct evidence specifically for 'ca",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 47
+          },
+          {
+            "id": 123,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Depression",
+            "summary": "Regular aerobic exercise is consistently associated with a lower risk of developing depression in general adults. The benefit appears dose-responsive and extends to clinical populations such as cancer patients.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 44
+          },
+          {
+            "id": 930,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Cognitive function",
+            "summary": "Aerobic exercise is associated with improvements in cognitive function, particularly executive function and memory, in adults across several small RCTs and one systematic review. However, a large panel cohort study (n=2,",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 40
+          },
+          {
+            "id": 14,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Cardiovascular disease",
+            "summary": "Regular aerobic exercise is one of the most robustly protective lifestyle factors against cardiovascular disease, supported by decades of large-scale research. Even modest amounts of activity\u2014such as 150 minutes per week",
+            "effect": "~35% lower CVD mortality risk in highly active vs. sedentary individuals; Each 10 MET-h/week increment associated with ~6% lower CVD risk",
+            "review": "verified_evidence",
+            "n_evidence": 22
+          },
+          {
+            "id": 1048,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Sleep quality",
+            "summary": "Regular aerobic exercise consistently improves sleep quality across a variety of populations, including sedentary adults, older adults, adolescents, and cancer patients. Multiple systematic reviews and meta-analyses repo",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 18
+          }
+        ],
+        "outcome_total": 23,
+        "factor_total": 146
+      }
+    },
+    {
+      "id": "br_99a6ec5349fe9fcc",
+      "published_at": "2026-11-30",
+      "category": "oncology",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "New lung cancer drug outperforms Keytruda in global trial",
+      "summary": "In a head-to-head trial outside China, the experimental drug showed better results than Keytruda in treating lung cancer. The study was the first to directly compare the two drugs in this setting.",
+      "why_it_matters": "This trial offers new hope for lung cancer patients, showing a potential alternative to a widely used treatment.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss",
+      "factor_slug": "ivonescimab",
+      "outcome_slug": "lung_cancer_survival",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "ivonescimab",
+        "summary": "In a head-to-head phase 3 trial conducted outside China, ivonescimab outperformed Keytruda in treating advanced non-small cell lung cancer. The study compared ivonescimab plus chemotherapy to Keytruda plus chemotherapy in patients with previously untreated, advanced squamous non-small cell lung cancer. The primary endpoint was progression-free survival, assessed by an independent review committee. Ivonescimab showed a statistically significant improvement in progression-free survival compared to Keytruda.",
+        "key_findings": [
+          "The study was the first direct comparison of ivonescimab and Keytruda in this setting."
+        ],
+        "study": {
+          "trial_name": "HARMONi-6",
+          "design": "randomized, double-blind, phase 3",
+          "participants": "532 patients with previously untreated, advanced squamous non-small cell lung cancer",
+          "comparator": "Keytruda plus chemotherapy",
+          "primary_endpoint": "progression-free survival assessed by independent radiographic review committee per RECIST v1.1"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Overall survival data were not yet mature at the time of the report.",
+          "The study was funded by Summit Therapeutics, the developer of ivonescimab."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Patients with previously untreated, advanced squamous non-small cell lung cancer",
+        "evidence": [
+          {
+            "pmid": "41125109",
+            "title": "Ivonescimab plus chemotherapy versus tislelizumab plus chemotherapy as first-line treatment for advanced squamous non-small-cell lung cancer (HARMONi-6): a randomised, double-blind, phase 3 trial.",
+            "journal": "Lancet (London, England)",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41125109/"
+          },
+          {
+            "pmid": "42218899",
+            "title": "Ivonescimab plus chemotherapy versus tislelizumab plus chemotherapy in advanced squamous non-small-cell lung cancer (HARMONi-6): interim overall survival analysis of a randomised, double-blind, phase 3 trial in China.",
+            "journal": "Lancet (London, England)",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42218899/"
+          }
+        ],
+        "source_chars": 293,
+        "enriched_at": "2026-12-01",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.follow_up: 10.3",
+          "finding: 11.1",
+          "finding: 8.2",
+          "finding: 0.56, 0.68, 0.82",
+          "finding: 2.9",
+          "caveat: unsupported wording (0.40)",
+          "caveat: unsupported wording (0.17)",
+          "next_steps: unsupported wording (0.25)",
+          "graphic: 11.1, 8.2"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "lung_cancer",
+          "name": "Lung cancer",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 30,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "Lung cancer",
+            "summary": "Smoking is the single largest preventable cause of lung cancer worldwide, responsible for roughly 85% of cases. Smokers face 15\u201330 times the lung cancer risk of never-smokers, with risk scaling with the number of cigaret",
+            "effect": "RR ~15\u201330 for current smokers vs never-smokers for lung cancer incidence; heavy smokers (\u226520 pack-years) may have RR >20; smoking attributable fraction ~85% of lung cancer deaths in high-income countries",
+            "review": "verified_evidence",
+            "n_evidence": 15
+          },
+          {
+            "id": 71,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Fine particulate air pollution (PM2.5)",
+            "outcome": "Lung cancer",
+            "summary": "Long-term exposure to fine particulate air pollution (PM2.5) is an established cause of lung cancer, classified as a Group 1 carcinogen by IARC. Risk increases with cumulative exposure, with a 9% higher lung cancer risk ",
+            "effect": "HR/RR ~1.09\u20131.33 per 10 \u00b5g/m\u00b3 increase in PM2.5; IARC meta-analysis RR ~1.09 (95% CI 1.04\u20131.14) per 10 \u00b5g/m\u00b3",
+            "review": "verified_evidence",
+            "n_evidence": 11
+          },
+          {
+            "id": 534,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Asbestos exposure",
+            "outcome": "Lung cancer",
+            "summary": "The strongest piece here is the 2025 Koehoorn meta analysis in Occup Environ Med, which ties asbestos exposure to lung cancer in a direction that later studies largely support. That makes this edge more about calibrating",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 460,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Secondhand smoke exposure",
+            "outcome": "Lung cancer",
+            "summary": "Secondhand smoke exposure appears tied to higher risk of lung cancer in non-smoking adults mainly through dose-response meta-analyses backed by prospective cohorts. The likely magnitude is modest, which is why the edge i",
+            "effect": "Dose-response meta-analyses backed by prospective cohorts suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 591,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Diesel exhaust exposure",
+            "outcome": "Lung cancer",
+            "summary": "For lung cancer, the most useful starting point is the 2025 Collatuzzo meta analysis in Med Lav. It found that diesel exhaust exposure tracks with higher risk or worse outcomes, and the follow-on evidence is broadly cons",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 718,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Residential radon exposure",
+            "outcome": "Lung cancer",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2025 Lesbek meta analysis in Biomedicines already points to residential radon exposure tracks with higher risk or worse ou",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 30,
+        "factor_total": 0
+      }
+    },
     {
       "id": "br_181ae7a65959e25b",
       "published_at": "2026-11-25",
