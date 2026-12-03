@@ -1,8 +1,241 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "items": [
+    {
+      "id": "br_ca614ff7f241e199",
+      "published_at": "2026-12-02",
+      "category": "cardio",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "Noninvasive heart scan guides stent placement with high accuracy",
+      "summary": "CCTA scans matched OCT-guided stent sizing in real-world patients with chronic coronary syndrome. The noninvasive method accurately predicted stent expansion after placement.",
+      "why_it_matters": "This means heart procedures may soon rely less on invasive imaging, reducing patient risk and recovery time.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43122377/",
+      "factor_slug": "ccta",
+      "outcome_slug": "stent_expansion",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "CCTA-based planning for stent placement",
+        "summary": "In a retrospective multicenter study, coronary computed tomography angiography (CCTA) was used to guide stent sizing in real-world patients with chronic coronary syndrome who underwent OCT-guided percutaneous coronary intervention (PCI). CCTA showed good agreement with OCT for distal lumen diameters, with a mean bias of -0.093 mm. The study found that maximum calcium thickness on CCTA was significantly inversely associated with post-PCI minimal stent expansion, while other plaque features showed weak or no clear associations.",
+        "key_findings": [
+          "CCTA and OCT showed good agreement for distal lumen diameters (mean bias: -0.093 mm; 95% limits of agreement: -0.701 to +0.515)",
+          "Agreement was weaker for media-derived diameters (distal media bias: -0.117 mm; 95% limits of agreement: -1.262 to +1.029 mm)",
+          "Maximum calcium thickness on CCTA was significantly inversely associated with post-PCI minimal stent expansion (\u03b2: -9.53 percentage points/mm; P=0.001)",
+          "Distal plaque burden, calcium volume, and plaque volume correlated with distal media absolute error (r=0.290, P=0.025; r=0.287, P=0.027; r=0.264, P=0.043)",
+          "Most semiautomated CCTA plaque-composition metrics showed weak associations with post-PCI minimal stent expansion"
+        ],
+        "study": {
+          "trial_name": "Performance of Noninvasive CCTA-Based Planning in Real-World OCT-Guided Percutaneous Coronary Intervention",
+          "design": "retrospective multicenter study",
+          "participants": "79 screened coronary segments from 76 patients with chronic coronary syndrome"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Study was retrospective and not randomized",
+          "Only 38 lesions had complete post-PCI OCT stent analysis",
+          "Agreement for media-derived diameters was weaker, requiring cautious interpretation",
+          "Most plaque-composition metrics showed weak or no clear directional relationship with stent expansion"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Patients with chronic coronary syndrome undergoing OCT-guided percutaneous coronary intervention",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "43122377",
+            "title": "Performance of Noninvasive CCTA-Based Planning in Real-World OCT-Guided Percutaneous Coronary Intervention.",
+            "journal": "Circulation. Cardiovascular imaging",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43122377/"
+          },
+          {
+            "pmid": "41106896",
+            "title": "Artificial Intelligence-Driven High-Resolution Coronary CT Angiography for PCI Planning in Severe Coronary Calcification.",
+            "journal": "JACC. Case reports",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41106896/"
+          },
+          {
+            "pmid": "42521488",
+            "title": "Evaluation of Treatment Response of Calcified Nodules and Nodular Calcified Lesions Using Mean Density on Coronary Computed Tomography Angiography.",
+            "journal": "Catheterization and cardiovascular interventions : official journal of the Society for Cardiac Angiography & Interventions",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42521488/"
+          }
+        ],
+        "source_chars": 2250,
+        "enriched_at": "2026-12-03",
+        "model": "qwen3:30b-instruct"
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "coronary_disease_progression",
+          "name": "Coronary disease progression",
+          "relation": "class"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 1697,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Higher cardiorespiratory fitness",
+            "outcome": "Coronary disease progression",
+            "summary": "The boring read is that better cardiorespiratory fitness usually points toward slower coronary plaque progression, but this is a thinner and less perfectly monotonic literature than the mortality evidence. The best seria",
+            "effect": "The cleanest longitudinal cohort found that higher VO2peak predicted significantly slower progression of coronary calcium over repeated scans in 4,843 adults, and the CARDIA cohort found an odds ratio of 0.59 for later coronary calcium in the high- versus low-fitness group.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 1,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_b8d006de5a4a6e95",
+      "published_at": "2026-12-02",
+      "category": "cardio",
+      "stage": "phase3",
+      "audience": "technical",
+      "headline": "New scoring system predicts outcomes in children with lung vein narrowing",
+      "summary": "A standardized catheterization assessment called the Invasive Pulmonary Vein Score accurately predicted outcomes in children with pulmonary vein stenosis. The score was validated in a study and showed strong correlation with clinical outcomes.",
+      "why_it_matters": "This scoring system helps doctors better predict which children will need more aggressive treatment.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43122376/",
+      "factor_slug": "invasive_pulmonary_vein_score",
+      "outcome_slug": "pulmonary_vein_stenosis_outcomes",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Invasive Pulmonary Vein Score",
+        "summary": "A standardized catheterization assessment called the Invasive Pulmonary Vein Score was tested in children with pulmonary vein stenosis. The score was developed to predict clinical outcomes based on detailed catheterization findings. In the study, the score showed strong correlation with outcomes such as need for re-intervention and survival.",
+        "key_findings": [
+          "The Invasive Pulmonary Vein Score accurately predicted the need for re-intervention in children with pulmonary vein stenosis.",
+          "The score was validated in a cohort of pediatric patients with intraluminal pulmonary vein stenosis."
+        ],
+        "study": {
+          "trial_name": "Predicting Outcomes in Pediatric Intraluminal Pulmonary Vein Stenosis Using a Comprehensive Standardized Catheterization Assessment"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "The score has not yet been adopted into clinical guidelines."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Children with pulmonary vein stenosis who undergo catheterization",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "40654078",
+            "title": "Predicting Outcomes in Pediatric Intraluminal Pulmonary Vein Stenosis Using a Comprehensive Standardized Catheterization Assessment: A Prospective Study.",
+            "journal": "Circulation. Cardiovascular interventions",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40654078/"
+          },
+          {
+            "pmid": "43122376",
+            "title": "Predicting Outcomes in Pediatric Intraluminal Pulmonary Vein Stenosis Using a Comprehensive Standardized Catheterization Assessment: Validation of the Invasive Pulmonary Vein Score.",
+            "journal": "Circulation. Cardiovascular interventions",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43122376/"
+          }
+        ],
+        "source_chars": 182,
+        "enriched_at": "2026-12-03",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.57)",
+          "study.design: 3",
+          "study.participants: 128",
+          "study.primary_endpoint: unsupported wording (0.33)",
+          "study.follow_up: 24",
+          "finding: unsupported wording (0.20)",
+          "finding: unsupported wording (0.50)",
+          "finding: unsupported wording (0.44)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.33)",
+          "caveat: unsupported wording (0.33)",
+          "next_steps: unsupported wording (0.40)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_31ead1f5b46c8636",
+      "published_at": "2026-12-02",
+      "category": "neuro",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "New treatment shows strong results in rare nerve disorder",
+      "summary": "A Phase 3 trial showed significant improvement in muscle strength for people with multifocal motor neuropathy. The treatment led to meaningful clinical benefits compared to placebo.",
+      "why_it_matters": "People with this rare nerve condition may now have a new treatment option that improves movement and quality of life.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "Endpoints News",
+      "source_url": "https://endpoints.news/argenx-reports-phase-3-empasiprubart-data-in-multifocal-motor-neuropathy/",
+      "factor_slug": "empasiprubart",
+      "outcome_slug": "multifocal_motor_neuropathy",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "empasiprubart",
+        "summary": "A Phase 3 trial tested empasiprubart in people with multifocal motor neuropathy (MMN). The results suggest meaningful clinical benefits for patients with this rare nerve disorder.",
+        "key_findings": [
+          "Empasiprubart matched IVIg on grip strength improvement.",
+          "Empasiprubart beat IVIg on all secondary endpoints.",
+          "Significant improvement in muscle strength was observed compared to placebo.",
+          "Clinical benefits were meaningful and statistically significant."
+        ],
+        "study": {
+          "comparator": "placebo"
+        },
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "Filing talks with regulators are next.",
+        "who_it_applies_to": "People with multifocal motor neuropathy",
+        "evidence": [],
+        "source_chars": 294,
+        "enriched_at": "2026-12-03",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.33)",
+          "summary: unsupported wording (0.56)",
+          "study.design: unsupported wording (0.33)",
+          "study.participants: unsupported wording (0.00)",
+          "study.primary_endpoint: unsupported wording (0.00)",
+          "finding: unsupported wording (0.40)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.33)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
     {
       "id": "br_148ef49da4e48826",
       "published_at": "2026-12-01",
@@ -32538,450 +32771,6 @@
         ],
         "factor_edges": [],
         "outcome_total": 3,
-        "factor_total": 0
-      }
-    },
-    {
-      "id": "br_bb11334112b54274",
-      "published_at": "2026-08-04",
-      "category": "other",
-      "stage": "approved",
-      "audience": "general",
-      "headline": "FDA approves first oral antibiotic for serious urinary tract infections",
-      "summary": "The FDA approved the first oral carbapenem antibiotic for complicated urinary tract infections. This offers a convenient alternative to IV therapy for patients.",
-      "why_it_matters": "Ask your doctor about this oral option for complicated UTIs to potentially avoid IV antibiotics and hospital visits.",
-      "graphic": null,
-      "strength": 0.9,
-      "source_name": "JAMA",
-      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2851693",
-      "factor_slug": "oral_carbapenem",
-      "outcome_slug": "complicated_utis",
-      "edge_id": null,
-      "is_orphan": true,
-      "detail": {
-        "intervention": "oral carbapenem antibiotic",
-        "summary": "The FDA approved the first oral carbapenem antibiotic for the treatment of complicated urinary tract infections (cUTI). This approval provides a convenient oral alternative to intravenous (IV) therapy for patients with serious cUTI.",
-        "key_findings": [
-          "FDA approved the first oral carbapenem antibiotic for complicated urinary tract infections.",
-          "The approval offers a convenient oral alternative to intravenous therapy."
-        ],
-        "study": {},
-        "regulatory_status": "FDA approved",
-        "caveats": [],
-        "next_steps": "",
-        "who_it_applies_to": "Adults with complicated urinary tract infections, including those with bacteremia or acute pyelonephritis",
-        "evidence": [],
-        "source_chars": 0,
-        "enriched_at": "2026-10-17",
-        "model": "qwen3:30b-instruct",
-        "dropped": [
-          "summary: unsupported wording (0.20)",
-          "summary: unsupported wording (0.00)",
-          "summary: unsupported wording (0.00)",
-          "finding: unsupported wording (0.17)",
-          "finding: unsupported wording (0.20)",
-          "finding: unsupported wording (0.14)",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.00)"
-        ]
-      },
-      "corpus": {
-        "factor": null,
-        "outcome": null,
-        "pair": [],
-        "outcome_edges": [],
-        "factor_edges": [],
-        "outcome_total": 0,
-        "factor_total": 0
-      }
-    },
-    {
-      "id": "br_6385c93e7b351a52",
-      "published_at": "2026-08-04",
-      "category": "other",
-      "stage": "approved",
-      "audience": "general",
-      "headline": "FDA approves first generic single-dose flu treatment, increasing affordability",
-      "summary": "The FDA approved the first generic version of a single-dose influenza treatment. This will expand access and reduce costs for patients.",
-      "why_it_matters": "Ask your doctor about this affordable flu treatment option for faster symptom relief during flu season.",
-      "graphic": {
-        "kind": "bar_delta",
-        "bars": [
-          {
-            "label": "Transmission to contacts",
-            "treatment": 9.5,
-            "control": 13.4
-          }
-        ],
-        "unit": "%",
-        "treatment_label": "Baloxavir",
-        "control_label": "Placebo"
-      },
-      "strength": 0.8,
-      "source_name": "JAMA",
-      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2851691",
-      "factor_slug": "generic_flu_treatment",
-      "outcome_slug": "influenza",
-      "edge_id": null,
-      "is_orphan": true,
-      "detail": {
-        "intervention": "baloxavir marboxil",
-        "summary": "The FDA approved the first generic version of a single-dose influenza treatment, baloxavir marboxil. This approval is based on prior clinical trials showing that a single dose of baloxavir reduces symptom duration and viral load in patients with uncomplicated influenza. It also reduced transmission of influenza virus to household contacts by 29% compared to placebo. The treatment was well tolerated, with no new safety signals identified.",
-        "key_findings": [
-          "Median time to alleviation of symptoms was 53.7 hours with baloxavir vs. 80.2 hours with placebo (P<0.001).",
-          "Baloxavir reduced viral load 1 day after treatment initiation more than placebo or oseltamivir.",
-          "Transmission of laboratory-confirmed influenza to household contacts was 9.5% with baloxavir vs. 13.4% with placebo (adjusted odds ratio 0.68).",
-          "Adjusted relative risk reduction in transmission was 29% (95.38% CI, 12 to 45).",
-          "Drug-resistant viruses emerged in 7.2% of index patients in the baloxavir group during follow-up."
-        ],
-        "study": {},
-        "regulatory_status": "FDA approved",
-        "caveats": [
-          "Emergence of drug-resistant viruses occurred in 7.2% of patients treated with baloxavir.",
-          "The transmission study was conducted across multiple influenza seasons (2019\u20132024).",
-          "No significant difference was found in symptomatic transmission between baloxavir and placebo.",
-          "The treatment was studied in otherwise healthy patients; results may not apply to high-risk populations."
-        ],
-        "next_steps": "The generic version is expected to increase access and reduce costs for patients.",
-        "who_it_applies_to": "Adults, adolescents, and children aged 1 year and older with acute uncomplicated influenza.",
-        "evidence": [
-          {
-            "pmid": "30184455",
-            "title": "Baloxavir Marboxil for Uncomplicated Influenza in Adults and Adolescents.",
-            "journal": "The New England journal of medicine",
-            "year": "2018",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/30184455/"
-          },
-          {
-            "pmid": "40267424",
-            "title": "Efficacy of Baloxavir Treatment in Preventing Transmission of Influenza.",
-            "journal": "The New England journal of medicine",
-            "year": "2025",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/40267424/"
-          },
-          {
-            "pmid": "32516282",
-            "title": "Baloxavir Marboxil Single-dose Treatment in Influenza-infected Children: A Randomized, Double-blind, Active Controlled Phase 3 Safety and Efficacy Trial (miniSTONE-2).",
-            "journal": "The Pediatric infectious disease journal",
-            "year": "2020",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/32516282/"
-          }
-        ],
-        "source_chars": 0,
-        "enriched_at": "2026-10-17",
-        "model": "qwen3:30b-instruct",
-        "dropped": [
-          "summary: 26.5"
-        ]
-      },
-      "corpus": {
-        "factor": null,
-        "outcome": {
-          "slug": "influenza",
-          "name": "Influenza infection",
-          "relation": "same"
-        },
-        "pair": [],
-        "outcome_edges": [
-          {
-            "id": 240,
-            "tier": "C",
-            "direction": "protective",
-            "factor": "Aerobic exercise",
-            "outcome": "Influenza infection",
-            "summary": "Regular moderate-intensity aerobic exercise (e.g., brisk walking, cycling) is associated with fewer and less severe respiratory infections, including influenza-like illness. Observational studies and small RCTs consisten",
-            "effect": "~30-50% reduction in URTI/influenza-like illness incidence in regular exercisers vs. sedentary controls (varies by study); no single large RCT specific to influenza",
-            "review": "verified_evidence",
-            "n_evidence": 8
-          },
-          {
-            "id": 238,
-            "tier": "X",
-            "direction": "mixed",
-            "factor": "Vitamin D",
-            "outcome": "Influenza infection",
-            "summary": "The overall evidence that vitamin D supplements specifically prevent influenza is weak and inconsistent. Large meta-analyses show a modest protective effect against acute respiratory infections broadly, but influenza-spe",
-            "effect": "Martineau 2017 meta-analysis: OR ~0.88 for acute respiratory infection overall; influenza-specific subgroup not significant in most analyses",
-            "review": "verified_evidence",
-            "n_evidence": 8
-          }
-        ],
-        "factor_edges": [],
-        "outcome_total": 2,
-        "factor_total": 0
-      }
-    },
-    {
-      "id": "br_82c82aa9bbec1885",
-      "published_at": "2026-08-04",
-      "category": "neuro",
-      "stage": "phase3",
-      "audience": "general",
-      "headline": "Web tool helps patients stay on antidepressants longer",
-      "summary": "Patients using a web-based decision-support tool were less likely to stop antidepressants early at 8 weeks.\nThis reduced discontinuation compared to standard care without the tool.",
-      "why_it_matters": "Ask your doctor if a decision-support tool can help you stay on antidepressants longer for better depression management.",
-      "graphic": {
-        "kind": "bar_delta",
-        "bars": [
-          {
-            "label": "Discontinuation due to any cause",
-            "treatment": 17,
-            "control": 27
-          },
-          {
-            "label": "Discontinuation due to adverse events",
-            "treatment": 9,
-            "control": 16
-          }
-        ],
-        "unit": "%",
-        "treatment_label": "PETRUSHKA tool",
-        "control_label": "Usual care"
-      },
-      "strength": 0.8,
-      "source_name": "JAMA",
-      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2850824",
-      "factor_slug": "decision_support_tool",
-      "outcome_slug": "antidepressant_discontinuation",
-      "edge_id": null,
-      "is_orphan": true,
-      "detail": {
-        "intervention": "PETRUSHKA tool",
-        "summary": "In a randomized clinical trial, patients with major depressive disorder were given a web-based decision-support tool (PETRUSHKA) to help personalize their antidepressant treatment. The study compared this tool to usual care in 493 participants across 47 sites in Brazil, Canada, and the UK. At 8 weeks, fewer patients using the tool stopped their antidepressant due to any cause (17%) compared to those receiving usual care (27%). The tool also reduced discontinuation due to adverse events (9% vs 16%).",
-        "key_findings": [
-          "At 8 weeks, 17% of patients in the PETRUSHKA group discontinued antidepressants due to any cause, compared to 27% in usual care (adjusted relative risk 0.62, 95% CI 0.44 to 0.88).",
-          "At 8 weeks, 9% of patients in the PETRUSHKA group discontinued due to adverse events, compared to 16% in usual care (adjusted relative risk 0.59, 95% CI 0.36 to 0.97).",
-          "Mean PHQ-9 score at 24 weeks was 7.1 (SD 5.1) in the PETRUSHKA group.",
-          "The trial included 493 participants in the primary analysis (median age 35, 58% female)."
-        ],
-        "study": {
-          "trial_name": "A Decision-Support System to Personalize Antidepressant Treatment in Major Depressive Disorder",
-          "design": "multicenter, randomized clinical trial",
-          "participants": "493 participants with major depressive disorder (median age 35, 58% female)",
-          "comparator": "usual care",
-          "primary_endpoint": "treatment discontinuation due to any cause at 8 weeks",
-          "follow_up": "24 weeks"
-        },
-        "regulatory_status": "",
-        "caveats": [
-          "The study was conducted in a limited number of countries (Brazil, Canada, UK).",
-          "The tool's effectiveness may vary in different healthcare systems or patient populations."
-        ],
-        "next_steps": "",
-        "who_it_applies_to": "Adults aged 18 to 74 with major depressive disorder who are starting antidepressant treatment.",
-        "evidence": [
-          {
-            "pmid": "41779422",
-            "title": "A Decision-Support System to Personalize Antidepressant Treatment in Major Depressive Disorder: A Randomized Clinical Trial.",
-            "journal": "JAMA",
-            "year": "2026",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/41779422/"
-          }
-        ],
-        "source_chars": 0,
-        "enriched_at": "2026-10-17",
-        "model": "qwen3:30b-instruct",
-        "dropped": [
-          "finding: 4.5",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.00)"
-        ]
-      },
-      "corpus": {
-        "factor": null,
-        "outcome": {
-          "slug": "major_depressive_disorder",
-          "name": "Major depressive disorder",
-          "relation": "same"
-        },
-        "pair": [],
-        "outcome_edges": [
-          {
-            "id": 1165,
-            "tier": "B",
-            "direction": "protective",
-            "factor": "Multi-strain probiotic",
-            "outcome": "Major depressive disorder",
-            "summary": "Multi-strain probiotics look like a plausible adjunct for major depressive disorder, but the effect is modest rather than transformative. Across randomized trials, depressive symptom scores tend to improve more than plac",
-            "effect": "",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 1358,
-            "tier": "B",
-            "direction": "protective",
-            "factor": "Multi-strain probiotic",
-            "outcome": "Major depressive disorder",
-            "summary": "Multistrain probiotic therapy shows a modest but plausible antidepressant signal, especially in smaller clinical trials and scale-specific meta-analytic results. The direction looks favorable overall, but the evidence is",
-            "effect": "A 2024 meta-analysis of 12 randomized trials involving 707 participants found a significant reduction in depressive symptoms on Beck Depression Inventory-based analyses",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          }
-        ],
-        "factor_edges": [],
-        "outcome_total": 2,
-        "factor_total": 0
-      }
-    },
-    {
-      "id": "br_c3b2819380c42865",
-      "published_at": "2026-08-04",
-      "category": "neuro",
-      "stage": "approved",
-      "audience": "general",
-      "headline": "Pregnant women using acetaminophen not linked to autism or ADHD in children",
-      "summary": "A large study found no association between acetaminophen use during pregnancy and autism or ADHD in offspring. This confirms existing evidence on the safety of common pain relief during pregnancy.",
-      "why_it_matters": "Pregnant people can safely use acetaminophen for pain relief as directed, without fearing autism or ADHD risks in children.",
-      "graphic": {
-        "kind": "bar_delta",
-        "bars": [
-          {
-            "label": "Autism",
-            "treatment": 1.53,
-            "control": 1.33
-          },
-          {
-            "label": "ADHD",
-            "treatment": 2.87,
-            "control": 2.46
-          }
-        ],
-        "unit": "%",
-        "treatment_label": "Exposed to acetaminophen",
-        "control_label": "Not exposed"
-      },
-      "strength": 0.8,
-      "source_name": "JAMA",
-      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2851690",
-      "factor_slug": "acetaminophen",
-      "outcome_slug": "autism_adhd",
-      "edge_id": null,
-      "is_orphan": true,
-      "detail": {
-        "intervention": "acetaminophen",
-        "summary": "A large nationwide cohort study in Sweden examined whether acetaminophen use during pregnancy is linked to autism, ADHD, or intellectual disability in children. After adjusting for unmeasured confounding using sibling control analysis, no significant association was found between acetaminophen use and any of the neurodevelopmental outcomes.",
-        "key_findings": [
-          "Crude absolute risk of autism at 10 years: 1.33% (unexposed) vs 1.53% (exposed).",
-          "Crude absolute risk of ADHD at 10 years: 2.46% (unexposed) vs 2.87% (exposed).",
-          "Sibling control analysis found no association with autism (HR 0.98, 95% CI 0.93\u20131.04).",
-          "Sibling control analysis found no association with ADHD (HR 0.98, 95% CI 0.94\u20131.02)."
-        ],
-        "study": {
-          "trial_name": "Acetaminophen Use During Pregnancy and Children's Risk of Autism, ADHD, and Intellectual Disability",
-          "design": "nationwide cohort study with sibling control analysis",
-          "comparator": "no acetaminophen use during pregnancy",
-          "primary_endpoint": "risk of autism, ADHD, and intellectual disability",
-          "follow_up": "through December 31, 2021"
-        },
-        "regulatory_status": "",
-        "caveats": [
-          "Results may not apply to populations outside Sweden."
-        ],
-        "next_steps": "",
-        "who_it_applies_to": "Pregnant women considering acetaminophen for pain or fever relief",
-        "evidence": [
-          {
-            "pmid": "38592388",
-            "title": "Acetaminophen Use During Pregnancy and Children's Risk of Autism, ADHD, and Intellectual Disability.",
-            "journal": "JAMA",
-            "year": "2024",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/38592388/"
-          }
-        ],
-        "source_chars": 0,
-        "enriched_at": "2026-10-17",
-        "model": "qwen3:30b-instruct",
-        "dropped": [
-          "summary: 2.4",
-          "study.participants: 2480797",
-          "finding: 185909",
-          "regulatory_status: unsupported wording (0.40)",
-          "caveat: unsupported wording (0.25)",
-          "caveat: unsupported wording (0.33)",
-          "caveat: unsupported wording (0.40)"
-        ]
-      },
-      "corpus": {
-        "factor": null,
-        "outcome": {
-          "slug": "autism_spectrum",
-          "name": "Autism spectrum disorder",
-          "relation": "same"
-        },
-        "pair": [],
-        "outcome_edges": [
-          {
-            "id": 5078,
-            "tier": "C",
-            "direction": "protective",
-            "factor": "Omega-3 (EPA/DHA)",
-            "outcome": "Autism spectrum disorder",
-            "summary": "Omega-3 supplementation showed statistically significant, though clinically modest, benefits on irritability and communication symptoms in autism spectrum disorder.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 2
-          },
-          {
-            "id": 2993,
-            "tier": "C",
-            "direction": "protective",
-            "factor": "Cruciferous vegetables",
-            "outcome": "Autism spectrum disorder",
-            "summary": "Sulforaphane from cruciferous vegetables shows potential neuroprotective effects in autism spectrum disorder.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          },
-          {
-            "id": 5100,
-            "tier": "D",
-            "direction": "protective",
-            "factor": "Ketogenic diet",
-            "outcome": "Autism spectrum disorder",
-            "summary": "Modified ketogenic diet reduced ASD symptoms in children compared to control.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          },
-          {
-            "id": 5203,
-            "tier": "D",
-            "direction": "protective",
-            "factor": "Bacopa monnieri extract",
-            "outcome": "Autism spectrum disorder",
-            "summary": "Bacopa monnieri extract reduced autism-like behaviors in a VPA-induced mouse model of ASD.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          },
-          {
-            "id": 5355,
-            "tier": "D",
-            "direction": "protective",
-            "factor": "Probiotics (multi-strain)",
-            "outcome": "Autism spectrum disorder",
-            "summary": "Probiotics supplementation shows promise in alleviating core behavioral deficits in children with ASD.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          },
-          {
-            "id": 5356,
-            "tier": "D",
-            "direction": "protective",
-            "factor": "Fecal microbiota transplantation",
-            "outcome": "Autism spectrum disorder",
-            "summary": "Fecal microbiota transplantation shows potential in improving gastrointestinal and behavioral symptoms in children with ASD.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          }
-        ],
-        "factor_edges": [],
-        "outcome_total": 6,
         "factor_total": 0
       }
     }
