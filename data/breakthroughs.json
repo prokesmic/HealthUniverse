@@ -1,8 +1,292 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "items": [
+    {
+      "id": "br_a5df1120c738ec78",
+      "published_at": "2026-12-04",
+      "category": "oncology",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New drug approved for rare brain cancer in adults",
+      "summary": "The FDA has approved a new treatment for adults with primary central nervous system lymphoma, a rare type of brain cancer. It is the first drug specifically approved for this condition.",
+      "why_it_matters": "This approval offers a new treatment option for patients with a rare and serious brain cancer.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "FDA Approvals",
+      "source_url": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+      "factor_slug": "tirabrutinib",
+      "outcome_slug": "primary_central_nervous_system_lymphoma",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Velexbru (tirabrutinib)",
+        "summary": "The FDA has granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma who have received at least one prior treatment, including high-dose methotrexate. The approval was based on a phase 2 trial (Part A of the PROSPECT study) in 47 adults with relapsed or refractory disease. Sixty-eight percent of patients had a response, with an estimated median duration of response of 9.3 months. A confirmatory trial is ongoing to verify clinical benefit.",
+        "key_findings": [
+          "Estimated median duration of response was 9.3 months",
+          "Approval was based on response rate and duration of response as surrogate endpoints",
+          "No DLTs were observed in earlier phase I/II trials of tirabrutinib",
+          "Common side effects occurred in \u226515% of patients: rash, fall, fatigue, headache, nausea, constipation, diarrhea, vomiting, dizziness, urinary tract infection"
+        ],
+        "study": {
+          "trial_name": "PROSPECT study, Part A (NCT04947319)",
+          "design": "phase 2 clinical trial",
+          "participants": "47 adults with primary central nervous system lymphoma whose disease had returned or progressed after a high-dose methotrexate-based regimen",
+          "primary_endpoint": "proportion of patients with a response and duration of response"
+        },
+        "regulatory_status": "FDA accelerated approval",
+        "caveats": [
+          "Approval is based on surrogate endpoints (response rate and duration), not overall survival",
+          "Continued approval may depend on results of a confirmatory trial",
+          "Common side effects include rash, fatigue, and gastrointestinal issues",
+          "Serious risks include infections, severe skin reactions, low blood cell counts, bleeding, liver damage, new cancers, and harm to unborn babies"
+        ],
+        "next_steps": "A confirmatory trial is underway to verify clinical benefit; continued approval may depend on confirmation of benefit.",
+        "who_it_applies_to": "Adults with primary central nervous system lymphoma who have received at least one prior treatment, including a high-dose methotrexate-based regimen",
+        "evidence": [
+          {
+            "pmid": "35169086",
+            "title": "[Perspectives on Precision Medicine in Primary Central Nervous System Lymphoma].",
+            "journal": "No shinkei geka. Neurological surgery",
+            "year": "2022",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35169086/"
+          },
+          {
+            "pmid": "32583848",
+            "title": "Phase I/II study of tirabrutinib, a second-generation Bruton's tyrosine kinase inhibitor, in relapsed/refractory primary central nervous system lymphoma.",
+            "journal": "Neuro-oncology",
+            "year": "2021",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32583848/"
+          }
+        ],
+        "source_chars": 4241,
+        "enriched_at": "2026-12-04",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "finding: 68"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_71eca511ca00030f",
+      "published_at": "2026-12-03",
+      "category": "oncology",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "New scan predicts response to breast cancer hormone therapy",
+      "summary": "A PET scan using a special tracer was used in 98 patients with advanced breast cancer to predict how well hormone therapy would work. The scan accurately predicted treatment response before therapy began.",
+      "why_it_matters": "This scan could help avoid ineffective treatments and guide better care for women with hormone-sensitive breast cancer.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "JCO",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43131467/",
+      "factor_slug": "fes_pet_scan",
+      "outcome_slug": "endocrine_therapy_response",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "[18F]16\u03b1-Fluoro-17\u03b2-estradiol PET/CT scan",
+        "summary": "In 98 patients with estrogen receptor-positive (ER+) metastatic breast cancer, a PET scan using [18F]16\u03b1-fluoro-17\u03b2-estradiol (FES) was used to predict how well hormone therapy would work. The scan measured uptake in tumors before treatment began. Most patients had bone-dominant disease, and FES uptake varied widely, but no patient had an average SUVmax below the threshold of 1.5. The scan showed high reproducibility, and progression was observed in 14% of patients at 6 months and 64% during follow-up.",
+        "key_findings": [
+          "FES-PET/CT was performed in 98 patients with ER+ metastatic breast cancer.",
+          "No patient had an average SUVmax below the prespecified threshold of 1.5.",
+          "Progression occurred in 14% of patients at 6 months and 64% during study follow-up.",
+          "Reproducibility of FES uptake had an intraclass correlation coefficient of 0.94.",
+          "Most lesions (450 total) were located in bone, and 85% of patients had five or more evaluable lesions."
+        ],
+        "study": {
+          "trial_name": "ECOG-ACRIN EAI142",
+          "participants": "98 patients with newly diagnosed metastatic breast cancer",
+          "primary_endpoint": "clinical benefit versus progressive disease at 6 months",
+          "follow_up": "up to 2 years after last patient enrolled"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "No patient had FES uptake below the threshold of 1.5, so negative predictive value could not be assessed.",
+          "Only 67 of 98 patients had both FES and FDG-PET/CT scans."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Patients with estrogen receptor-positive metastatic breast cancer, especially those with bone-dominant disease",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "43131467",
+            "title": "[18F]16\u03b1-Fluoro-17\u03b2-Estradiol-Positron Emission Tomography as a Predictive Measure for First-Line Endocrine Therapy in Patients With Newly Diagnosed Metastatic Breast Cancer (ECOG-ACRIN EAI142).",
+            "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43131467/"
+          }
+        ],
+        "source_chars": 2349,
+        "enriched_at": "2026-12-04",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.design: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.33)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "breast_cancer",
+          "name": "Breast cancer",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 146,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Combined estrogen+progesterone HRT",
+            "outcome": "Breast cancer",
+            "summary": "Taking combined estrogen-plus-progestogen hormone replacement therapy (HRT) is associated with a small but consistently demonstrated increase in breast cancer risk. Risk rises with longer duration of use and remains elev",
+            "effect": "RR ~1.24\u20131.26 for current/recent users",
+            "review": "verified_evidence",
+            "n_evidence": 10
+          },
+          {
+            "id": 28,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Alcohol",
+            "outcome": "Breast cancer",
+            "summary": "Drinking alcohol\u2014even at low to moderate levels\u2014is consistently associated with a small but real increase in breast cancer risk. The risk rises in a roughly dose-dependent fashion: each additional drink per day adds abou",
+            "effect": "~7\u201310% increased risk per 10 g/day alcohol",
+            "review": "verified_evidence",
+            "n_evidence": 8
+          },
+          {
+            "id": 276,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Moderate alcohol intake",
+            "outcome": "Breast cancer",
+            "summary": "In adult women, pooled meta-analytic evidence suggest that moderate alcohol intake tracks with higher risk of breast cancer. The breast-cancer signal for alcohol is usually shallow at low doses but remains directionally ",
+            "effect": "Pooled meta-analytic evidence suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "verified_evidence",
+            "n_evidence": 8
+          },
+          {
+            "id": 271,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Heavy alcohol intake",
+            "outcome": "Breast cancer",
+            "summary": "The breast-cancer signal for alcohol is usually shallow at low doses but remains directionally upward even below a drink a day. Pooled meta-analytic evidence link heavy alcohol intake to higher risk of breast cancer in a",
+            "effect": "Pooled meta-analytic evidence suggest a clinically meaningful but not extreme effect, especially in higher-risk or more exposed groups.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 368,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Combined menopausal hormone therapy",
+            "outcome": "Breast cancer",
+            "summary": "Pooled meta-analytic evidence link combined menopausal hormone therapy to higher risk of breast cancer in postmenopausal women. The average effect is usually moderate rather than dramatic, so this edge is better read as ",
+            "effect": "Pooled meta-analytic evidence suggest a clinically meaningful but not extreme effect, especially in higher-risk or more exposed groups.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 145,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Estrogen-only HRT",
+            "outcome": "Breast cancer",
+            "summary": "In post-menopausal women who have had a hysterectomy, taking estrogen-only hormone replacement therapy is associated with a small but statistically significant reduction in breast cancer incidence compared with placebo, ",
+            "effect": "HR ~0.78 in long-term WHI follow-up",
+            "review": "verified_evidence",
+            "n_evidence": 9
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 46,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_1a481b0901684e7c",
+      "published_at": "2026-12-03",
+      "category": "oncology",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New drug approved for rare brain cancer in adults",
+      "summary": "The FDA has approved a new treatment for adults with a rare type of brain cancer. This is the first FDA-approved therapy specifically for this condition.",
+      "why_it_matters": "Patients with this rare brain cancer now have a targeted treatment option approved by the FDA.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "Endpoints News",
+      "source_url": "https://endpoints.news/onos-deciphera-wins-fdas-first-approval-for-rare-cns-cancer/",
+      "factor_slug": "tirabrutinib",
+      "outcome_slug": "rare_cns_cancer",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "tirabrutinib",
+        "summary": "The FDA has granted accelerated approval to tirabrutinib (sold as Velexbru) for adults with relapsed or refractory primary central nervous system lymphoma (PCNSL). This approval is based on a phase 2 trial in the U.S. that evaluated tirabrutinib as monotherapy in patients whose disease had progressed after at least one prior high-dose methotrexate-based treatment. The trial found an overall response rate of 67% (95% CI, 52\u201380), with a complete response rate of 44% (95% CI, 29\u201359).",
+        "key_findings": [
+          "Overall response rate was 67% (95% CI, 52\u201380)",
+          "Complete response rate was 44% (95% CI, 29\u201359)",
+          "Median duration of response was 9.3 months (95% CI, 4.6\u201314.6)",
+          "Median time to response was 1.0 month",
+          "Treatment-related adverse events occurred in 75% of patients"
+        ],
+        "study": {
+          "trial_name": "PROSPECT",
+          "design": "open-label phase 2",
+          "participants": "48 adults with relapsed or refractory primary CNS lymphoma",
+          "primary_endpoint": "overall response rate (ORR)",
+          "follow_up": "median follow-up of 11.5 months"
+        },
+        "regulatory_status": "FDA accelerated approval granted",
+        "caveats": [
+          "Primary endpoint was overall response rate, a surrogate endpoint",
+          "One treatment-related death occurred (bronchopulmonary aspergillosis)",
+          "Safety data limited to 11.5 months of median follow-up"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with relapsed or refractory primary central nervous system lymphoma (PCNSL)",
+        "evidence": [
+          {
+            "pmid": "42821736",
+            "title": "Efficacy and safety of tirabrutinib monotherapy for relapsed/refractory primary CNS lymphoma: PROSPECT phase 2 trial.",
+            "journal": "Blood",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42821736/"
+          }
+        ],
+        "source_chars": 301,
+        "enriched_at": "2026-12-04",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.50)",
+          "caveat: unsupported wording (0.25)",
+          "next_steps: unsupported wording (0.43)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
     {
       "id": "br_ca614ff7f241e199",
       "published_at": "2026-12-02",
