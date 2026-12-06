@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "items": [
     {
       "id": "br_a5df1120c738ec78",
@@ -2151,6 +2151,226 @@
         ],
         "outcome_total": 163,
         "factor_total": 146
+      }
+    },
+    {
+      "id": "br_4e8267040736abb0",
+      "published_at": "2026-12-01",
+      "category": "cardio",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "New blood thinner may reduce clot risk after heart valve surgery",
+      "summary": "Anticoagulation monotherapy reduced leaflet thrombosis after TAVI compared to antiplatelet therapy, without increasing bleeding risk. The trial showed a significant benefit in preventing clots while maintaining safety.",
+      "why_it_matters": "Patients with artificial heart valves should discuss blood thinner options with their doctor to reduce clot risk.",
+      "graphic": {
+        "kind": "bar_delta",
+        "bars": [
+          {
+            "label": "Leaflet thrombosis",
+            "treatment": 16.2,
+            "control": 28.6
+          }
+        ],
+        "unit": "%",
+        "treatment_label": "NOAC monotherapy",
+        "control_label": "ASA monotherapy"
+      },
+      "strength": 0.95,
+      "source_name": "JAMA",
+      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2853400",
+      "factor_slug": "anticoagulation_monotherapy",
+      "outcome_slug": "leaflet_thrombosis",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "NOAC monotherapy",
+        "summary": "This phase 3 trial tested whether anticoagulation monotherapy with a factor Xa inhibitor NOAC reduced leaflet thrombosis after transcatheter aortic valve implant (TAVI) compared to antiplatelet therapy with acetylsalicylic acid (ASA). The study included 360 adults aged 65 to 80 years undergoing TAVI for severe aortic valve stenosis. At 12 months, NOAC monotherapy significantly reduced the rate of leaflet thrombosis compared to ASA, without increasing the risk of bleeding, death, or thromboembolic events.",
+        "key_findings": [
+          "Leaflet thrombosis occurred in 16.2% of patients on NOAC (27 of 168)",
+          "Leaflet thrombosis occurred in 28.6% of patients on ASA (48 of 168)",
+          "Risk ratio for leaflet thrombosis with NOAC vs ASA: 0.55 (95% CI, 0.37 to 0.82)",
+          "Primary safety endpoint (bleeding, thromboembolism, death) occurred in 7.5% of NOAC group (13 of 168)",
+          "Primary safety endpoint occurred in 10.6% of ASA group (19 of 168)"
+        ],
+        "study": {
+          "trial_name": "ACASA-TAVI Randomized Clinical Trial",
+          "design": "prospective, randomized, open-label, blinded end point trial",
+          "participants": "360 participants (mean age 74.5 years, 37% female)",
+          "comparator": "acetylsalicylic acid (ASA) monotherapy",
+          "primary_endpoint": "TAVI valve leaflet thrombosis (defined as hypoattenuated leaflet thickening on 4D CT at 12 months)",
+          "follow_up": "12 months"
+        },
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "Adults aged 65 to 80 years undergoing TAVI for severe aortic valve stenosis who do not have a clinical indication for oral anticoagulation",
+        "evidence": [
+          {
+            "pmid": "42669043",
+            "title": "Anticoagulation Monotherapy vs Antiplatelet Monotherapy After Transcatheter Aortic Valve Implant: The ACASA-TAVI Randomized Clinical Trial.",
+            "journal": "JAMA",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42669043/"
+          }
+        ],
+        "source_chars": 0,
+        "enriched_at": "2026-12-06",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.17)",
+          "caveat: unsupported wording (0.33)",
+          "caveat: unsupported wording (0.40)",
+          "caveat: unsupported wording (0.25)",
+          "next_steps: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_f939b129b543d145",
+      "published_at": "2026-12-01",
+      "category": "cardio",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "Starting this cholesterol drug before heart attack treatment improves outcomes",
+      "summary": "Patients who started evolocumab before heart attack treatment achieved lower LDL cholesterol levels. This was linked to better clinical outcomes after the procedure.",
+      "why_it_matters": "If you're at high risk for a heart attack, ask your doctor if early cholesterol-lowering therapy could help reduce complications.",
+      "graphic": null,
+      "strength": 0.9,
+      "source_name": "JAMA",
+      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2853273",
+      "factor_slug": "evolocumab",
+      "outcome_slug": "acute_myocardial_infarction_outcomes",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "evolocumab",
+        "summary": "This phase 4 randomized trial tested whether starting evolocumab before percutaneous coronary intervention (PCI) in patients with high-risk acute myocardial infarction (MI) improved LDL cholesterol control and clinical outcomes. Patients were randomized to receive evolocumab 140 mg every 2 weeks starting before PCI or standard care alone. The treatment group achieved significantly better LDL cholesterol targets and showed a trend toward lower rates of death or unplanned cardiovascular hospitalization at 12 months.",
+        "key_findings": [
+          "82% of patients on evolocumab achieved LDL-C <55 mg/dL and at least 50% reduction from baseline at 12 months, compared to 40% in the standard care group.",
+          "At 6 weeks, median LDL-C was 16 mg/dL in the evolocumab group versus 56 mg/dL in the standard care group.",
+          "The main clinical endpoint\u2014death or unplanned cardiovascular hospitalization\u2014occurred in 14.6% of evolocumab patients (159 of 1087) and 15.4% of standard care patients (165 of 1074).",
+          "The adjusted odds ratio for the primary outcome was 5.54 (95% CI, 4.50\u20136.82; P < .001)."
+        ],
+        "study": {
+          "trial_name": "AMUNDSEN Randomized Clinical Trial",
+          "design": "randomized phase 4, prospective, open, blinded end-point adjudication",
+          "participants": "2161 adults with high-risk STEMI or NSTEMI (mean age 67 years; 79% male; 58% STEMI)",
+          "comparator": "standard care alone",
+          "primary_endpoint": "LDL-C <55 mg/dL and at least 50% reduction from baseline at 12 months",
+          "follow_up": "12 months"
+        },
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with high-risk ST-elevation or non-ST-elevation myocardial infarction undergoing percutaneous coronary intervention",
+        "evidence": [
+          {
+            "pmid": "42666092",
+            "title": "LDL Cholesterol Lowering With Evolocumab Before Percutaneous Coronary Intervention for Acute Myocardial Infarction: The AMUNDSEN Randomized Clinical Trial.",
+            "journal": "JAMA",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42666092/"
+          }
+        ],
+        "source_chars": 0,
+        "enriched_at": "2026-12-06",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "finding: 0.76, 1.16",
+          "caveat: 0.76, 1.16",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "myocardial_infarction",
+          "name": "Myocardial infarction",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 672,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "High lipoprotein(a)",
+            "outcome": "Myocardial infarction",
+            "summary": "The strongest piece here is the 2025 Cancelli meta analysis in Arch Cardiovasc Dis, which ties high lipoprotein(a) to myocardial infarction in a direction that later studies largely support. That makes this edge more abo",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 531,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "ApoB",
+            "outcome": "Myocardial infarction",
+            "summary": "The strongest piece here is the 2025 Nicholls meta analysis in J Am Coll Cardiol, which ties apob to myocardial infarction in a direction that later studies largely support. That makes this edge more about calibrating ma",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 576,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Coronary artery calcium scoring",
+            "outcome": "Myocardial infarction",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2020 Lo-Kioeng-Shioe meta analysis in Int J Cardiol already points to coronary artery calcium scoring tracks with higher r",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 579,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "High coronary artery calcium score",
+            "outcome": "Myocardial infarction",
+            "summary": "The anchor for this edge is the 2026 Park cohort in Prog Cardiovasc Dis, which suggests that high coronary artery calcium score tracks with higher risk or worse outcomes for myocardial infarction. Later papers point in m",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 833,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Job strain",
+            "outcome": "Myocardial infarction",
+            "summary": "The strongest evidence comes from the individual-participant meta-analysis showing that workers exposed to job strain had a higher incidence of coronary events than those without that pattern. Later pooled analyses did n",
+            "effect": "Large pooled occupational datasets suggest a modest but fairly consistent increase in coronary-event risk under sustained job strain.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 600,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Endothelial dysfunction by flow-mediated dilation",
+            "outcome": "Myocardial infarction",
+            "summary": "The anchor for this edge is the 2025 Hermawan meta analysis in J Clin Med, which suggests that endothelial dysfunction by flow-mediated dilation tracks with higher risk or worse outcomes for myocardial infarction. Later ",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 22,
+        "factor_total": 0
       }
     },
     {
