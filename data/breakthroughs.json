@@ -1,8 +1,711 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "items": [
+    {
+      "id": "br_0e70d0264cdc6c39",
+      "published_at": "2026-12-08",
+      "category": "other",
+      "stage": "guideline",
+      "audience": "general",
+      "headline": "New definition clarifies measles-related deaths",
+      "summary": "Public health leaders adopted a new standard for counting measles-associated deaths. The change aims to improve tracking and understanding of the disease's true impact.",
+      "why_it_matters": "Knowing the real toll of measles helps strengthen vaccination efforts and protect communities.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
+      "factor_slug": "measles_definition",
+      "outcome_slug": "measles_death",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "",
+        "summary": "Public health leaders, through the Council of State and Territorial Epidemiologists, adopted a new standard for defining deaths associated with measles. The change aims to improve accuracy in tracking and understanding the true impact of measles-related mortality.",
+        "key_findings": [
+          "A new standard for counting measles-associated deaths was adopted by the Council of State and Territorial Epidemiologists.",
+          "The goal is to improve tracking and understanding of measles-related mortality.",
+          "The definition clarifies which deaths are considered related to measles infection."
+        ],
+        "study": {},
+        "regulatory_status": "Adopted as a public health guideline by the Council of State and Territorial Epidemiologists",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "Public health officials, epidemiologists, and disease surveillance systems in the U.S.",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "19188207",
+            "title": "Estimates of measles case fatality ratios: a comprehensive review of community-based studies.",
+            "journal": "International journal of epidemiology",
+            "year": "2009",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/19188207/"
+          }
+        ],
+        "source_chars": 295,
+        "enriched_at": "2026-12-08",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.56)",
+          "summary: unsupported wording (0.14)",
+          "summary: unsupported wording (0.12)",
+          "finding: unsupported wording (0.43)",
+          "finding: unsupported wording (0.33)",
+          "caveat: unsupported wording (0.33)",
+          "caveat: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.00)",
+          "next_steps: unsupported wording (0.44)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_956ff08e0e7fa4a3",
+      "published_at": "2026-12-07",
+      "category": "oncology",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "AI helps detect lung cancer early in never-smokers",
+      "summary": "A study found that AI-guided screening using low-dose CT scans improved early detection of lung cancer in Asian never-smokers. The AI system reduced radiologist workload by filtering out low-risk scans.",
+      "why_it_matters": "Never-smokers, especially in Asia, should consider AI-enhanced lung screening to catch cancer early when it's most treatable.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "JCO",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43148127/",
+      "factor_slug": "ai_guided_screening",
+      "outcome_slug": "early_lung_cancer_detection",
+      "edge_id": 669,
+      "is_orphan": false,
+      "detail": {
+        "intervention": "AI-guided low-dose CT screening",
+        "summary": "A prospective study tested an AI system called LungSIGHT to guide lung cancer screening in Asian never-smokers with a family history of lung cancer. The AI analyzed low-dose CT scans and flagged those with nodules \u22655mm for radiologist review, while AI-negative scans were followed up in 2 years without radiologist input. Among 1,788 participants, 34 lung cancers were detected, 91% at stage I. The AI showed a subject-level sensitivity of 80.4% and negative predictive value of 91.0% for nodule detection.",
+        "key_findings": [
+          "34 lung cancers were detected, 91% at stage I",
+          "Detection rate: 1.9% (34 out of 1,788 participants)",
+          "AI-positive scans: 745 out of 1,788 (41.7%)",
+          "AI sensitivity: 80.4%",
+          "AI negative predictive value: 91.0%"
+        ],
+        "study": {
+          "trial_name": "LC-SHIELD",
+          "design": "prospective, single-arm study",
+          "participants": "1,788 Asian never-smokers with a family history of lung cancer",
+          "primary_endpoint": "Detection rate of early stage (stage I-III) lung cancer through the AI-guided screening pathway",
+          "follow_up": "median of 16 months"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "AI performance metrics based on comparison with blinded radiologist review, not independent validation"
+        ],
+        "next_steps": "Further validation in larger, randomized trials is needed to confirm clinical utility and scalability.",
+        "who_it_applies_to": "Asian never-smokers with a family history of lung cancer",
+        "evidence": [],
+        "source_chars": 2030,
+        "enriched_at": "2026-12-08",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.33)",
+          "caveat: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": {
+          "slug": "low_dose_ct_screening",
+          "name": "Low-dose CT screening",
+          "relation": "same"
+        },
+        "outcome": {
+          "slug": "lung_cancer",
+          "name": "Lung cancer",
+          "relation": "same"
+        },
+        "pair": [
+          {
+            "id": 669,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Low-dose CT screening",
+            "outcome": "Lung cancer mortality",
+            "summary": "For lung cancer mortality, the most useful starting point is the 2026 Hsiao meta analysis in Cytopathology. It found that low-dose ct screening tracks with lower risk or better outcomes, and the follow-on evidence is bro",
+            "effect": "The strongest quantitative studies point in a protective direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          }
+        ],
+        "outcome_edges": [
+          {
+            "id": 30,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "Lung cancer",
+            "summary": "Smoking is the single largest preventable cause of lung cancer worldwide, responsible for roughly 85% of cases. Smokers face 15\u201330 times the lung cancer risk of never-smokers, with risk scaling with the number of cigaret",
+            "effect": "RR ~15\u201330 for current smokers vs never-smokers for lung cancer incidence; heavy smokers (\u226520 pack-years) may have RR >20; smoking attributable fraction ~85% of lung cancer deaths in high-income countries",
+            "review": "verified_evidence",
+            "n_evidence": 15
+          },
+          {
+            "id": 71,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Fine particulate air pollution (PM2.5)",
+            "outcome": "Lung cancer",
+            "summary": "Long-term exposure to fine particulate air pollution (PM2.5) is an established cause of lung cancer, classified as a Group 1 carcinogen by IARC. Risk increases with cumulative exposure, with a 9% higher lung cancer risk ",
+            "effect": "HR/RR ~1.09\u20131.33 per 10 \u00b5g/m\u00b3 increase in PM2.5; IARC meta-analysis RR ~1.09 (95% CI 1.04\u20131.14) per 10 \u00b5g/m\u00b3",
+            "review": "verified_evidence",
+            "n_evidence": 11
+          },
+          {
+            "id": 534,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Asbestos exposure",
+            "outcome": "Lung cancer",
+            "summary": "The strongest piece here is the 2025 Koehoorn meta analysis in Occup Environ Med, which ties asbestos exposure to lung cancer in a direction that later studies largely support. That makes this edge more about calibrating",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 460,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Secondhand smoke exposure",
+            "outcome": "Lung cancer",
+            "summary": "Secondhand smoke exposure appears tied to higher risk of lung cancer in non-smoking adults mainly through dose-response meta-analyses backed by prospective cohorts. The likely magnitude is modest, which is why the edge i",
+            "effect": "Dose-response meta-analyses backed by prospective cohorts suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 591,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Diesel exhaust exposure",
+            "outcome": "Lung cancer",
+            "summary": "For lung cancer, the most useful starting point is the 2025 Collatuzzo meta analysis in Med Lav. It found that diesel exhaust exposure tracks with higher risk or worse outcomes, and the follow-on evidence is broadly cons",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 718,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Residential radon exposure",
+            "outcome": "Lung cancer",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2025 Lesbek meta analysis in Biomedicines already points to residential radon exposure tracks with higher risk or worse ou",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [
+          {
+            "id": 670,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Low-dose CT screening",
+            "outcome": "Overdiagnosis",
+            "summary": "The anchor for this edge is the 2025 Du meta analysis in Int J Cancer, which suggests that low-dose ct screening tracks with higher risk or worse outcomes for overdiagnosis. Later papers point in much the same direction,",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "outcome_total": 30,
+        "factor_total": 2
+      }
+    },
+    {
+      "id": "br_61babb3973d762cd",
+      "published_at": "2026-12-07",
+      "category": "oncology",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New tool predicts melanoma recurrence after immunotherapy",
+      "summary": "A new model helps predict recurrence risk in melanoma patients after neoadjuvant immunotherapy. It improves on current methods by combining clinical and pathological factors.",
+      "why_it_matters": "Patients with stage III melanoma can now better understand their recurrence risk and plan follow-up care.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "JCO",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43148110/",
+      "factor_slug": "neoadjuvant_immunotherapy",
+      "outcome_slug": "recurrence_free_survival",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "NeoRisk model",
+        "summary": "A new predictive model called NeoRisk was developed to estimate recurrence risk after neoadjuvant immunotherapy in patients with resectable clinical stage III melanoma. The model uses three routinely available factors: percentage of viable tumor cells after treatment, percentage tumor change from pre- to post-treatment (per RECIST), and density of tumor-infiltrating lymphocytes after treatment.",
+        "key_findings": [
+          "The NeoRisk model incorporated three predictors: post-treatment viable tumor percentage, RECIST-based tumor change, and post-treatment tumor-infiltrating lymphocyte density.",
+          "In the discovery cohort, the concordance index was 0.85 (95% CI, 0.77 to 0.91).",
+          "Time-dependent AUCs at 1, 2, 3, 4, and 5 years were 0.85, 0.90, 0.90, 0.91, and 0.93, respectively.",
+          "In the validation cohort (N = 160), the concordance index was 0.84 (95% CI, 0.73 to 0.91).",
+          "Time-dependent AUCs at 1, 2, 3, 4, and 5 years were 0.81, 0.86, 0.92, 0.92, and 0.92, respectively."
+        ],
+        "study": {
+          "trial_name": "NeoRisk: Neoadjuvant Immunotherapy Recurrence Risk Assessment Tool",
+          "design": "observational, model development using penalized multivariable Cox regression",
+          "primary_endpoint": "recurrence-free survival (RFS)",
+          "follow_up": "median 35.00 months (95% CI, 24.06 to 48.74) in discovery cohort"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "The model was developed and validated in specific cohorts; generalizability to other populations or treatment regimens is unknown.",
+          "The model relies on pathologic and imaging data collected during treatment, which may not be available in all settings."
+        ],
+        "next_steps": "Further studies are needed to assess whether using NeoRisk improves clinical decision-making, such as tailoring adjuvant therapy or surveillance frequency.",
+        "who_it_applies_to": "Patients with resectable clinical stage III melanoma treated with neoadjuvant immunotherapy",
+        "evidence": [
+          {
+            "pmid": "38828984",
+            "title": "Neoadjuvant Nivolumab and Ipilimumab in Resectable Stage III Melanoma.",
+            "journal": "The New England journal of medicine",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38828984/"
+          }
+        ],
+        "source_chars": 2045,
+        "enriched_at": "2026-12-08",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: 114",
+          "summary: unsupported wording (0.50)",
+          "study.participants: 114",
+          "caveat: unsupported wording (0.40)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "melanoma",
+          "name": "Melanoma",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 806,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Coffee",
+            "outcome": "Melanoma",
+            "summary": "The most boring summary is mild protection rather than a major cancer-prevention effect. Across pooled observational studies, higher coffee intake tends to track with lower melanoma risk, especially for caffeinated coffe",
+            "effect": "Meta-analyses of observational studies suggest a modest inverse association between coffee intake, especially caffeinated coffee, and melanoma risk.",
+            "review": "verified_evidence",
+            "n_evidence": 5
+          },
+          {
+            "id": 485,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "High cumulative sun exposure",
+            "outcome": "Melanoma",
+            "summary": "Pooled meta-analytic evidence link high cumulative sun exposure to higher risk of melanoma in fair-skinned adults. The average effect is usually small rather than dramatic, so this edge is better read as a risk modifier ",
+            "effect": "Pooled meta-analytic evidence suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 492,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Sunlight / UV exposure",
+            "outcome": "Melanoma",
+            "summary": "Pooled meta-analytic evidence link sunlight / uv exposure to higher risk of melanoma in light-skinned adults. The average effect is usually small rather than dramatic, so this edge is better read as a risk modifier than ",
+            "effect": "Pooled meta-analytic evidence suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 4799,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Alcohol",
+            "outcome": "Melanoma",
+            "summary": "Alcohol intake is linked to higher skin cancer risk, including melanoma, based on observational evidence.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 334,
+            "tier": "D",
+            "direction": "neutral",
+            "factor": "Morning bright-light exposure",
+            "outcome": "Melanoma",
+            "summary": "Morning bright-light exposure appears tied to little consistent change in melanoma in general adult mainly through pooled meta-analytic evidence. Direct human evidence is thin here, so the best reading is cautious and la",
+            "effect": "Pooled meta-analytic evidence do not show a stable clinically large signal for this edge.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 5,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_1cf184c3aae51cb7",
+      "published_at": "2026-12-07",
+      "category": "metabolic",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New obesity drug shows better weight loss than Zepbound",
+      "summary": "In a head-to-head trial, the drug retatrutide led to greater weight loss than Zepbound. Specific results were not provided in the summary.",
+      "why_it_matters": "People considering weight-loss drugs should know new options may offer better results than current treatments.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
+      "factor_slug": "retatrutide",
+      "outcome_slug": "weight_loss",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "retatrutide",
+        "summary": "In a head-to-head trial, retatrutide led to greater weight loss than Zepbound.",
+        "key_findings": [
+          "Retatrutide led to greater weight loss than Zepbound in a head-to-head trial"
+        ],
+        "study": {
+          "comparator": "Zepbound"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Specific results such as weight loss percentages or participant numbers were not provided"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with obesity who are considering weight-loss medications",
+        "evidence": [],
+        "source_chars": 255,
+        "enriched_at": "2026-12-08",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.33)",
+          "summary: 1",
+          "summary: unsupported wording (0.17)",
+          "summary: unsupported wording (0.00)",
+          "finding: unsupported wording (0.40)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.20)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "weight_loss",
+          "name": "Weight loss",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 2144,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Weight loss",
+            "summary": "GLP-1 receptor agonists consistently and significantly reduce body weight across multiple populations, including adults with obesity, type 2 diabetes, and polycystic ovary syndrome. Three independent meta-analyses and on",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 21
+          },
+          {
+            "id": 5205,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Early time-restricted eating",
+            "outcome": "Weight loss",
+            "summary": "Time-restricted eating was associated with weight loss in veterans with spinal cord injury and obesity.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          },
+          {
+            "id": 4868,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Time-restricted eating",
+            "outcome": "Weight loss",
+            "summary": "Intermittent fasting led to significant weight loss in overweight and obese adults.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 5
+          },
+          {
+            "id": 2468,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Gastric bypass surgery",
+            "outcome": "Weight loss",
+            "summary": "Gastric bypass was associated with greater weight loss compared to sleeve gastrectomy in Class 4 obesity.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 5
+          },
+          {
+            "id": 4027,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Weight loss",
+            "summary": "Aerobic exercise is linked to modest weight loss and improved body composition, particularly in people who are overweight or obese. The strongest evidence comes from a large meta-analysis in children and adolescents; sup",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          },
+          {
+            "id": 4029,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Resistance training",
+            "outcome": "Weight loss",
+            "summary": "Resistance training was associated with lower weight self-stigma in adolescents with high body weight.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 5
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 29,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_7a3ac79494c5fcc7",
+      "published_at": "2026-12-07",
+      "category": "cardio",
+      "stage": "preclinical",
+      "audience": "technical",
+      "headline": "Atherosclerotic plaques show clonal coevolution via single-cell SNVs",
+      "summary": "Single-cell analysis of human atherosclerotic plaques revealed intercellular plasticity and clonal coevolution using somatic mutations as natural barcodes. These findings suggest that plaque cells evolve together over time, potentially influencing disease progression.",
+      "why_it_matters": "This insight into plaque evolution may help identify new targets for preventing heart attacks and strokes.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43147910/",
+      "factor_slug": "somatic_snvs",
+      "outcome_slug": "atherosclerotic_plaque_progression",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "",
+        "summary": "Single-cell analysis of human atherosclerotic plaques used somatic single nucleotide variants (SNVs) as natural barcodes to track cellular evolution. The study examined plaque cells from patients with atherosclerosis and found evidence of intercellular plasticity and clonal coevolution. Cells within the same plaque shared common somatic mutations, suggesting they evolved together over time.",
+        "key_findings": [
+          "Somatic SNVs were used as natural barcodes to trace clonal relationships in plaque cells.",
+          "Plaque cells from the same lesion shared common somatic mutations, indicating clonal coevolution."
+        ],
+        "study": {
+          "participants": "human atherosclerotic plaques from patients with atherosclerosis"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "No causal link between clonal coevolution and disease progression was established."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "43147910",
+            "title": "Human Atherosclerotic Plaques Show Signs of Intercellular Plasticity and Clonal Coevolution on the Basis of Single-Cell SNVs as Natural Barcodes.",
+            "journal": "Circulation",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43147910/"
+          }
+        ],
+        "source_chars": 146,
+        "enriched_at": "2026-12-08",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.27)",
+          "summary: unsupported wording (0.30)",
+          "study.design: unsupported wording (0.33)",
+          "finding: unsupported wording (0.44)",
+          "finding: unsupported wording (0.27)",
+          "finding: unsupported wording (0.20)",
+          "caveat: unsupported wording (0.20)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.33)",
+          "next_steps: unsupported wording (0.44)",
+          "who_it_applies_to: unsupported wording (0.33)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "atherosclerosis_progression",
+          "name": "Atherosclerosis progression",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 1612,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Discordantly high LDL particle concentration",
+            "outcome": "Atherosclerosis progression",
+            "summary": "This is a thinner and more inferential edge than simple LDL-C risk, so the right framing is conservative. The best evidence suggests that discordantly high particle burden tends to travel with more subclinical plaque acc",
+            "effect": "In MESA, discordantly high apoB relative to LDL-C or non-HDL-C was associated with coronary calcium progression among 3,947 adults, while in the Women's Health Study discordantly high LDL particle concentration carried a hazard ratio of 1.70 for future coronary events before risk-factor adjustment. In Japanese men free of clinical cardiovascular disease, higher LDL particle concentration remained independently associated with both carotid intima-media thickness and coronary artery calcification after LDL-C adjustment.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 2066,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Mediterranean diet pattern",
+            "outcome": "Atherosclerosis progression",
+            "summary": "Mediterranean diet modulates metabolites linked to atherogenesis.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 2067,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "DASH diet pattern",
+            "outcome": "Atherosclerosis progression",
+            "summary": "DASH diet associated with reductions in pro-atherogenic metabolites.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 6151,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Plant-based dietary pattern",
+            "outcome": "Atherosclerosis progression",
+            "summary": "High-quality plant-based diets associated with reduced atherosclerosis progression.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 2142,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Atherosclerosis progression",
+            "summary": "GLP-1RAs may reduce atherosclerosis progression through effects on vascular biology and inflammation.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 3168,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Vitamin K2",
+            "outcome": "Atherosclerosis progression",
+            "summary": "Higher undercarboxylated osteocalcin (marker of impaired vitamin K status) was independently associated with accelerated aortic stenosis progression.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 2
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 16,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_05eaa35b7a311ad1",
+      "published_at": "2026-12-07",
+      "category": "neuro",
+      "stage": "phase2",
+      "audience": "general",
+      "headline": "New drug shows promise in rare neurological disease trial",
+      "summary": "An experimental drug for a rare neurological disease showed positive results in a small trial. Denali Therapeutics plans to seek accelerated FDA approval based on these findings.",
+      "why_it_matters": "People with this rare condition may have access to a new treatment sooner if the FDA approves it.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "Endpoints News",
+      "source_url": "https://endpoints.news/denali-to-seek-accelerated-approval-for-rare-disease-drug-after-phase-1-2-win/",
+      "factor_slug": "zafinofusp_alfa",
+      "outcome_slug": "rare_neurological_disease",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Denali Therapeutics' experimental drug for Sanfilippo syndrome type A",
+        "summary": "An experimental drug for Sanfilippo syndrome type A, a rare neurological disease, showed positive results in a small open-label trial. Denali Therapeutics plans to seek accelerated FDA approval based on these findings.",
+        "key_findings": [
+          "The drug succeeded in a small open-label trial"
+        ],
+        "study": {
+          "design": "open-label",
+          "participants": "small number, patients with Sanfilippo syndrome type A"
+        },
+        "regulatory_status": "Denali Therapeutics plans to seek accelerated FDA approval",
+        "caveats": [
+          "Small trial size"
+        ],
+        "next_steps": "Denali Therapeutics plans to submit a regulatory application to the FDA next year",
+        "who_it_applies_to": "Patients with Sanfilippo syndrome type A",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "36413418",
+            "title": "A phase I/II study on intracerebroventricular tralesinidase alfa in patients with Sanfilippo syndrome type B.",
+            "journal": "The Journal of clinical investigation",
+            "year": "2023",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36413418/"
+          },
+          {
+            "pmid": "42313339",
+            "title": "Tividenofusp Alfa: First Approval.",
+            "journal": "Molecular diagnosis & therapy",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42313339/"
+          },
+          {
+            "pmid": "25284089",
+            "title": "Multi-domain impact of elosufase alfa in Morquio A syndrome in the pivotal phase III trial.",
+            "journal": "Molecular genetics and metabolism",
+            "year": "2015",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25284089/"
+          }
+        ],
+        "source_chars": 341,
+        "enriched_at": "2026-12-08",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.29)",
+          "summary: unsupported wording (0.17)",
+          "finding: unsupported wording (0.50)",
+          "caveat: unsupported wording (0.33)",
+          "caveat: 1, 2",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
     {
       "id": "br_a5df1120c738ec78",
       "published_at": "2026-12-04",
