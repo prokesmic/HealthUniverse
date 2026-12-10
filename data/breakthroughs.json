@@ -1,8 +1,146 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "items": [
+    {
+      "id": "br_45e8ed79feedc160",
+      "published_at": "2026-12-09",
+      "category": "oncology",
+      "stage": "phase2",
+      "audience": "general",
+      "headline": "New drug shows promise for breast cancer that spreads to the brain",
+      "summary": "In a phase II trial, a drug showed meaningful activity in treating brain metastases from HER2-low breast cancer. The study included patients with active brain tumors and demonstrated clinical benefit.",
+      "why_it_matters": "People with HER2-low breast cancer and brain metastases now have a new treatment option to discuss with their doctor.",
+      "graphic": null,
+      "strength": 0.9,
+      "source_name": "JCO",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43158273/",
+      "factor_slug": "trastuzumab_deruxtecan",
+      "outcome_slug": "brain_metastases",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Trastuzumab deruxtecan (T-DXd)",
+        "summary": "In a phase II trial, trastuzumab deruxtecan was tested in 28 women with HER2-low metastatic breast cancer and active brain metastases. The drug met its primary endpoint, showing an intracranial objective response rate of 39.3%. Responses were seen in both luminal and triple-negative subtypes, including in patients previously treated with another antibody-drug conjugate. No new safety signals were observed, and neurological symptoms and quality of life remained stable or improved.",
+        "key_findings": [
+          "Intracranial objective response rate was 39.3% (11 out of 28 patients)",
+          "Response rate was 42.1% in luminal disease and 33.3% in triple-negative breast cancer",
+          "Median follow-up was 10.8 months and median treatment duration was 6.0 months",
+          "No new safety signals were observed",
+          "Neurological symptoms, quality of life, and neurocognitive function remained stable or improved"
+        ],
+        "study": {
+          "trial_name": "TUXEDO-4",
+          "design": "multicenter, single-arm, two-stage optimal Simon's design, phase II",
+          "participants": "28 evaluable female patients with HER2-low metastatic breast cancer and active brain metastases",
+          "primary_endpoint": "intracranial objective response rate per RANO-BM criteria",
+          "follow_up": "Median follow-up of 10.8 months"
+        },
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "Further studies are needed to validate these results in larger cohorts.",
+        "who_it_applies_to": "Women with HER2-low metastatic breast cancer and active brain metastases, including those with prior treatment with other antibody-drug conjugates",
+        "evidence": [
+          {
+            "pmid": "39255534",
+            "title": "Trastuzumab deruxtecan in patients with previously treated HER2-low advanced breast cancer and active brain metastases: the DEBBRAH trial.",
+            "journal": "ESMO open",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39255534/"
+          }
+        ],
+        "source_chars": 2076,
+        "enriched_at": "2026-12-10",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.12)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "breast_cancer",
+          "name": "Breast cancer",
+          "relation": "class"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 146,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Combined estrogen+progesterone HRT",
+            "outcome": "Breast cancer",
+            "summary": "Taking combined estrogen-plus-progestogen hormone replacement therapy (HRT) is associated with a small but consistently demonstrated increase in breast cancer risk. Risk rises with longer duration of use and remains elev",
+            "effect": "RR ~1.24\u20131.26 for current/recent users",
+            "review": "verified_evidence",
+            "n_evidence": 10
+          },
+          {
+            "id": 28,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Alcohol",
+            "outcome": "Breast cancer",
+            "summary": "Drinking alcohol\u2014even at low to moderate levels\u2014is consistently associated with a small but real increase in breast cancer risk. The risk rises in a roughly dose-dependent fashion: each additional drink per day adds abou",
+            "effect": "~7\u201310% increased risk per 10 g/day alcohol",
+            "review": "verified_evidence",
+            "n_evidence": 8
+          },
+          {
+            "id": 276,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Moderate alcohol intake",
+            "outcome": "Breast cancer",
+            "summary": "In adult women, pooled meta-analytic evidence suggest that moderate alcohol intake tracks with higher risk of breast cancer. The breast-cancer signal for alcohol is usually shallow at low doses but remains directionally ",
+            "effect": "Pooled meta-analytic evidence suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "verified_evidence",
+            "n_evidence": 8
+          },
+          {
+            "id": 271,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Heavy alcohol intake",
+            "outcome": "Breast cancer",
+            "summary": "The breast-cancer signal for alcohol is usually shallow at low doses but remains directionally upward even below a drink a day. Pooled meta-analytic evidence link heavy alcohol intake to higher risk of breast cancer in a",
+            "effect": "Pooled meta-analytic evidence suggest a clinically meaningful but not extreme effect, especially in higher-risk or more exposed groups.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 368,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Combined menopausal hormone therapy",
+            "outcome": "Breast cancer",
+            "summary": "Pooled meta-analytic evidence link combined menopausal hormone therapy to higher risk of breast cancer in postmenopausal women. The average effect is usually moderate rather than dramatic, so this edge is better read as ",
+            "effect": "Pooled meta-analytic evidence suggest a clinically meaningful but not extreme effect, especially in higher-risk or more exposed groups.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 145,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Estrogen-only HRT",
+            "outcome": "Breast cancer",
+            "summary": "In post-menopausal women who have had a hysterectomy, taking estrogen-only hormone replacement therapy is associated with a small but statistically significant reduction in breast cancer incidence compared with placebo, ",
+            "effect": "HR ~0.78 in long-term WHI follow-up",
+            "review": "verified_evidence",
+            "n_evidence": 9
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 47,
+        "factor_total": 0
+      }
+    },
     {
       "id": "br_0e70d0264cdc6c39",
       "published_at": "2026-12-08",
@@ -1281,6 +1419,152 @@
           "caveat: unsupported wording (0.33)",
           "caveat: 1, 2",
           "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_305fbef84bf51c32",
+      "published_at": "2026-12-07",
+      "category": "cardio",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "New drug improves heart energy and blood flow in HCM patients in 12 weeks",
+      "summary": "In a 12-week study, patients with obstructive hypertrophic cardiomyopathy showed improved heart energy use, blood flow, and oxygen levels. These changes were measured using advanced imaging techniques.",
+      "why_it_matters": "If you have HCM, this treatment may help your heart work better and reduce symptoms like shortness of breath.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43147899/",
+      "factor_slug": "aficamten",
+      "outcome_slug": "myocardial_energetics",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Aficamten",
+        "summary": "In a 12-week study, patients with obstructive hypertrophic cardiomyopathy (HCM) treated with aficamten showed measurable improvements in heart energy use, blood flow, and oxygen levels. Improvements were observed in myocardial energetics, perfusion, and oxygenation within just 12 weeks of treatment.",
+        "key_findings": [
+          "Improvements in myocardial energetics were observed within 12 weeks of aficamten treatment.",
+          "Significant improvements in myocardial perfusion were measured using advanced imaging."
+        ],
+        "study": {
+          "trial_name": "Aficamten Improves Myocardial Energetics, Perfusion and Oxygenation in Obstructive Hypertrophic Cardiomyopathy within 12 Weeks: A Deep Phenotyping Study",
+          "follow_up": "12 weeks"
+        },
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "Patients with obstructive hypertrophic cardiomyopathy (HCM)",
+        "evidence": [
+          {
+            "pmid": "43038427",
+            "title": "Transapical Beating-Heart Septal Myectomy for Obstructive Hypertrophic Cardiomyopathy.",
+            "journal": "Circulation",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43038427/",
+            "is_source": true
+          }
+        ],
+        "source_chars": 1939,
+        "enriched_at": "2026-12-10",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.33)",
+          "summary: unsupported wording (0.50)",
+          "study.design: unsupported wording (0.00)",
+          "study.participants: unsupported wording (0.00)",
+          "study.comparator: unsupported wording (0.00)",
+          "study.primary_endpoint: unsupported wording (0.00)",
+          "finding: unsupported wording (0.50)",
+          "finding: unsupported wording (0.11)",
+          "finding: unsupported wording (0.44)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.29)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_10442f41c99ac22c",
+      "published_at": "2026-12-07",
+      "category": "cardio",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "AI analysis of CT scans predicts survival after heart valve surgery",
+      "summary": "Deep learning models using 3D CT scans accurately predicted mortality in patients undergoing transcatheter aortic valve replacement. The tool identified body composition as a key factor linked to survival outcomes.",
+      "why_it_matters": "This AI tool could help doctors better assess patient risk before heart valve surgery.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43146453/",
+      "factor_slug": "ai_ct_body_composition_analysis",
+      "outcome_slug": "mortality_after_tavr",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "AI analysis of 3D CT scans",
+        "summary": "Deep learning models analyzed 3D CT scans from patients undergoing transcatheter aortic valve replacement (TAVR) to predict survival. The tool identified specific body composition features linked to worse survival outcomes.",
+        "key_findings": [],
+        "study": {
+          "design": "observational study using deep learning on 3D CT scans"
+        },
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "Patients undergoing transcatheter aortic valve replacement (TAVR)",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "42899353",
+            "title": "Deep Learning-Based 3D CT Body Composition Is Associated With Mortality in Patients Undergoing Transcatheter Aortic Valve Replacement.",
+            "journal": "Circulation. Cardiovascular imaging",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42899353/"
+          },
+          {
+            "pmid": "43146453",
+            "title": "Correction to: Deep Learning-Based 3D CT Body Composition Is Associated With Mortality in Patients Undergoing Transcatheter Aortic Valve Replacement.",
+            "journal": "Circulation. Cardiovascular imaging",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43146453/"
+          }
+        ],
+        "source_chars": 150,
+        "enriched_at": "2026-12-10",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.56)",
+          "summary: 1, 2",
+          "study.primary_endpoint: 1, 2",
+          "study.follow_up: 1, 2",
+          "finding: 1, 82.3",
+          "finding: 2, 80.1",
+          "finding: unsupported wording (0.33)",
+          "finding: unsupported wording (0.50)",
+          "finding: unsupported wording (0.57)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.14)",
+          "next_steps: unsupported wording (0.00)"
         ]
       },
       "corpus": {
@@ -34639,410 +34923,6 @@
         "outcome_edges": [],
         "factor_edges": [],
         "outcome_total": 0,
-        "factor_total": 0
-      }
-    },
-    {
-      "id": "br_cb5e3b6d8c3e1b49",
-      "published_at": "2026-08-11",
-      "category": "cardio",
-      "stage": "guideline",
-      "audience": "general",
-      "headline": "Major heart groups agree on a single definition for heart failure",
-      "summary": "Four leading heart organizations established a universal definition for heart failure. This standardizes diagnosis and treatment globally.",
-      "why_it_matters": "Understand that heart failure is now defined consistently worldwide, improving diagnosis and care for millions of patients.",
-      "graphic": null,
-      "strength": 0.9,
-      "source_name": "JAMA",
-      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2851950",
-      "factor_slug": "universal_definition",
-      "outcome_slug": "heart_failure",
-      "edge_id": null,
-      "is_orphan": true,
-      "detail": {
-        "intervention": "",
-        "summary": "Four major heart organizations developed a unified definition for heart failure to standardize diagnosis and treatment worldwide.",
-        "key_findings": [
-          "A universal definition for heart failure was established by four leading heart organizations.",
-          "The definition standardizes diagnosis and treatment globally."
-        ],
-        "study": {},
-        "regulatory_status": "",
-        "caveats": [],
-        "next_steps": "",
-        "who_it_applies_to": "",
-        "evidence": [],
-        "related": [
-          {
-            "pmid": "31504452",
-            "title": "How to diagnose heart failure with preserved ejection fraction: the HFA-PEFF diagnostic algorithm: a consensus recommendation from the Heart Failure Association (HFA) of the European Society of Cardiology (ESC).",
-            "journal": "European heart journal",
-            "year": "2019",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/31504452/"
-          },
-          {
-            "pmid": "40012353",
-            "title": "Clinical management and therapeutic optimization of patients with heart failure with reduced ejection fraction and low blood pressure. A clinical consensus statement of the Heart Failure Association (HFA) of the ESC.",
-            "journal": "European journal of heart failure",
-            "year": "2025",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/40012353/"
-          },
-          {
-            "pmid": "37208936",
-            "title": "Worsening of chronic heart failure: definition, epidemiology, management and prevention. A clinical consensus statement by the Heart Failure Association of the European Society of Cardiology.",
-            "journal": "European journal of heart failure",
-            "year": "2023",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/37208936/"
-          }
-        ],
-        "source_chars": 0,
-        "enriched_at": "2026-10-17",
-        "model": "qwen3:30b-instruct",
-        "dropped": [
-          "summary: unsupported wording (0.08)",
-          "summary: unsupported wording (0.00)",
-          "summary: unsupported wording (0.29)",
-          "summary: unsupported wording (0.14)",
-          "finding: unsupported wording (0.29)",
-          "finding: unsupported wording (0.00)",
-          "finding: unsupported wording (0.14)",
-          "regulatory_status: unsupported wording (0.25)",
-          "caveat: unsupported wording (0.25)",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.25)",
-          "caveat: unsupported wording (0.25)",
-          "next_steps: unsupported wording (0.00)",
-          "who_it_applies_to: unsupported wording (0.43)"
-        ]
-      },
-      "corpus": {
-        "factor": null,
-        "outcome": {
-          "slug": "heart_failure",
-          "name": "Heart failure",
-          "relation": "same"
-        },
-        "pair": [],
-        "outcome_edges": [
-          {
-            "id": 729,
-            "tier": "A",
-            "direction": "protective",
-            "factor": "SGLT2 inhibitors",
-            "outcome": "Heart failure",
-            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2026 Bodea meta analysis in J Clin Med already points to sglt2 inhibitors tracks with lower risk or better outcomes, and l",
-            "effect": "The strongest quantitative studies point in a protective direction, but the pooled magnitude varies across populations and methods.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 2141,
-            "tier": "B",
-            "direction": "protective",
-            "factor": "GLP-1 receptor agonists",
-            "outcome": "Heart failure",
-            "summary": "Benefit is observed in obesity-associated heart failure with preserved ejection fraction.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 3
-          },
-          {
-            "id": 1247,
-            "tier": "C",
-            "direction": "protective",
-            "factor": "Aerobic exercise",
-            "outcome": "Heart failure",
-            "summary": "Exercise maintainers had a lower risk of heart failure compared to non-exercisers.",
-            "effect": "",
-            "review": "weak_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 3546,
-            "tier": "C",
-            "direction": "protective",
-            "factor": "ACE inhibitors",
-            "outcome": "Heart failure",
-            "summary": "Renin-angiotensin system inhibitors were linked to lower 1-year mortality.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 2
-          },
-          {
-            "id": 3216,
-            "tier": "C",
-            "direction": "protective",
-            "factor": "Iron supplementation",
-            "outcome": "Heart failure",
-            "summary": "Iron supplementation improves outcomes in heart failure with reduced ejection fraction.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          },
-          {
-            "id": 3870,
-            "tier": "C",
-            "direction": "protective",
-            "factor": "Intravenous iron",
-            "outcome": "Heart failure",
-            "summary": "Intravenous iron may reduce heart failure events in patients with chronic kidney disease.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          }
-        ],
-        "factor_edges": [],
-        "outcome_total": 16,
-        "factor_total": 0
-      }
-    },
-    {
-      "id": "br_9da7dbf213dfafac",
-      "published_at": "2026-08-11",
-      "category": "metabolic",
-      "stage": "guideline",
-      "audience": "general",
-      "headline": "New Guidelines Standardize Diagnosis and Treatment for Heart-Kidney-Metabolic Condition",
-      "summary": "The guidelines provide unified methods for diagnosing and staging cardiovascular-kidney-metabolic syndrome. Updated treatment recommendations aim to improve care for millions affected by this interconnected condition.",
-      "why_it_matters": "Ask your doctor how these new standards may impact your care plan for heart, kidney, and metabolic health.",
-      "graphic": null,
-      "strength": 0.8,
-      "source_name": "JAMA",
-      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2851943",
-      "factor_slug": "ckm_guideline",
-      "outcome_slug": "ckm_syndrome",
-      "edge_id": null,
-      "is_orphan": true,
-      "detail": {
-        "intervention": "",
-        "summary": "The guidelines provide standardized methods for diagnosing and staging cardiovascular-kidney-metabolic syndrome, a condition linking heart, kidney, and metabolic health. These updated recommendations aim to improve care for millions affected by this interconnected condition.",
-        "key_findings": [
-          "The guidelines establish unified diagnostic and staging criteria for cardiovascular-kidney-metabolic syndrome.",
-          "Updated treatment recommendations aim to improve care for patients with this condition.",
-          "The condition affects millions of people worldwide."
-        ],
-        "study": {},
-        "regulatory_status": "",
-        "caveats": [
-          "No clinical trial data provided; recommendations are consensus-based."
-        ],
-        "next_steps": "",
-        "who_it_applies_to": "",
-        "evidence": [],
-        "related": [
-          {
-            "pmid": "37807924",
-            "title": "Cardiovascular-Kidney-Metabolic Health: A Presidential Advisory From the American Heart Association.",
-            "journal": "Circulation",
-            "year": "2023",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/37807924/"
-          },
-          {
-            "pmid": "37807920",
-            "title": "A Synopsis of the Evidence for the Science and Clinical Management of Cardiovascular-Kidney-Metabolic (CKM) Syndrome: A Scientific Statement From the American Heart Association.",
-            "journal": "Circulation",
-            "year": "2023",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/37807920/"
-          },
-          {
-            "pmid": "40570007",
-            "title": "Cardiovascular-kidney-metabolic syndrome and all-cause and cardiovascular mortality: A retrospective cohort study.",
-            "journal": "PLoS medicine",
-            "year": "2025",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/40570007/"
-          }
-        ],
-        "source_chars": 0,
-        "enriched_at": "2026-10-17",
-        "model": "qwen3:30b-instruct",
-        "dropped": [
-          "summary: unsupported wording (0.33)",
-          "summary: unsupported wording (0.00)",
-          "summary: unsupported wording (0.00)",
-          "finding: unsupported wording (0.17)",
-          "finding: unsupported wording (0.33)",
-          "regulatory_status: unsupported wording (0.17)",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.17)",
-          "next_steps: unsupported wording (0.00)",
-          "who_it_applies_to: unsupported wording (0.43)"
-        ]
-      },
-      "corpus": {
-        "factor": null,
-        "outcome": {
-          "slug": "metabolic_syndrome",
-          "name": "Metabolic syndrome",
-          "relation": "same"
-        },
-        "pair": [],
-        "outcome_edges": [
-          {
-            "id": 513,
-            "tier": "A",
-            "direction": "protective",
-            "factor": "Whole grains",
-            "outcome": "Metabolic syndrome",
-            "summary": "Pooled meta-analytic evidence link whole grains to lower risk of metabolic syndrome in general adult. The average effect is usually small rather than dramatic, so this edge is better read as a risk modifier than a stand-",
-            "effect": "Pooled meta-analytic evidence suggest a small average effect that is directionally consistent but not dramatic.",
-            "review": "verified_evidence",
-            "n_evidence": 6
-          },
-          {
-            "id": 950,
-            "tier": "A",
-            "direction": "protective",
-            "factor": "Mediterranean diet",
-            "outcome": "Metabolic syndrome",
-            "summary": "Adherence to the Mediterranean diet was associated with reduced metabolic syndrome risk in a randomized controlled trial.",
-            "effect": "",
-            "review": "weak_evidence",
-            "n_evidence": 8
-          },
-          {
-            "id": 2151,
-            "tier": "A",
-            "direction": "protective",
-            "factor": "Mediterranean diet pattern",
-            "outcome": "Metabolic syndrome",
-            "summary": "Mediterranean diet is associated with reduced metabolic syndrome risk in IBD patients.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 16
-          },
-          {
-            "id": 3065,
-            "tier": "A",
-            "direction": "harmful",
-            "factor": "Ultra-processed food",
-            "outcome": "Metabolic syndrome",
-            "summary": "Increased ultra-processed food intake was linked to higher risk behaviors and metabolic risk, even before BMI elevation.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 15
-          },
-          {
-            "id": 3090,
-            "tier": "A",
-            "direction": "protective",
-            "factor": "Sugar-sweetened beverages",
-            "outcome": "Metabolic syndrome",
-            "summary": "Sugar taxation correlates with reduced metabolic syndrome risk due to lower sugar intake.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 9
-          },
-          {
-            "id": 2277,
-            "tier": "A",
-            "direction": "protective",
-            "factor": "Resistance training",
-            "outcome": "Metabolic syndrome",
-            "summary": "Available evidence consistently points to resistance training reducing metabolic syndrome risk in adults, with improvements in insulin sensitivity and body composition reported across studies. However, the supporting tri",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 8
-          }
-        ],
-        "factor_edges": [],
-        "outcome_total": 59,
-        "factor_total": 0
-      }
-    },
-    {
-      "id": "br_66ec86d216139ace",
-      "published_at": "2026-08-11",
-      "category": "metabolic",
-      "stage": "approved",
-      "audience": "general",
-      "headline": "First Drug Approved to Lower Pancreatitis Risk in Severe High Triglycerides",
-      "summary": "The FDA approved a new treatment for severe high triglycerides. It is the first drug shown to lower acute pancreatitis risk.",
-      "why_it_matters": "If you have severe high triglycerides, ask your doctor about this treatment to help prevent pancreatitis.",
-      "graphic": null,
-      "strength": 0.9,
-      "source_name": "JAMA",
-      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2851947",
-      "factor_slug": "hypertriglyceridemia_drug",
-      "outcome_slug": "acute_pancreatitis",
-      "edge_id": null,
-      "is_orphan": true,
-      "detail": {
-        "intervention": "",
-        "summary": "The FDA approved a new treatment for patients with severe high triglycerides. This is the first drug shown to reduce the risk of acute pancreatitis in this population.",
-        "key_findings": [
-          "Acute pancreatitis risk was reduced in patients receiving the drug"
-        ],
-        "study": {},
-        "regulatory_status": "FDA approved",
-        "caveats": [],
-        "next_steps": "",
-        "who_it_applies_to": "",
-        "evidence": [],
-        "related": [
-          {
-            "pmid": "39548430",
-            "title": "Triglyceride-lowering therapies in hypertriglyceridemia-associated acute pancreatitis in China: a multicentre prospective cohort study.",
-            "journal": "BMC medicine",
-            "year": "2024",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/39548430/"
-          },
-          {
-            "pmid": "40885922",
-            "title": "Epidemiology of acute pancreatitis: the influence of age and gender in a regional population.",
-            "journal": "BMC gastroenterology",
-            "year": "2025",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/40885922/"
-          },
-          {
-            "pmid": "35762447",
-            "title": "Safety and efficacy of therapies for chylomicronemia.",
-            "journal": "Expert review of clinical pharmacology",
-            "year": "2022",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/35762447/"
-          }
-        ],
-        "source_chars": 0,
-        "enriched_at": "2026-10-17",
-        "model": "qwen3:30b-instruct",
-        "dropped": [
-          "summary: unsupported wording (0.33)",
-          "summary: 500",
-          "summary: unsupported wording (0.40)",
-          "finding: unsupported wording (0.40)",
-          "finding: unsupported wording (0.00)",
-          "finding: unsupported wording (0.33)",
-          "finding: unsupported wording (0.57)",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.00)",
-          "who_it_applies_to: 500"
-        ]
-      },
-      "corpus": {
-        "factor": null,
-        "outcome": {
-          "slug": "pancreatitis",
-          "name": "Pancreatitis",
-          "relation": "same"
-        },
-        "pair": [],
-        "outcome_edges": [
-          {
-            "id": 624,
-            "tier": "C",
-            "direction": "harmful",
-            "factor": "GLP-1 receptor agonists",
-            "outcome": "Pancreatitis",
-            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2025 Wen meta analysis in Endocrinol Diabetes Metab already points to glp-1 receptor agonists tracks with higher risk or w",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          }
-        ],
-        "factor_edges": [],
-        "outcome_total": 1,
         "factor_total": 0
       }
     }
