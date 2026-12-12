@@ -1,8 +1,92 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "items": [
+    {
+      "id": "br_9b32fcad8788cb2e",
+      "published_at": "2026-12-12",
+      "category": "metabolic",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "FDA approves first treatment for rare metabolic disorder",
+      "summary": "The FDA has approved sodium dichloroacetate for treating primary pyruvate dehydrogenase complex deficiency, a rare and life-threatening condition. This is the first therapy approved specifically for this disease.",
+      "why_it_matters": "People with this rare metabolic disorder now have their first approved treatment option.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "FDA Approvals",
+      "source_url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-primary-pyruvate-dehydrogenase-complex-deficiency",
+      "factor_slug": "sodium_dichloroacetate",
+      "outcome_slug": "primary_pyruvate_dehydrogenase_complex_deficiency",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Kindosys (sodium dichloroacetate)",
+        "summary": "The FDA has approved Kindosys (sodium dichloroacetate) as the first treatment for primary pyruvate dehydrogenase complex deficiency (PDCD), a rare and life-threatening metabolic disorder. The approval was based on data from a randomized, placebo-controlled clinical trial (NCT02616484), a retrospective natural history study, and the FDA\u2019s Expanded Access Program. In a survival analysis, patients treated with sodium dichloroacetate had an approximately 83% reduction in the risk of death over a 3.5-year period compared to matched untreated patients. The drug is taken orally or via feeding tube and works by blocking an enzyme that suppresses PDC activity, improving cellular energy production.",
+        "key_findings": [
+          "An 83% reduction in the risk of death over 3.5 years for patients treated with sodium dichloroacetate compared to untreated patients.",
+          "The drug is taken as an oral solution or through a feeding tube.",
+          "The most common side effects were respiratory infections, tremor, diarrhea, cough, muscle weakness, runny nose, and rash.",
+          "Serious risks include peripheral neuropathy and ketoacidosis.",
+          "Animal studies showed adverse effects on fetal development when the drug is taken during pregnancy."
+        ],
+        "study": {
+          "trial_name": "NCT02616484",
+          "design": "randomized, placebo-controlled clinical trial",
+          "participants": "34 children with PDCD (from background abstract, not in source)",
+          "comparator": "placebo",
+          "primary_endpoint": "observer-reported outcomes motor domain (ObsROmotor) score",
+          "follow_up": "4 months with washout and crossover; open-label extension"
+        },
+        "regulatory_status": "FDA approved",
+        "caveats": [
+          "The primary endpoint (ObsROmotor) was not statistically significantly different between treatment and placebo groups (P = 0.512).",
+          "The survival benefit was derived from a comparison of treated and untreated patients, not a randomized trial alone.",
+          "Serious side effects include peripheral neuropathy and ketoacidosis.",
+          "Animal studies show fetal toxicity; use during pregnancy is not recommended."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Patients with primary pyruvate dehydrogenase complex deficiency (PDCD), a rare inherited metabolic disorder affecting infants and young children.",
+        "evidence": [
+          {
+            "pmid": "42770298",
+            "title": "Phase III trial of sodium dichloroacetate for pyruvate dehydrogenase complex deficiency in children.",
+            "journal": "JCI insight",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42770298/"
+          },
+          {
+            "pmid": "42465370",
+            "title": "Dichloroacetate improves animal survival, growth, neuromuscular activity, mitochondrial stress and physiology, and elevated lactate in C. elegans pdha-1 and dld-1 RNAi models of pyruvate dehydrogenase complex deficiency (PDCD).",
+            "journal": "bioRxiv : the preprint server for biology",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42465370/"
+          },
+          {
+            "pmid": "42844987",
+            "title": "Dichloroacetate Improves Animal Survival, Growth, Neuromuscular Activity, Mitochondrial Stress and Physiology, and Elevated Lactate in C. elegans pdha-1 and dld-1 RNAi Models of Pyruvate Dehydrogenase Complex Deficiency (PDCD).",
+            "journal": "Journal of inherited metabolic disease",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42844987/"
+          }
+        ],
+        "source_chars": 3926,
+        "enriched_at": "2026-12-12",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "graphic: 17"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
     {
       "id": "br_0a9671d2d6cce385",
       "published_at": "2026-12-11",
@@ -708,6 +792,264 @@
         ],
         "factor_edges": [],
         "outcome_total": 47,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_542f69488d754763",
+      "published_at": "2026-12-10",
+      "category": "cardio",
+      "stage": "guideline",
+      "audience": "general",
+      "headline": "Start heart health early to prevent disease across life",
+      "summary": "The 2026 ACC/AHA guideline recommends beginning cardiovascular prevention in childhood and during pregnancy. It emphasizes teamwork among doctors across specialties for lifelong risk management.",
+      "why_it_matters": "Talk to your doctor about heart health starting in childhood and during pregnancy to reduce long-term risk.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43165632/",
+      "factor_slug": "early_intervention",
+      "outcome_slug": "cardiovascular_disease",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "heart-healthy behaviors, comanagement across specialties, personalized risk assessment",
+        "summary": "The 2026 ACC/AHA/Multisociety Guideline on Primary Prevention of Cardiovascular Disease recommends starting cardiovascular prevention in childhood and during pregnancy. It emphasizes teamwork among pediatricians, obstetrician-gynecologists, internists, family medicine physicians, and other primary care clinicians for lifelong risk management. Risk assessment should be personalized using life stage, sex/gender-specific factors, risk enhancers, and social drivers of health. Pharmacotherapy should generally be reserved for when risk factors are not adequately controlled with lifestyle alone. Shared decision-making and heart-healthy behaviors are central to prevention.",
+        "key_findings": [
+          "Start prevention early to achieve the greatest benefit over a lifetime.",
+          "Comanagement across specialties is recommended for optimal primary prevention.",
+          "Personalized risk assessment should account for life stage, sex/gender, risk enhancers, and social drivers of health.",
+          "10- and 30-year cardiovascular risk can be estimated using Predicting Risk of Cardiovascular Disease Events equations.",
+          "Selective coronary artery calcium assessment can inform treatment initiation, deferral, intensity, and reassessment."
+        ],
+        "study": {
+          "trial_name": "2026 ACC/AHA/Multisociety Guideline on Primary Prevention of Cardiovascular Disease",
+          "design": "Clinical Primer"
+        },
+        "regulatory_status": "Guideline by ACC/AHA/Multisociety",
+        "caveats": [
+          "No specific trial data provided for the guideline recommendations.",
+          "No direct evidence on long-term outcomes from early intervention in childhood or pregnancy."
+        ],
+        "next_steps": "Integration into clinical practice across primary care and specialty settings.",
+        "who_it_applies_to": "All individuals across the life course, particularly children, adolescents, and pregnant people, with a focus on lifelong cardiovascular risk management.",
+        "evidence": [],
+        "source_chars": 1420,
+        "enriched_at": "2026-12-12",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.40)",
+          "caveat: unsupported wording (0.29)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "cardiovascular_risk",
+          "name": "Cardiovascular risk",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 4662,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Cardiovascular risk",
+            "summary": "Aerobic exercise may reduce cardiovascular risk in spinal cord-injured individuals through improved autonomic control and vascular adaptations.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 7
+          },
+          {
+            "id": 5881,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Yoga",
+            "outcome": "Cardiovascular risk",
+            "summary": "The review evaluated the certainty of evidence for yoga reducing cardiovascular risk, based on systematic reviews of RCTs.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          },
+          {
+            "id": 2157,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Cardiovascular risk",
+            "summary": "Increased GLP-1 utilization was linked to improved cardiovascular outcomes, though direct evidence was not detailed in the abstract.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 4663,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Resistance training",
+            "outcome": "Cardiovascular risk",
+            "summary": "Resistance training consistently reduces cardiovascular risk markers in adults, including improvements in blood pressure, lipid profiles, insulin sensitivity, and body composition. A 2026 meta-analysis of RCTs (n=1,184) ",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 3505,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Dietary polyphenols",
+            "outcome": "Cardiovascular risk",
+            "summary": "Polyphenols from grapes and berries are associated with reduced cardiovascular risk markers.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 6378,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Sugar-sweetened beverages",
+            "outcome": "Cardiovascular risk",
+            "summary": "High intake of sugar-sweetened beverages is associated with increased cardiovascular risk.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 4
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 23,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_5661122da8a77c5f",
+      "published_at": "2026-12-10",
+      "category": "cardio",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "HIV patients show hidden heart vessel damage despite treatment",
+      "summary": "People with HIV on effective treatment still have impaired coronary blood vessel function. This damage is linked to early signs of heart tissue changes.",
+      "why_it_matters": "Even with controlled HIV, regular heart checks may be needed to catch early damage.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43164095/",
+      "factor_slug": "hiv",
+      "outcome_slug": "coronary_endothelial_dysfunction",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "",
+        "summary": "In a cross-sectional study of 97 people, those with HIV on effective antiretroviral therapy showed significantly impaired coronary endothelial function compared to people without HIV, despite no difference in systemic endothelial function or myocardial T1\u03c1 values. Coronary blood vessel response to stress was measured using cardiac magnetic resonance imaging with isometric handgrip stress. Impaired coronary function was not linked to detectable changes in heart tissue fibrosis or inflammation as measured by T1\u03c1 mapping.",
+        "key_findings": [
+          "Myocardial T1\u03c1 values did not differ significantly between people with HIV and those without HIV",
+          "No significant relationship was found between coronary endothelial function or systemic endothelial function and myocardial T1\u03c1 values"
+        ],
+        "study": {
+          "design": "cross-sectional",
+          "participants": "97 participants (68 with HIV, 29 without HIV)",
+          "comparator": "people without HIV",
+          "primary_endpoint": "Coronary endothelial function (CEF) measured by percent change in coronary cross-sectional area and coronary blood flow during stress"
+        },
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "People with HIV on effective antiretroviral therapy, without known clinical or obstructive coronary artery disease",
+        "evidence": [],
+        "source_chars": 2252,
+        "enriched_at": "2026-12-12",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.57)",
+          "finding: 95",
+          "finding: 95",
+          "finding: 95",
+          "caveat: unsupported wording (0.20)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.33)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "endothelial_dysfunction_fmd",
+          "name": "Endothelial dysfunction by flow-mediated dilation",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 3266,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Resistance training",
+            "outcome": "Endothelial dysfunction by flow-mediated dilation",
+            "summary": "Several small randomized and cohort studies suggest resistance and isometric exercise training can improve flow-mediated dilation (FMD), a marker of endothelial health, across different populations including people with ",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 8
+          },
+          {
+            "id": 3262,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Endothelial dysfunction by flow-mediated dilation",
+            "summary": "Aerobic exercise modestly improves endothelial function as measured by flow-mediated dilation (FMD), with a 2018 meta-analysis showing a ~1.2 percentage-point increase in FMD. The effect is consistent across most RCTs in",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 7
+          },
+          {
+            "id": 5082,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Omega-3 supplementation",
+            "outcome": "Endothelial dysfunction by flow-mediated dilation",
+            "summary": "Across three independent meta-analyses spanning 2012-2024 (pooling roughly 900-2,400 participants each), omega-3 supplementation consistently improved flow-mediated dilation (FMD), a standard measure of endothelial funct",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 5
+          },
+          {
+            "id": 5603,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "High-intensity interval training",
+            "outcome": "Endothelial dysfunction by flow-mediated dilation",
+            "summary": "HIIT freestyle swimming may improve endothelial function in obese college students.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 2780,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Berries",
+            "outcome": "Endothelial dysfunction by flow-mediated dilation",
+            "summary": "Acute and chronic anthocyanin intake improved flow-mediated dilation (FMD) in RCTs.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 5779,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Dietary polyphenols",
+            "outcome": "Endothelial dysfunction by flow-mediated dilation",
+            "summary": "Polyphenols improve endothelial function by modulating inflammatory and oxidative stress pathways.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 33,
         "factor_total": 0
       }
     },
