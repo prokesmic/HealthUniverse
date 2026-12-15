@@ -1,8 +1,450 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "items": [
+    {
+      "id": "br_d04d13ae225be961",
+      "published_at": "2026-12-14",
+      "category": "other",
+      "stage": "phase2",
+      "audience": "general",
+      "headline": "New drug shrinks blood vessel lesions in rare disorder",
+      "summary": "In a small trial, a new drug reduced lesions in patients with a rare blood vessel disorder. Results are promising but need confirmation in a larger study.",
+      "why_it_matters": "People with this rare condition may have a new treatment option if ongoing trials confirm benefits.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/14/vascular-anomalies-blood-vessels-relay-therapeutics-zovegalisib-ash/?utm_campaign=rss",
+      "factor_slug": "zovegalisib",
+      "outcome_slug": "vascular_anomalies",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "",
+        "summary": "The findings are promising but require confirmation in a larger trial. The drug is being evaluated as a potential second treatment option for this rare disorder.",
+        "key_findings": [],
+        "study": {},
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "An expanded trial is needed to confirm the results.",
+        "who_it_applies_to": "Patients with a rare blood vessel disorder (vascular anomalies)",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "40152704",
+            "title": "Somatic Uniparental Disomy of PTEN in Endothelial Cells Causes Vascular Malformations in Patients with PTEN Hamartoma Tumor Syndrome.",
+            "journal": "Cancer discovery",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40152704/"
+          }
+        ],
+        "source_chars": 138,
+        "enriched_at": "2026-12-15",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: 2",
+          "summary: unsupported wording (0.50)",
+          "summary: unsupported wording (0.40)",
+          "study.design: 2",
+          "study.participants: unsupported wording (0.25)",
+          "intervention: unsupported wording (0.00)",
+          "finding: unsupported wording (0.25)",
+          "finding: unsupported wording (0.20)",
+          "finding: unsupported wording (0.00)",
+          "finding: unsupported wording (0.00)",
+          "finding: unsupported wording (0.00)",
+          "caveat: 2",
+          "caveat: unsupported wording (0.33)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_a2df7fefc9cb0260",
+      "published_at": "2026-12-14",
+      "category": "neuro",
+      "stage": "guideline",
+      "audience": "general",
+      "headline": "New guideline updates stroke treatment options",
+      "summary": "A new guideline recommends a different clot-busting drug as a standard option for acute ischemic stroke. It also extends the time window for treatment in some patients.",
+      "why_it_matters": "If you or someone you know has a stroke, knowing the updated treatment window could save time and improve recovery chances.",
+      "graphic": {
+        "kind": "bar_delta",
+        "bars": [
+          {
+            "label": "Functional Independence (mRS 0\u20131)",
+            "treatment": 72.7,
+            "control": 70.3
+          }
+        ],
+        "unit": "%",
+        "treatment_label": "Tenecteplase",
+        "control_label": "Alteplase"
+      },
+      "strength": 0.95,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43186063/",
+      "factor_slug": "tenecteplase",
+      "outcome_slug": "stroke_outcome",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "tenecteplase",
+        "summary": "A new guideline recommends tenecteplase as a standard alternative to alteplase for treating acute ischemic stroke. The recommendation is based on a trial showing tenecteplase was noninferior to alteplase in achieving functional independence at 90 days. The guideline also extends the time window for intravenous thrombolysis to 9 hours from last known well, and up to 24 hours in selected patients with large-vessel occlusion and salvageable brain tissue. These updates apply to adults with acute ischemic stroke who meet imaging and time criteria. The guideline also includes new pediatric reperfusion recommendations and expands endovascular thrombectomy eligibility.",
+        "key_findings": [
+          "Tenecteplase was noninferior to alteplase for functional independence at 90 days (RR 1.03, 95% CI 0.97\u20131.09).",
+          "72.7% of patients receiving tenecteplase had mRS 0\u20131 at 90 days (532/732).",
+          "70.3% of patients receiving alteplase had mRS 0\u20131 at 90 days (515/733).",
+          "Symptomatic intracerebral hemorrhage occurred in 1.2% of both groups.",
+          "90-day mortality was 4.6% with tenecteplase and 5.8% with alteplase."
+        ],
+        "study": {
+          "trial_name": "ORIGINAL Randomized Clinical Trial",
+          "design": "multicenter, active-controlled, parallel-group, randomized, open-label, blinded end point, noninferiority trial",
+          "participants": "1489 patients (1465 in full analysis set)",
+          "comparator": "alteplase (0.9 mg/kg)",
+          "primary_endpoint": "proportion of patients with mRS score of 0 or 1 at day 90",
+          "follow_up": "90 days"
+        },
+        "regulatory_status": "Recommended in 2026 AHA/ASA Guideline as a formal alternative to alteplase",
+        "caveats": [
+          "Trial conducted in China; generalizability to other populations not confirmed.",
+          "No data on long-term outcomes beyond 90 days.",
+          "Safety outcomes included symptomatic intracerebral hemorrhage and mortality, but no detailed analysis of quality of life.",
+          "Tenecteplase not yet approved by FDA for stroke in the U.S."
+        ],
+        "next_steps": "Implementation of guideline recommendations in clinical practice; further real-world evaluation of tenecteplase use.",
+        "who_it_applies_to": "Adults with acute ischemic stroke within 4.5 hours of symptom onset who are eligible for intravenous thrombolysis.",
+        "evidence": [
+          {
+            "pmid": "39264623",
+            "title": "Tenecteplase vs Alteplase for Patients With Acute Ischemic Stroke: The ORIGINAL Randomized Clinical Trial.",
+            "journal": "JAMA",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39264623/"
+          },
+          {
+            "pmid": "40773205",
+            "title": "Alteplase for Acute Ischemic Stroke at 4.5 to 24 Hours: The HOPE Randomized Clinical Trial.",
+            "journal": "JAMA",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40773205/"
+          }
+        ],
+        "source_chars": 1331,
+        "enriched_at": "2026-12-15",
+        "model": "qwen3:30b-instruct"
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "stroke_outcomes",
+          "name": "Stroke outcomes",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 1923,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Left atrial appendage occlusion for atrial fibrillation",
+            "outcome": "Stroke outcomes",
+            "summary": "The best evidence supports LAA occlusion as a viable stroke-prevention alternative rather than a clearly superior universal replacement for anticoagulation. Stroke efficacy is broadly comparable, with an advantage mainly",
+            "effect": "Updated randomized-trial meta-analysis found lower all-stroke risk with left atrial appendage closure than oral anticoagulation and substantially fewer hemorrhagic strokes. A 4-trial long-term meta-analysis also showed less hemorrhagic stroke (RR 0.34) without more thromboembolic events, and the OPTION trial after AF ablation showed noninferior death, stroke, or systemic embolism with lower major or clinically relevant bleeding.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 6410,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Daily walking (steps)",
+            "outcome": "Stroke outcomes",
+            "summary": "Daily walking activity was associated with improved poststroke recovery outcomes.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 4712,
+            "tier": "D",
+            "direction": "harmful",
+            "factor": "Short sleep duration (<6h)",
+            "outcome": "Stroke outcomes",
+            "summary": "Pre-stroke short sleep symptoms were associated with worse neurological outcomes after stroke.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 4713,
+            "tier": "D",
+            "direction": "harmful",
+            "factor": "Long sleep duration (>9h)",
+            "outcome": "Stroke outcomes",
+            "summary": "Pre-stroke long sleep symptoms were associated with worse neurological outcomes after stroke.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 4714,
+            "tier": "D",
+            "direction": "harmful",
+            "factor": "Low sleep regularity",
+            "outcome": "Stroke outcomes",
+            "summary": "Low sleep regularity was associated with worse neurological outcomes after stroke.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 2026,
+            "tier": "D",
+            "direction": "harmful",
+            "factor": "Frailty index",
+            "outcome": "Stroke outcomes",
+            "summary": "The study aims to evaluate the impact of suboptimal risk factor management on outcomes stratified by frailty status in a large Welsh e-cohort.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 7,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_853609a3fd968756",
+      "published_at": "2026-12-14",
+      "category": "metabolic",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New GLP-1 pill approved for Type 2 diabetes",
+      "summary": "The FDA has approved a new oral GLP-1 pill for treating Type 2 diabetes. This approval expands access to a drug previously used for obesity.",
+      "why_it_matters": "People with Type 2 diabetes now have a new oral medication option that may help control blood sugar and weight.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/14/biotech-news-eli-lilly-glp-1-pill-wins-another-fda-approval/?utm_campaign=rss",
+      "factor_slug": "glp-1_pill",
+      "outcome_slug": "type_2_diabetes",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Foundayo",
+        "summary": "The FDA has approved Eli Lilly\u2019s oral GLP-1 pill, Foundayo, for the treatment of Type 2 diabetes.",
+        "key_findings": [],
+        "study": {},
+        "regulatory_status": "FDA approved for Type 2 diabetes",
+        "caveats": [],
+        "next_steps": "The drug is now available for use in patients with Type 2 diabetes in the U.S.",
+        "who_it_applies_to": "Adults with Type 2 diabetes",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "40960239",
+            "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist for Obesity Treatment.",
+            "journal": "The New England journal of medicine",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40960239/"
+          },
+          {
+            "pmid": "40544435",
+            "title": "Orforglipron, an Oral Small-Molecule GLP-1 Receptor Agonist, in Early Type 2 Diabetes.",
+            "journal": "The New England journal of medicine",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40544435/"
+          },
+          {
+            "pmid": "37351564",
+            "title": "Daily Oral GLP-1 Receptor Agonist Orforglipron for Adults with Obesity.",
+            "journal": "The New England journal of medicine",
+            "year": "2023",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37351564/"
+          }
+        ],
+        "source_chars": 249,
+        "enriched_at": "2026-12-15",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.50)",
+          "summary: unsupported wording (0.38)",
+          "summary: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.33)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "t2d",
+          "name": "Type 2 diabetes",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 3089,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Sugar-sweetened beverages",
+            "outcome": "Type 2 diabetes",
+            "summary": "Sugar taxation on beverages is associated with reduced sugar intake and lower risk of type 2 diabetes.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 33
+          },
+          {
+            "id": 1248,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Ultra-processed food",
+            "outcome": "Type 2 diabetes",
+            "summary": "Increased consumption of ultra-processed foods is associated with a dose-dependent risk of type 2 diabetes.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 29
+          },
+          {
+            "id": 2156,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Type 2 diabetes",
+            "summary": "GLP-1 receptor agonists (GLP-1 RAs) are associated with improved glycemic control and reduced type 2 diabetes (T2D) risk across multiple study designs. A 2026 meta-analysis of oral small-molecule GLP-1RAs (n \u2248 10,000) de",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 21
+          },
+          {
+            "id": 341,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Mediterranean diet pattern",
+            "outcome": "Type 2 diabetes",
+            "summary": "Pooled meta-analytic evidence link mediterranean diet pattern to lower risk of type 2 diabetes in general adult. The average effect is usually small rather than dramatic, so this edge is better read as a risk modifier th",
+            "effect": "Pooled meta-analytic evidence suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "verified_evidence",
+            "n_evidence": 18
+          },
+          {
+            "id": 20,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Whole grains",
+            "outcome": "Type 2 diabetes",
+            "summary": "Eating more whole grains (e.g., oats, whole wheat, brown rice, rye) is consistently associated with a meaningful reduction in the risk of developing type 2 diabetes. The evidence is among the strongest in nutritional epi",
+            "effect": "RR = 0.74 (95% CI: 0.69, 0.80) (Ye 2012)",
+            "review": "verified_evidence",
+            "n_evidence": 15
+          },
+          {
+            "id": 24,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Short sleep duration (<6h)",
+            "outcome": "Type 2 diabetes",
+            "summary": "Sleeping fewer than 6 hours per night is consistently associated with a roughly 37% higher risk of developing type 2 diabetes compared with sleeping 7\u20138 hours. This relationship has been confirmed across multiple large m",
+            "effect": "RR ~1.37 (95% CI 1.22\u20131.53) for T2D with <6h sleep vs 7\u20138h (pooled meta-analyses)",
+            "review": "verified_evidence",
+            "n_evidence": 15
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 86,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_0ee0a94b7e6b8154",
+      "published_at": "2026-12-14",
+      "category": "cardio",
+      "stage": "guideline",
+      "audience": "general",
+      "headline": "New guidelines update care for hypertrophic cardiomyopathy",
+      "summary": "The 2026 AHA/ACC guidelines provide updated recommendations for managing hypertrophic cardiomyopathy based on the latest evidence. They aim to improve diagnosis, treatment, and long-term outcomes for patients.",
+      "why_it_matters": "Know that updated guidelines now offer clearer, evidence-based care for this inherited heart condition.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43186068/",
+      "factor_slug": "hypertrophic_cardiomyopathy_management",
+      "outcome_slug": "hypertrophic_cardiomyopathy",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "",
+        "summary": "The 2026 AHA/ACC/AMSSM/HRS/PACES/SCMR guideline provides updated recommendations for managing hypertrophic cardiomyopathy based on a comprehensive review of evidence published through May 2023. The guideline updates the 2020 recommendations with new data on diagnosis, treatment, and long-term management. The recommendations are intended for use by clinicians managing patients with hypertrophic cardiomyopathy.",
+        "key_findings": [],
+        "study": {},
+        "regulatory_status": "Guideline issued by AHA/ACC/AMSSM/HRS/PACES/SCMR",
+        "caveats": [
+          "The guideline is based on a synthesis of existing evidence, not a new clinical trial.",
+          "Recommendations may not apply to all subtypes of hypertrophic cardiomyopathy.",
+          "Evidence was limited to studies published in English and indexed in major databases."
+        ],
+        "next_steps": "Clinicians are expected to adopt the updated recommendations in routine practice. Further research may be needed to validate specific recommendations in diverse populations.",
+        "who_it_applies_to": "",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "41184097",
+            "title": "Role of multi-modality cardiac imaging in the management of patients with hypertrophic cardiomyopathy in 2025. A Clinical Consensus Statement of the European Association of Cardiovascular Imaging (EACVI) of the ESC.",
+            "journal": "European heart journal. Cardiovascular Imaging",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41184097/"
+          },
+          {
+            "pmid": "41837112",
+            "title": "Heart Failure in Hypertrophic Cardiomyopathy.",
+            "journal": "Cardiac failure review",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41837112/"
+          },
+          {
+            "pmid": "42383099",
+            "title": "Real-World Evaluation of Guideline-Directed Treatments in Patients With Obstructive Hypertrophic Cardiomyopathy in Germany.",
+            "journal": "Clinical Medicine Insights. Cardiology",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42383099/"
+          }
+        ],
+        "source_chars": 1276,
+        "enriched_at": "2026-12-15",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.33)",
+          "summary: unsupported wording (0.40)",
+          "caveat: unsupported wording (0.00)",
+          "who_it_applies_to: unsupported wording (0.33)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
     {
       "id": "br_1bfd55577e2d1754",
       "published_at": "2026-12-13",
