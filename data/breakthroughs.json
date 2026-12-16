@@ -1,8 +1,908 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "items": [
+    {
+      "id": "br_a809fc7dbde555a7",
+      "published_at": "2026-12-16",
+      "category": "oncology",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "FDA approves first blood test to screen for multiple cancers",
+      "summary": "The Galleri blood test, approved for adults 50 and older, detects signs of multiple cancer types from a single blood draw. It is intended for people not already being evaluated for cancer.",
+      "why_it_matters": "If you're 50 or older and want early cancer screening, talk to your doctor about this new blood test option.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "FDA Approvals",
+      "source_url": "http://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+      "factor_slug": "galleri_blood_test",
+      "outcome_slug": "multi_cancer_detection",
+      "edge_id": 1901,
+      "is_orphan": false,
+      "detail": {
+        "intervention": "Galleri blood test",
+        "summary": "The FDA approved Galleri, a blood test that detects signs of multiple cancer types from a single blood draw in adults aged 50 and older who are not being evaluated for cancer. It was tested in two large clinical studies: PATHFINDER 2 and NHS-Galleri. The test detected cancer signals in 35% of cases in PATHFINDER 2 and 31.6% in NHS-Galleri, with very high negative results in cancer-free participants. It also predicted the likely origin of cancer signals in positive cases.",
+        "key_findings": [
+          "Galleri detected cancer in 35% of cases in PATHFINDER 2 over 12 months.",
+          "Galleri returned a negative result in 99.85% of cancer-free participants in PATHFINDER 2.",
+          "In PATHFINDER 2, 77% of positive results were confirmed to be cancer.",
+          "False-positive rate was 0.15% in PATHFINDER 2 and 0.26% in NHS-Galleri.",
+          "Galleri detected cancer signals in 31.6% of cases in NHS-Galleri."
+        ],
+        "study": {
+          "trial_name": "PATHFINDER 2 and NHS-Galleri",
+          "participants": "Approximately 35,000 adults in the U.S. and Canada (PATHFINDER 2); over 140,000 adults in the U.K. (NHS-Galleri)",
+          "primary_endpoint": "Cancer detection rate and specificity"
+        },
+        "regulatory_status": "FDA approved via premarket approval (PMA) pathway",
+        "caveats": [
+          "False positive results may cause unnecessary anxiety and invasive follow-up procedures.",
+          "False negative results may provide false reassurance and delay cancer diagnosis.",
+          "A 'No Cancer Signal Detected' result does not rule out cancer.",
+          "Performance varies by cancer type and stage, with lower sensitivity in early-stage cancers."
+        ],
+        "next_steps": "Healthcare providers and patients will decide whether to use the test based on individual risk and clinical context.",
+        "who_it_applies_to": "Adults aged 50 and older who are not already being evaluated for cancer",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "39898371",
+            "title": "Multi-cancer early detection tests for general population screening: a systematic literature review.",
+            "journal": "Health technology assessment (Winchester, England)",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39898371/"
+          },
+          {
+            "pmid": "41173830",
+            "title": "Real-world data and clinical experience from over 100,000 multi-cancer early detection tests.",
+            "journal": "Nature communications",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41173830/"
+          },
+          {
+            "pmid": "36230741",
+            "title": "Cell-Free DNA-Based Multi-Cancer Early Detection Test in an Asymptomatic Screening Population (NHS-Galleri): Design of a Pragmatic, Prospective Randomised Controlled Trial.",
+            "journal": "Cancers",
+            "year": "2022",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36230741/"
+          }
+        ],
+        "source_chars": 5890,
+        "enriched_at": "2026-12-16",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.design: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": {
+          "slug": "galleri_cfdna_assay",
+          "name": "Galleri cfDNA assay",
+          "relation": "same"
+        },
+        "outcome": {
+          "slug": "cancer_detection",
+          "name": "Cancer detection",
+          "relation": "same"
+        },
+        "pair": [
+          {
+            "id": 1901,
+            "tier": "C",
+            "direction": "mixed",
+            "factor": "Galleri cfDNA assay",
+            "outcome": "Cancer detection outcomes",
+            "summary": "Galleri looks operationally useful for triaging workup after a positive test, especially because tissue-of-origin prediction is fairly accurate, but the assay still misses many cancers and does not yet have randomized mo",
+            "effect": "The Galleri targeted-methylation cfDNA assay has shown high specificity and clinically useful cancer-signal-origin prediction, with a roughly 38% positive predictive value in PATHFINDER and 87% cancer-signal-origin accuracy in reported real-world cases, but sensitivity remains incomplete and clinical utility is still being defined.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "outcome_edges": [
+          {
+            "id": 1996,
+            "tier": "B",
+            "direction": "mixed",
+            "factor": "Transient elastography for HCC high-risk screening",
+            "outcome": "Cancer detection",
+            "summary": "This edge is mixed rather than simply protective because transient elastography helps identify who is more likely to develop HCC, but it does not directly detect tumors with the specificity or workflow of an imaging scre",
+            "effect": "Transient elastography is a useful high-risk stratification tool for hepatocellular carcinoma, with higher liver stiffness consistently tracking future HCC development, but it is not a stand-alone HCC detection test and should be viewed as a surveillance-enrichment rather than a replacement for standard imaging surveillance.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 1952,
+            "tier": "C",
+            "direction": "mixed",
+            "factor": "Multi-cancer early detection blood testing",
+            "outcome": "Cancer detection",
+            "summary": "The near-term evidence is promising but incomplete. These blood tests can find additional cancers, including cancers without established screening programs, yet the field is still operating in a detection-and-workup phas",
+            "effect": "Prospective MCED blood-test studies show that adding a single blood draw can detect otherwise unscreened cancers and produce nontrivial true-positive yields, but detection rates remain low at the population level, false positives still occur, and no completed trial has yet shown a mortality benefit.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 2,
+        "factor_total": 1
+      }
+    },
+    {
+      "id": "br_952b5f3fe1839780",
+      "published_at": "2026-12-16",
+      "category": "other",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "FDA approves first treatment for severe Sj\u00f6gren\u2019s disease",
+      "summary": "The FDA has approved the first treatment for severe Sj\u00f6gren\u2019s disease, a chronic autoimmune condition. This marks the first regulatory approval for this condition, offering a new option for patients with significant symptoms.",
+      "why_it_matters": "People with severe Sj\u00f6gren\u2019s disease now have access to a treatment approved by the FDA for the first time.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "FDA Approvals",
+      "source_url": "http://www.fda.gov/news-events/press-announcements/fda-approves-first-treatment-severe-sjogrens-disease-chronic-autoimmune-condition",
+      "factor_slug": "treatment_for_sjogrens",
+      "outcome_slug": "severe_sjogrens_disease",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Khondaya (ianalumab-bdux)",
+        "summary": "The FDA has approved Khondaya (ianalumab-bdux) injection as the first treatment for adults with severe Sj\u00f6gren\u2019s disease. The drug was tested in two clinical trials involving adults with moderate to severe Sj\u00f6gren\u2019s disease, who received either Khondaya or placebo via subcutaneous injection every 4 weeks for 48 weeks. Patients treated with Khondaya showed meaningful reductions in disease activity across multiple organ systems, including joints, lungs, kidneys, and the nervous system, compared to placebo. The drug works by depleting B cells, which are involved in driving the immune system\u2019s attack on the body\u2019s tissues.",
+        "key_findings": [
+          "Meaningful reductions in disease activity across multiple organ systems in patients with severe Sj\u00f6gren\u2019s disease treated with Khondaya compared to placebo",
+          "Khondaya reduces the number of B cells, a type of immune cell central to disease progression",
+          "Treatment administered as a subcutaneous injection once every 4 weeks",
+          "Adverse reactions included systemic injection-related reactions (fever, headache, chills, fatigue, muscle aches) and local injection site reactions (skin discoloration, thickening, pain, itching)",
+          "Increased risk of infection and lower-than-normal levels of certain white blood cells were reported"
+        ],
+        "study": {
+          "trial_name": "NCT05350072 and NCT05349214",
+          "participants": "adults with moderate to severe Sj\u00f6gren\u2019s disease",
+          "comparator": "placebo",
+          "follow_up": "48 weeks"
+        },
+        "regulatory_status": "FDA approved",
+        "caveats": [
+          "Adverse reactions include increased risk of infection and lower white blood cell counts",
+          "Side effects included systemic and local injection-related reactions",
+          "No data on long-term safety or effectiveness beyond 48 weeks",
+          "The trials did not report specific numerical outcomes for individual organ systems"
+        ],
+        "next_steps": "The drug is now available for patients with severe Sj\u00f6gren\u2019s disease in the U.S.",
+        "who_it_applies_to": "Adults with severe Sj\u00f6gren\u2019s disease",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "34861168",
+            "title": "Safety and efficacy of subcutaneous ianalumab (VAY736) in patients with primary Sj\u00f6gren's syndrome: a randomised, double-blind, placebo-controlled, phase 2b dose-finding trial.",
+            "journal": "Lancet (London, England)",
+            "year": "2022",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34861168/"
+          }
+        ],
+        "source_chars": 3205,
+        "enriched_at": "2026-12-16",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.design: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_da591cb58dccc381",
+      "published_at": "2026-12-15",
+      "category": "cardio",
+      "stage": "preclinical",
+      "audience": "general",
+      "headline": "Fat around the heart increases in heart failure patients",
+      "summary": "Epicardial fat tissue was found to expand and infiltrate heart muscle in patients with heart failure. The study compared 12 healthy donors to 32 patients with dilated cardiomyopathy.",
+      "why_it_matters": "Excess fat around the heart may worsen heart failure\u2014maintaining a healthy weight could help protect heart function.",
+      "graphic": null,
+      "strength": 0.9,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43190330/",
+      "factor_slug": "epicardial_adipose_tissue",
+      "outcome_slug": "heart_failure",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "",
+        "summary": "The study found that EAT thickness increased significantly in both left and right ventricles in heart failure patients compared to controls. EAT also infiltrated the heart muscle more in patients with heart failure, especially in the left ventricle. Cellular and molecular analyses revealed altered cell types and pathogenic pathways in diseased EAT, including lipotoxicity and reduced angiotensin-converting enzyme 2 levels.",
+        "key_findings": [
+          "Mean EAT thickness in controls: 1.12 mm (left ventricle); DCM: 2.82 mm; IHD: 3.43 mm (P<0.05)",
+          "Mean EAT thickness in controls: 1.76 mm (right ventricle); DCM: 4.68 mm; IHD: 3.86 mm (P<0.05)",
+          "EAT infiltration into left ventricular myocardium: controls 0.62%; DCM 7.45%; IHD 6.35% (P<0.005)",
+          "EAT infiltration into right ventricular myocardium: controls 10.72%; DCM 24.12% (P=0.02); IHD 23.64% (P=0.03)",
+          "Reduced pericytes in EAT compared to underlying myocardium"
+        ],
+        "study": {
+          "trial_name": "Epicardial Adipose Tissue Expansion and Myocardial Infiltration in Human Heart Failure",
+          "participants": "12 healthy donors, 32 patients with dilated cardiomyopathy, 22 patients with ischemic heart disease",
+          "comparator": "healthy donors",
+          "primary_endpoint": "EAT thickness and myocardial infiltration"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "No data on clinical outcomes or treatment implications"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Patients with heart failure, specifically those with dilated cardiomyopathy or ischemic heart disease",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "35296869",
+            "title": "Epicardial adipose tissue in contemporary cardiology.",
+            "journal": "Nature reviews. Cardiology",
+            "year": "2022",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35296869/"
+          },
+          {
+            "pmid": "36394512",
+            "title": "Connecting epicardial adipose tissue and heart failure with preserved ejection fraction: mechanisms, management and modern perspectives.",
+            "journal": "European journal of heart failure",
+            "year": "2022",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36394512/"
+          },
+          {
+            "pmid": "38310880",
+            "title": "Epicardial Adipose Tissue and Heart Failure, Friend or Foe?",
+            "journal": "Diabetes & metabolism journal",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38310880/"
+          }
+        ],
+        "source_chars": 2573,
+        "enriched_at": "2026-12-16",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: 54",
+          "study.design: unsupported wording (0.50)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.20)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "heart_failure",
+          "name": "Heart failure",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 1247,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Heart failure",
+            "summary": "Observational and preclinical evidence suggests aerobic exercise lowers heart failure risk, but most data come from specific patient groups (diabetics post-PCI, diabetic cardiomyopathy) or animal models rather than the g",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          },
+          {
+            "id": 729,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "SGLT2 inhibitors",
+            "outcome": "Heart failure",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2026 Bodea meta analysis in J Clin Med already points to sglt2 inhibitors tracks with lower risk or better outcomes, and l",
+            "effect": "The strongest quantitative studies point in a protective direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 2141,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Heart failure",
+            "summary": "Benefit is observed in obesity-associated heart failure with preserved ejection fraction.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 3546,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "ACE inhibitors",
+            "outcome": "Heart failure",
+            "summary": "Renin-angiotensin system inhibitors were linked to lower 1-year mortality.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 3547,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Beta blockers",
+            "outcome": "Heart failure",
+            "summary": "Beta-blockers were associated with reduced 1-year mortality.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 5131,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "CPAP for obstructive sleep apnea",
+            "outcome": "Heart failure",
+            "summary": "HFrEF pharmacotherapy withdrawal was safe in patients with recovered atrial fibrillation-mediated cardiomyopathy post-ablation, with no detriment to functional status or quality of life.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 2
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 25,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_e7f7d57ac40616b0",
+      "published_at": "2026-12-15",
+      "category": "oncology",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "Stopping bone drugs after 2 years safe for some cancer patients",
+      "summary": "A trial found that stopping bone-modifying drugs after two years did not increase bone fractures in breast or prostate cancer patients with bone metastases. The results support reducing treatment intensity without worsening outcomes.",
+      "why_it_matters": "Patients with advanced cancer may be able to safely reduce or stop long-term bone drugs, lowering side effects and treatment burden.",
+      "graphic": null,
+      "strength": 0.9,
+      "source_name": "JCO",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43191931/",
+      "factor_slug": "bone_modifying_agent",
+      "outcome_slug": "symptomatic_skeletal_events",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "bone-modifying agents (BMAs) every 24 weeks",
+        "summary": "A randomized phase 3 trial tested whether reducing the frequency of bone-modifying agents (BMAs) from every 4 or 12 weeks to every 24 weeks was safe after more than 2 years of treatment in patients with bone metastases from breast or prostate cancer. The study found that de-escalating to every 24 weeks was noninferior to continuing standard dosing for physical functioning and functional interference from bone pain. Skeletal-related event rates, skeletal morbidity, quality of life, and toxicity were similar between groups. These results suggest that treatment intensity can be reduced without worsening outcomes in selected patients.",
+        "key_findings": [
+          "Mean difference in physical functioning (PF) was 1.0 (97.5% CI, -2.7 to 4.7), meeting noninferiority criteria.",
+          "Mean difference in functional interference (FI) was 1.9 (97.5% CI, -2.2 to 6.0), meeting noninferiority criteria.",
+          "Skeletal-related event (SSE) rates were comparable between the standard and de-escalated groups.",
+          "SSE-free survival and health-related quality of life were not significantly different.",
+          "BMA-related toxicity was similar across both treatment arms."
+        ],
+        "study": {
+          "trial_name": "REaCT-Hold Bone-Modifying Agent (BMA)",
+          "design": "multicenter, open-label, noninferiority trial",
+          "participants": "240 patients (218 breast cancer, 22 prostate cancer)",
+          "comparator": "standard dosing (every 4 weeks or every 12 weeks)",
+          "primary_endpoint": "physical functioning (PF) from EORTC QLQ-C30 and functional interference (FI) from EORTC QLQ-BM22",
+          "follow_up": "median follow-up of 23.7 months"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "The trial included only patients who had already received \u22652 years of BMA therapy.",
+          "The study did not assess overall survival or long-term fracture risk beyond 2 years.",
+          "The trial was open-label, which may introduce bias in patient-reported outcomes."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Patients with bone metastases from breast or castration-resistant prostate cancer who have received at least 2 years of bone-modifying agent therapy and are considering dose reduction.",
+        "evidence": [
+          {
+            "pmid": "34045175",
+            "title": "Bone-modifying Agents (BMAs) in Breast Cancer.",
+            "journal": "Clinical breast cancer",
+            "year": "2021",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34045175/"
+          },
+          {
+            "pmid": "36792090",
+            "title": "Systemic Therapies for Metastatic Castration-Resistant Prostate Cancer: An Updated Review.",
+            "journal": "The world journal of men's health",
+            "year": "2023",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36792090/"
+          },
+          {
+            "pmid": "22500564",
+            "title": "Progress in the treatment of bone metastases in cancer patients.",
+            "journal": "Expert opinion on investigational drugs",
+            "year": "2012",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/22500564/"
+          }
+        ],
+        "source_chars": 2156,
+        "enriched_at": "2026-12-16",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.33)",
+          "next_steps: unsupported wording (0.36)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "prostate_cancer",
+          "name": "Prostate cancer",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 95,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Milk",
+            "outcome": "Prostate cancer",
+            "summary": "Multiple large cohort studies and meta-analyses consistently find that men with the highest milk and dairy intake have a modestly elevated risk of prostate cancer compared with those with the lowest intake. The associati",
+            "effect": "RR ~1.09\u20131.32 per high vs. low dairy/milk intake in meta-analyses",
+            "review": "verified_evidence",
+            "n_evidence": 9
+          },
+          {
+            "id": 461,
+            "tier": "B",
+            "direction": "neutral",
+            "factor": "Selenium",
+            "outcome": "Prostate cancer",
+            "summary": "Pooled meta-analytic evidence link selenium to little consistent change in prostate cancer in adult men. The average effect is usually trivial rather than dramatic, so this edge is better read as a risk modifier than a s",
+            "effect": "Pooled meta-analytic evidence do not show a stable clinically large signal for this edge.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 809,
+            "tier": "C",
+            "direction": "mixed",
+            "factor": "Coffee",
+            "outcome": "Prostate cancer",
+            "summary": "The boring answer is that coffee does not clearly move total prostate-cancer incidence very much. Where the signal gets more interesting is fatal disease, where dose-response meta-analysis hints at lower risk, but the ov",
+            "effect": "The overall incidence story is close to null, but some dose-response work suggests coffee may be more relevant for fatal or aggressive prostate cancer than for total prostate-cancer diagnosis.",
+            "review": "verified_evidence",
+            "n_evidence": 9
+          },
+          {
+            "id": 860,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Occupational pesticide exposure",
+            "outcome": "Prostate cancer",
+            "summary": "Meta-analytic evidence generally places occupational pesticide exposure on the harmful side for prostate-cancer risk, though not by a large margin. The strongest reading is cautious: this looks like a small occupational ",
+            "effect": "Pooled studies suggest a small upward shift in prostate-cancer risk with occupational pesticide exposure, but the signal is less settled than for some hematologic malignancies.",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 359,
+            "tier": "C",
+            "direction": "mixed",
+            "factor": "Green tea",
+            "outcome": "Prostate cancer",
+            "summary": "Green tea appears tied to mixed effects on prostate cancer in adult men mainly through pooled meta-analytic evidence. The likely magnitude is modest, which is why the edge is framed conservatively rather than as a headli",
+            "effect": "Pooled meta-analytic evidence point in more than one direction, so no single pooled effect estimate is reliable enough to summarize cleanly.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 816,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Cruciferous vegetables",
+            "outcome": "Prostate cancer",
+            "summary": "The best summary is that higher cruciferous-vegetable intake may be linked to a modestly lower prostate-cancer risk. Reviews across case-control and cohort studies point in the same direction, but the effect is not large",
+            "effect": "The pooled observational signal leans mildly protective, with newer meta-analyses suggesting a dose-responsive association rather than a dramatic risk reduction.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 20,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_b87548a83f5791c9",
+      "published_at": "2026-12-15",
+      "category": "other",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New monthly injection approved for Sj\u00f6gren\u2019s disease",
+      "summary": "The FDA has approved a new monthly injection for Sj\u00f6gren\u2019s disease, the first targeted treatment for the condition. It works by targeting B cells involved in the autoimmune attack.",
+      "why_it_matters": "People with Sj\u00f6gren\u2019s disease now have a new treatment option that directly addresses the underlying immune dysfunction.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "Endpoints News",
+      "source_url": "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment/",
+      "factor_slug": "ianalumab",
+      "outcome_slug": "sjogrens_disease",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Ianalumab",
+        "summary": "The FDA has approved ianalumab (brand name Khondaya) as the first targeted treatment for Sj\u00f6gren\u2019s disease. It is a monthly subcutaneous injection that targets B cells involved in the autoimmune attack. In a phase 2b trial, patients receiving 300 mg every 4 weeks showed sustained improvement in disease activity and symptoms through 52 weeks. Efficacy was maintained in those who continued treatment, with significant reductions in EULAR Sj\u00f6gren's Syndrome Disease Activity Index (ESSDAI) and patient-reported outcomes.",
+        "key_findings": [
+          "In the 300 mg group, ESSDAI score decreased by -1.45 from week 24 to week 52.",
+          "Patient-reported index score improved by -0.46 over the same period.",
+          "Patient global assessment improved by -4.69 points.",
+          "Physician global assessment improved by -6.86 points.",
+          "Injection-site reactions were the only adverse event with a dose-dependent pattern."
+        ],
+        "study": {
+          "trial_name": "VAY736A2201",
+          "design": "randomized, double-blind, placebo-controlled, phase 2b dose-finding trial",
+          "participants": "190 patients with moderate to severe primary Sj\u00f6gren's syndrome (EULAR Sj\u00f6gren's Syndrome Disease Activity Index \u22656, EULAR Sj\u00f6gren's Syndrome Patient Reported Index \u22655)",
+          "comparator": "placebo",
+          "primary_endpoint": "change in ESSDAI score from baseline to week 24",
+          "follow_up": "52 weeks"
+        },
+        "regulatory_status": "FDA approved",
+        "caveats": [
+          "The trial was not phase 3; results are from a phase 2b study.",
+          "Primary endpoint was disease activity (ESSDAI), a composite measure, not a clinical outcome like organ damage.",
+          "The study was funded by Novartis, the drug\u2019s manufacturer."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with moderate to severe primary Sj\u00f6gren\u2019s disease, particularly those with active systemic disease.",
+        "evidence": [
+          {
+            "pmid": "39557617",
+            "title": "Safety and Efficacy of Ianalumab in Patients With Sj\u00f6gren's Disease: 52-Week Results From a Randomized, Placebo-Controlled, Phase 2b Dose-Ranging Study.",
+            "journal": "Arthritis & rheumatology (Hoboken, N.J.)",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39557617/"
+          },
+          {
+            "pmid": "34861168",
+            "title": "Safety and efficacy of subcutaneous ianalumab (VAY736) in patients with primary Sj\u00f6gren's syndrome: a randomised, double-blind, placebo-controlled, phase 2b dose-finding trial.",
+            "journal": "Lancet (London, England)",
+            "year": "2022",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34861168/"
+          }
+        ],
+        "source_chars": 319,
+        "enriched_at": "2026-12-16",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.50)",
+          "caveat: unsupported wording (0.20)",
+          "next_steps: unsupported wording (0.38)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_32dbb8a52c1f8423",
+      "published_at": "2026-12-15",
+      "category": "oncology",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "FDA approves blood test to detect multiple cancers",
+      "summary": "The FDA has approved the Galleri test, a blood test that can detect multiple types of cancer. It is the first such test to receive broad approval for cancer screening.",
+      "why_it_matters": "This test may help catch cancer earlier in people with no symptoms, improving chances of successful treatment.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test/?utm_campaign=rss",
+      "factor_slug": "galleri_test",
+      "outcome_slug": "cancer_detection",
+      "edge_id": 1901,
+      "is_orphan": false,
+      "detail": {
+        "intervention": "Galleri test",
+        "summary": "The FDA has approved the Galleri test, a blood test designed to detect multiple types of cancer. It is the first diagnostic test to receive broad approval for screening across multiple cancer types.",
+        "key_findings": [],
+        "study": {},
+        "regulatory_status": "FDA approved",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "39898371",
+            "title": "Multi-cancer early detection tests for general population screening: a systematic literature review.",
+            "journal": "Health technology assessment (Winchester, England)",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39898371/"
+          },
+          {
+            "pmid": "42776074",
+            "title": "Effect of Screening with Multicancer Early-Detection Test on Late-Stage Cancer Diagnosis.",
+            "journal": "The New England journal of medicine",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42776074/"
+          },
+          {
+            "pmid": "39972134",
+            "title": "Clonal driver neoantigen loss under EGFR TKI and immune selection pressures.",
+            "journal": "Nature",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39972134/"
+          }
+        ],
+        "source_chars": 266,
+        "enriched_at": "2026-12-16",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.43)",
+          "summary: unsupported wording (0.40)",
+          "summary: unsupported wording (0.17)",
+          "caveat: unsupported wording (0.29)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.25)"
+        ]
+      },
+      "corpus": {
+        "factor": {
+          "slug": "galleri_cfdna_assay",
+          "name": "Galleri cfDNA assay",
+          "relation": "same"
+        },
+        "outcome": {
+          "slug": "cancer_detection",
+          "name": "Cancer detection",
+          "relation": "same"
+        },
+        "pair": [
+          {
+            "id": 1901,
+            "tier": "C",
+            "direction": "mixed",
+            "factor": "Galleri cfDNA assay",
+            "outcome": "Cancer detection outcomes",
+            "summary": "Galleri looks operationally useful for triaging workup after a positive test, especially because tissue-of-origin prediction is fairly accurate, but the assay still misses many cancers and does not yet have randomized mo",
+            "effect": "The Galleri targeted-methylation cfDNA assay has shown high specificity and clinically useful cancer-signal-origin prediction, with a roughly 38% positive predictive value in PATHFINDER and 87% cancer-signal-origin accuracy in reported real-world cases, but sensitivity remains incomplete and clinical utility is still being defined.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "outcome_edges": [
+          {
+            "id": 1996,
+            "tier": "B",
+            "direction": "mixed",
+            "factor": "Transient elastography for HCC high-risk screening",
+            "outcome": "Cancer detection",
+            "summary": "This edge is mixed rather than simply protective because transient elastography helps identify who is more likely to develop HCC, but it does not directly detect tumors with the specificity or workflow of an imaging scre",
+            "effect": "Transient elastography is a useful high-risk stratification tool for hepatocellular carcinoma, with higher liver stiffness consistently tracking future HCC development, but it is not a stand-alone HCC detection test and should be viewed as a surveillance-enrichment rather than a replacement for standard imaging surveillance.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 1952,
+            "tier": "C",
+            "direction": "mixed",
+            "factor": "Multi-cancer early detection blood testing",
+            "outcome": "Cancer detection",
+            "summary": "The near-term evidence is promising but incomplete. These blood tests can find additional cancers, including cancers without established screening programs, yet the field is still operating in a detection-and-workup phas",
+            "effect": "Prospective MCED blood-test studies show that adding a single blood draw can detect otherwise unscreened cancers and produce nontrivial true-positive yields, but detection rates remain low at the population level, false positives still occur, and no completed trial has yet shown a mortality benefit.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 2,
+        "factor_total": 1
+      }
+    },
+    {
+      "id": "br_7b52956ab9177a16",
+      "published_at": "2026-12-15",
+      "category": "metabolic",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "Over 1 million Medicare patients received weight-loss drugs",
+      "summary": "More than 1.1 million Medicare beneficiaries received prescriptions for weight-loss drugs in the first five months of a new federal program. The program provides access to medications from Eli Lilly and Novo Nordisk.",
+      "why_it_matters": "This program expands access to weight-loss treatments for millions of older adults, potentially improving long-term health outcomes.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "Endpoints News",
+      "source_url": "https://endpoints.news/more-than-1-million-medicare-users-got-glp-1s-under-us-weight-loss-access-program/",
+      "factor_slug": "glp_1_weight_loss_drugs",
+      "outcome_slug": "obesity_management",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Semaglutide",
+        "summary": "More than 1.1 million Medicare beneficiaries received prescriptions for weight-loss drugs in the first five months of a federal program offering access to GLP-1 medications from Eli Lilly and Novo Nordisk. The program, known as the $50-copay Bridge program, provides coverage for these drugs. The effectiveness and safety of semaglutide in weight management have been studied in multiple clinical trials.",
+        "key_findings": [],
+        "study": {
+          "trial_name": "STEP UP",
+          "design": "randomized, controlled, phase 3b trial, double-blind",
+          "follow_up": "72 weeks"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "The trial was conducted in adults with obesity and without diabetes."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with obesity (BMI \u226530 kg/m\u00b2) without diabetes who are seeking weight loss treatment with semaglutide.",
+        "evidence": [
+          {
+            "pmid": "40961952",
+            "title": "Once-weekly semaglutide 7\u00b72 mg in adults with obesity (STEP UP): a randomised, controlled, phase 3b trial.",
+            "journal": "The lancet. Diabetes & endocrinology",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40961952/"
+          }
+        ],
+        "source_chars": 305,
+        "enriched_at": "2026-12-16",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: 2.4, 7.2",
+          "study.comparator: 2.4",
+          "study.primary_endpoint: 7.2",
+          "finding: 18.7, 3.9, 7.2",
+          "finding: 13.4, 14.8, 16.2, 7.2",
+          "finding: 12.4, 7.2, 83.8",
+          "finding: 15.6, 18.7, 2.4, 3.1, 7.2",
+          "finding: unsupported wording (0.38)",
+          "caveat: unsupported wording (0.38)",
+          "caveat: unsupported wording (0.33)",
+          "caveat: unsupported wording (0.25)",
+          "graphic: 18.7, 3.9"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "adult_obesity",
+          "name": "Adult obesity",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 520,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Adverse childhood experiences",
+            "outcome": "Adult obesity",
+            "summary": "The strongest piece here is the 2020 Wiss meta analysis in Physiol Behav, which ties adverse childhood experiences to adult obesity in a direction that later studies largely support. That makes this edge more about calib",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 594,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Early adiposity rebound",
+            "outcome": "Adult obesity",
+            "summary": "The strongest piece here is the 2022 De Giuseppe cohort in Metabolites, which ties early adiposity rebound to adult obesity in a direction that later studies largely support. That makes this edge more about calibrating m",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 553,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Breastfeeding for at least 12 months",
+            "outcome": "Adult obesity",
+            "summary": "The strongest piece here is the 2025 Muscogiuri meta analysis in Nutrition, which ties breastfeeding for at least 12 months to adult obesity in a direction that later studies largely support. That makes this edge more ab",
+            "effect": "The strongest quantitative studies point in a protective direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 554,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Breastfeeding for at least 3 months",
+            "outcome": "Adult obesity",
+            "summary": "The strongest piece here is the 2025 Muscogiuri meta analysis in Nutrition, which ties breastfeeding for at least 3 months to adult obesity in a direction that later studies largely support. That makes this edge more abo",
+            "effect": "The strongest quantitative studies point in a protective direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 555,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Breastfeeding for at least 6 months",
+            "outcome": "Adult obesity",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2025 Liu meta analysis in BMC Womens Health already points to breastfeeding for at least 6 months tracks with lower risk o",
+            "effect": "The strongest quantitative studies point in a protective direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 5,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_ca21a7704d6a25b9",
+      "published_at": "2026-12-15",
+      "category": "other",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New drug approved for severe Sj\u00f6gren's disease",
+      "summary": "Novartis's drug has received FDA approval as the first targeted treatment for Sj\u00f6gren's disease. It is intended for patients with severe symptoms.",
+      "why_it_matters": "People with severe Sj\u00f6gren's disease now have a new treatment option approved by the FDA.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
+      "factor_slug": "novartis_drug",
+      "outcome_slug": "sjogrens_disease",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Khondaya",
+        "summary": "Novartis's drug Khondaya has received FDA approval as the first targeted treatment for Sj\u00f6gren's disease. It is intended for patients with severe symptoms.",
+        "key_findings": [],
+        "study": {},
+        "regulatory_status": "FDA approved",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "patients with severe Sj\u00f6gren's disease",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "23684423",
+            "title": "The BAFF/APRIL system: emerging functions beyond B cell biology and autoimmunity.",
+            "journal": "Cytokine & growth factor reviews",
+            "year": "2013",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/23684423/"
+          },
+          {
+            "pmid": "36924922",
+            "title": "Treatment of autoimmunity: The impact of disease-modifying therapies in multiple sclerosis and comorbid autoimmune disorders.",
+            "journal": "Autoimmunity reviews",
+            "year": "2023",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36924922/"
+          },
+          {
+            "pmid": "41017162",
+            "title": "Sj\u00f6gren Disease-B Cells at the Brink: From Autoimmunity to Lymphomagenesis and the Rise of Novel B Cell-Targeted Therapies.",
+            "journal": "Arthritis & rheumatology (Hoboken, N.J.)",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41017162/"
+          }
+        ],
+        "source_chars": 270,
+        "enriched_at": "2026-12-16",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.14)",
+          "summary: unsupported wording (0.00)",
+          "summary: unsupported wording (0.50)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.17)",
+          "caveat: unsupported wording (0.20)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
     {
       "id": "br_d04d13ae225be961",
       "published_at": "2026-12-14",
