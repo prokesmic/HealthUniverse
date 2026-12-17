@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "items": [
     {
       "id": "br_a809fc7dbde555a7",
@@ -194,6 +194,171 @@
         "outcome_edges": [],
         "factor_edges": [],
         "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_441b093fda4dfb6a",
+      "published_at": "2026-12-16",
+      "category": "cardio",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "New test may predict heart risk in angina patients",
+      "summary": "Measuring blood flow changes during acetylcholine testing helps identify heart disease in patients with chest pain but no blocked arteries. This approach offers better prediction of future heart events than symptoms alone.",
+      "why_it_matters": "If you have chest pain without blocked arteries, this test could help your doctor assess your heart risk more accurately.",
+      "graphic": {
+        "kind": "forest_plot",
+        "studies": [
+          {
+            "name": "Abrupt-drop response vs. normal response",
+            "estimate": 3.4,
+            "ci_low": 1.8,
+            "ci_high": 6.3
+          }
+        ],
+        "x_label": "Hazard Ratio",
+        "reference": 1,
+        "log_scale": true
+      },
+      "strength": 0.85,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43196194/",
+      "factor_slug": "acetylcholine_testing",
+      "outcome_slug": "coronary_microvascular_dysfunction",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "quantitative coronary blood flow (CBF) response during acetylcholine testing",
+        "summary": "This study tested how changes in blood flow during acetylcholine infusion predict future heart events in patients with chest pain but no blocked arteries. Among 1,331 patients with nonobstructive coronary arteries, four distinct CBF response patterns were identified. The abrupt-drop response (ADR) was linked to the highest risk of major adverse cardiovascular events, even after adjusting for other risk factors. ADR was independently associated with a 3.4-fold increased risk of events compared to normal response.",
+        "key_findings": [
+          "7% of patients had an abrupt-drop response (ADR) to acetylcholine.",
+          "ADR was associated with a hazard ratio of 3.4 (95% CI, 1.8\u20136.3) for major adverse cardiovascular events.",
+          "Cumulative incidence of major adverse cardiovascular events differed significantly across CBF response groups (Gray test P<0.001).",
+          "33% of patients had a flat CBF response.",
+          "47% of patients had a normal CBF response."
+        ],
+        "study": {
+          "design": "single-center retrospective study",
+          "participants": "1331 patients (median age 52 years; 70.5% women)",
+          "primary_endpoint": "major adverse cardiovascular events (cardiovascular death, myocardial infarction, or heart failure)"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Study was retrospective and single-center, limiting generalizability.",
+          "CBF measurement requires invasive catheterization with Doppler wire."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with angina and nonobstructive coronary arteries, particularly those with suspected coronary microvascular dysfunction.",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "37259860",
+            "title": "Coronary Microvascular Disease in Contemporary Clinical Practice.",
+            "journal": "Circulation. Cardiovascular interventions",
+            "year": "2023",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37259860/"
+          },
+          {
+            "pmid": "32087007",
+            "title": "Treatment of coronary microvascular dysfunction.",
+            "journal": "Cardiovascular research",
+            "year": "2020",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32087007/"
+          },
+          {
+            "pmid": "39520443",
+            "title": "Coronary Sinus Reducer Improves Angina, Quality of Life, and Coronary\u00a0Flow Reserve in Microvascular\u00a0Dysfunction.",
+            "journal": "JACC. Cardiovascular interventions",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39520443/"
+          }
+        ],
+        "source_chars": 2207,
+        "enriched_at": "2026-12-17",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.40)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "coronary_heart_disease",
+          "name": "Coronary heart disease",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 819,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Effort-reward imbalance",
+            "outcome": "Coronary heart disease",
+            "summary": "The clearest evidence comes from the multicohort analysis of more than ninety thousand workers, where effort-reward imbalance tracked with incident coronary heart disease. Broader work-stress syntheses generally point in",
+            "effect": "The better pooled studies point to a modest elevation in coronary-heart-disease risk when sustained work effort is not matched by pay, esteem, or security.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 4067,
+            "tier": "C",
+            "direction": "neutral",
+            "factor": "Combined estrogen+progesterone HRT",
+            "outcome": "Coronary heart disease",
+            "summary": "Combined hormone therapy likely has little to no effect on coronary events.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 5251,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Plant-based dietary pattern",
+            "outcome": "Coronary heart disease",
+            "summary": "Higher adherence to a plant-based diet was associated with lower risk of coronary heart disease.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 6388,
+            "tier": "D",
+            "direction": "u_shaped",
+            "factor": "Moderate coffee intake",
+            "outcome": "Coronary heart disease",
+            "summary": "Moderate coffee consumption was associated with lower CHD risk in men, but higher consumption increased risk.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 3305,
+            "tier": "D",
+            "direction": "harmful",
+            "factor": "Coronary artery calcium scoring",
+            "outcome": "Coronary heart disease",
+            "summary": "Moderate and severe nongated CAC were associated with higher coronary heart disease risk.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 3852,
+            "tier": "D",
+            "direction": "neutral",
+            "factor": "Mediterranean diet pattern",
+            "outcome": "Coronary heart disease",
+            "summary": "Mediterranean diet pattern did not improve classification of coronary heart disease beyond clinical markers.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 6,
         "factor_total": 0
       }
     },
@@ -38461,79 +38626,6 @@
         ],
         "factor_edges": [],
         "outcome_total": 1,
-        "factor_total": 0
-      }
-    },
-    {
-      "id": "br_ab673401325c68f1",
-      "published_at": "2026-08-18",
-      "category": "metabolic",
-      "stage": "approved",
-      "audience": "general",
-      "headline": "FDA approves gene therapy for children 2+ with sickle cell disease",
-      "summary": "The FDA approved a gene therapy for children aged 2 and older with sickle cell disease who experience frequent pain crises or require regular blood transfusions. This treatment addresses the genetic cause of the condition.",
-      "why_it_matters": "Parents of children with sickle cell disease should ask their doctors about this new treatment option for managing severe symptoms.",
-      "graphic": null,
-      "strength": 0.9,
-      "source_name": "JAMA",
-      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2852255",
-      "factor_slug": "gene_therapy",
-      "outcome_slug": "sickle_cell_disease",
-      "edge_id": null,
-      "is_orphan": true,
-      "detail": {
-        "intervention": "",
-        "summary": "The FDA approved a gene therapy for children aged 2 and older with sickle cell disease who experience frequent pain crises or require regular blood transfusions. This treatment targets the genetic cause of the disease.",
-        "key_findings": [],
-        "study": {},
-        "regulatory_status": "FDA approved",
-        "caveats": [],
-        "next_steps": "",
-        "who_it_applies_to": "Children aged 2 and older with sickle cell disease who experience frequent pain crises or require regular blood transfusions",
-        "evidence": [],
-        "related": [
-          {
-            "pmid": "35241123",
-            "title": "Advances in the diagnosis and treatment of sickle cell disease.",
-            "journal": "Journal of hematology & oncology",
-            "year": "2022",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/35241123/"
-          },
-          {
-            "pmid": "35681538",
-            "title": "Hematopoietic Stem Cell Gene-Addition/Editing Therapy in Sickle Cell Disease.",
-            "journal": "Cells",
-            "year": "2022",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/35681538/"
-          },
-          {
-            "pmid": "28159390",
-            "title": "Sickle cell disease.",
-            "journal": "Lancet (London, England)",
-            "year": "2017",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/28159390/"
-          }
-        ],
-        "source_chars": 0,
-        "enriched_at": "2026-10-17",
-        "model": "qwen3:30b-instruct",
-        "dropped": [
-          "summary: unsupported wording (0.29)",
-          "summary: unsupported wording (0.00)",
-          "summary: unsupported wording (0.50)",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.20)",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.00)"
-        ]
-      },
-      "corpus": {
-        "factor": null,
-        "outcome": null,
-        "pair": [],
-        "outcome_edges": [],
-        "factor_edges": [],
-        "outcome_total": 0,
         "factor_total": 0
       }
     }
