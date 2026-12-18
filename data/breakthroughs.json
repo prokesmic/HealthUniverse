@@ -1,8 +1,1146 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "items": [
+    {
+      "id": "br_2ecd823cd90ce406",
+      "published_at": "2026-12-18",
+      "category": "metabolic",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New injectable drug helps adults lose and keep weight off",
+      "summary": "The FDA has approved a new fixed-dose injection for weight reduction and long-term maintenance in adults with obesity or overweight with related health conditions. It combines two drugs shown to help patients lose significant weight over time.",
+      "why_it_matters": "If you have obesity or overweight with a related health issue, talk to your doctor about this new option for lasting weight management.",
+      "graphic": {
+        "kind": "bar_delta",
+        "bars": [
+          {
+            "label": "Glemway (no diabetes)",
+            "treatment": 20,
+            "control": 3
+          },
+          {
+            "label": "Glemway (with diabetes)",
+            "treatment": 14,
+            "control": 3
+          }
+        ],
+        "unit": "%",
+        "treatment_label": "Glemway",
+        "control_label": "Placebo"
+      },
+      "strength": 0.95,
+      "source_name": "FDA Drug Safety",
+      "source_url": "http://www.fda.gov/drugs/news-events-human-drugs/fda-approves-new-fixed-dose-combination-therapy-weight-reduction-and-long-term-maintenance",
+      "factor_slug": "glemway",
+      "outcome_slug": "weight_reduction",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Glemway (semaglutide and cagrilintide)",
+        "summary": "The FDA has approved Glemway, a fixed-dose subcutaneous injection combining semaglutide and cagrilintide, for weight reduction and long-term maintenance in adults with obesity or overweight with at least one weight-related comorbid condition. In two 68-week randomized, double-blind, placebo-controlled trials, Glemway led to a 20% body weight reduction in adults without type 2 diabetes and a 14% reduction in those with type 2 diabetes, compared to a 3% reduction with placebo. The drug was more effective than either semaglutide or cagrilintide alone. Improvements in physical function were also observed in patients receiving Glemway. Common side effects included nausea, diarrhea, vomiting, headache, fatigue, hair loss, and dizziness.",
+        "key_findings": [
+          "Glemway led to a 20% body weight reduction in adults without type 2 diabetes after 68 weeks.",
+          "Glemway led to a 14% body weight reduction in adults with type 2 diabetes after 68 weeks.",
+          "Placebo group showed a 3% body weight reduction in both trials.",
+          "Glemway was more effective than semaglutide or cagrilintide alone.",
+          "Significant improvements in patient-reported physical function were observed with Glemway."
+        ],
+        "study": {
+          "trial_name": "REDFINE-1 and REDEFINE-2",
+          "design": "randomized, double-blind, placebo-controlled",
+          "comparator": "placebo",
+          "primary_endpoint": "percentage change in body weight at 68 weeks",
+          "follow_up": "68 weeks"
+        },
+        "regulatory_status": "FDA approved for weight reduction and long-term maintenance in adults with obesity or overweight with at least one weight-related comorbid condition",
+        "caveats": [
+          "Cardiovascular outcomes have not been prospectively evaluated for Glemway.",
+          "Glemway has a boxed warning for thyroid C-cell tumors.",
+          "Common side effects include nausea, diarrhea, vomiting, headache, fatigue, hair loss, and dizziness.",
+          "Glemway should not be used in patients with a personal or family history of medullary thyroid cancer or Multiple Endocrine Neoplasia syndrome 2."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with obesity or overweight with at least one weight-related comorbid condition, including those with type 2 diabetes",
+        "evidence": [
+          {
+            "pmid": "40961952",
+            "title": "Once-weekly semaglutide 7\u00b72 mg in adults with obesity (STEP UP): a randomised, controlled, phase 3b trial.",
+            "journal": "The lancet. Diabetes & endocrinology",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40961952/"
+          },
+          {
+            "pmid": "38740993",
+            "title": "Long-term weight loss effects of semaglutide in obesity without diabetes in the SELECT trial.",
+            "journal": "Nature medicine",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38740993/"
+          }
+        ],
+        "source_chars": 4127,
+        "enriched_at": "2026-12-18",
+        "model": "qwen3:30b-instruct"
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "weight_loss_maintenance",
+          "name": "Weight loss maintenance",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 1803,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Peer support groups",
+            "outcome": "Weight loss maintenance",
+            "summary": "The strongest evidence suggests peer support does not produce a dramatic early maintenance effect, but it does improve the odds of holding on to weight loss over time. Large maintenance trials and newer meta-analysis bot",
+            "effect": "The 2024 meta-analysis of 24 trials and 4,919 adults found no early advantage at 2-4 or 6 months, but social-support-based interventions showed significant benefits by the end of intervention and at 3-month and 6-month follow-up, suggesting that peer-connected support matters most once maintenance pressure begins.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 3975,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Weight loss maintenance",
+            "summary": "Rapid weight regain was observed after discontinuation of semaglutide or tirzepatide.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 6221,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Low sleep regularity",
+            "outcome": "Weight loss maintenance",
+            "summary": "Sleep regularity may influence long-term weight management outcomes in obesity treatment.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 3,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_26eba86a4eda43d9",
+      "published_at": "2026-12-17",
+      "category": "metabolic",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New weight loss drug approved with novel mechanism",
+      "summary": "The FDA has approved CagriSema, a new weight loss drug that works through a different mechanism than existing treatments. It will be sold under the brand name Glemway.",
+      "why_it_matters": "This approval offers a new option for people seeking medication-assisted weight management with a different approach.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "Endpoints News",
+      "source_url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
+      "factor_slug": "cagrisema",
+      "outcome_slug": "weight_loss",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "CagriSema",
+        "summary": "The FDA has approved CagriSema, a combination drug of cagrilintide and semaglutide, for weight loss in adults with obesity or overweight with comorbidities. It was tested in two phase 3a trials: one in adults without diabetes and one in adults with type 2 diabetes. In both trials, the combination led to significantly greater weight loss compared to placebo. The drug is the first GLP-1/amylin co-agonist approved for obesity in the U.S.",
+        "key_findings": [
+          "In adults without diabetes, CagriSema led to a mean weight loss of -20.4% at 68 weeks vs. -3.0% with placebo.",
+          "In adults with type 2 diabetes, CagriSema led to a mean weight loss of -13.7% at 68 weeks vs. -3.4% with placebo.",
+          "In the diabetes trial, 73.5% of participants on CagriSema reached a glycated hemoglobin level of 6.5% or less.",
+          "Gastrointestinal adverse events occurred in 79.6% of participants on CagriSema in the non-diabetes trial and 72.5% in the diabetes trial."
+        ],
+        "study": {
+          "trial_name": "Coadministered Cagrilintide and Semaglutide in Adults with Overweight or Obesity",
+          "design": "phase 3a, 68-week, multicenter, double-blind, placebo-controlled and active-controlled trial",
+          "comparator": "placebo",
+          "primary_endpoint": "relative change in body weight and a reduction of 5% or more in body weight from baseline to week 68",
+          "follow_up": "68 weeks"
+        },
+        "regulatory_status": "FDA approved",
+        "caveats": [
+          "The studies were funded by Novo Nordisk, the manufacturer."
+        ],
+        "next_steps": "CagriSema will be marketed under the brand name Glemway and is expected to enter the U.S. market.",
+        "who_it_applies_to": "Adults with obesity (BMI \u226530) or overweight (BMI \u226527) with at least one obesity-related complication, including those with type 2 diabetes.",
+        "evidence": [
+          {
+            "pmid": "40544433",
+            "title": "Coadministered Cagrilintide and Semaglutide in Adults with Overweight or Obesity.",
+            "journal": "The New England journal of medicine",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40544433/"
+          },
+          {
+            "pmid": "40544432",
+            "title": "Cagrilintide-Semaglutide in Adults with Overweight or Obesity and Type 2 Diabetes.",
+            "journal": "The New England journal of medicine",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40544432/"
+          }
+        ],
+        "source_chars": 274,
+        "enriched_at": "2026-12-18",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "finding: 90",
+          "caveat: 80",
+          "caveat: unsupported wording (0.33)",
+          "caveat: unsupported wording (0.25)",
+          "graphic: -20.4, -3"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "weight_loss",
+          "name": "Weight loss",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 2144,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Weight loss",
+            "summary": "GLP-1 receptor agonists consistently and significantly reduce body weight across multiple populations, including adults with obesity, type 2 diabetes, and polycystic ovary syndrome. Three independent meta-analyses and on",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 21
+          },
+          {
+            "id": 5205,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Early time-restricted eating",
+            "outcome": "Weight loss",
+            "summary": "Time-restricted eating was associated with weight loss in veterans with spinal cord injury and obesity.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 7
+          },
+          {
+            "id": 4868,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Time-restricted eating",
+            "outcome": "Weight loss",
+            "summary": "Intermittent fasting led to significant weight loss in overweight and obese adults.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          },
+          {
+            "id": 2468,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Gastric bypass surgery",
+            "outcome": "Weight loss",
+            "summary": "Gastric bypass was associated with greater weight loss compared to sleeve gastrectomy in Class 4 obesity.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 5
+          },
+          {
+            "id": 4027,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Weight loss",
+            "summary": "Aerobic exercise is linked to modest weight loss and improved body composition, particularly in people who are overweight or obese. The strongest evidence comes from a large meta-analysis in children and adolescents; sup",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          },
+          {
+            "id": 4029,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Resistance training",
+            "outcome": "Weight loss",
+            "summary": "Resistance training was associated with lower weight self-stigma in adolescents with high body weight.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 5
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 30,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_5a65f26e653899e2",
+      "published_at": "2026-12-17",
+      "category": "metabolic",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "FDA approves new obesity drug targeting amylin hormone",
+      "summary": "The FDA has approved a new weight loss treatment from Novo Nordisk that targets the amylin hormone. It is the first approved drug for obesity to use this mechanism.",
+      "why_it_matters": "This approval offers a new option for people managing obesity, with a mechanism distinct from existing treatments.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
+      "factor_slug": "amylin_targeting_treatment",
+      "outcome_slug": "obesity_weight_loss",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Glemway",
+        "summary": "The FDA has approved Glemway, a new obesity treatment developed by Novo Nordisk, making it the first approved drug for obesity to target the amylin hormone. It is set to launch in January.",
+        "key_findings": [],
+        "study": {},
+        "regulatory_status": "FDA approved",
+        "caveats": [],
+        "next_steps": "Launch in January",
+        "who_it_applies_to": "People with obesity",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "22029981",
+            "title": "Long-term persistence of hormonal adaptations to weight loss.",
+            "journal": "The New England journal of medicine",
+            "year": "2011",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/22029981/"
+          },
+          {
+            "pmid": "37640171",
+            "title": "Obesity, Cardiovascular Disease, and the Promising Role of Semaglutide: Insights from the SELECT Trial.",
+            "journal": "Current problems in cardiology",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37640171/"
+          },
+          {
+            "pmid": "35927757",
+            "title": "The effects of synbiotic and/or vitamin D supplementation on gut-muscle axis in overweight and obese women: a study protocol for a double-blind, randomized, placebo-controlled trial.",
+            "journal": "Trials",
+            "year": "2022",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35927757/"
+          }
+        ],
+        "source_chars": 269,
+        "enriched_at": "2026-12-18",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.14)",
+          "summary: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.40)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "adult_obesity",
+          "name": "Adult obesity",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 520,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Adverse childhood experiences",
+            "outcome": "Adult obesity",
+            "summary": "The strongest piece here is the 2020 Wiss meta analysis in Physiol Behav, which ties adverse childhood experiences to adult obesity in a direction that later studies largely support. That makes this edge more about calib",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 594,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Early adiposity rebound",
+            "outcome": "Adult obesity",
+            "summary": "The strongest piece here is the 2022 De Giuseppe cohort in Metabolites, which ties early adiposity rebound to adult obesity in a direction that later studies largely support. That makes this edge more about calibrating m",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 553,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Breastfeeding for at least 12 months",
+            "outcome": "Adult obesity",
+            "summary": "The strongest piece here is the 2025 Muscogiuri meta analysis in Nutrition, which ties breastfeeding for at least 12 months to adult obesity in a direction that later studies largely support. That makes this edge more ab",
+            "effect": "The strongest quantitative studies point in a protective direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 554,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Breastfeeding for at least 3 months",
+            "outcome": "Adult obesity",
+            "summary": "The strongest piece here is the 2025 Muscogiuri meta analysis in Nutrition, which ties breastfeeding for at least 3 months to adult obesity in a direction that later studies largely support. That makes this edge more abo",
+            "effect": "The strongest quantitative studies point in a protective direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 555,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Breastfeeding for at least 6 months",
+            "outcome": "Adult obesity",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2025 Liu meta analysis in BMC Womens Health already points to breastfeeding for at least 6 months tracks with lower risk o",
+            "effect": "The strongest quantitative studies point in a protective direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 5,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_97033740ffc36069",
+      "published_at": "2026-12-17",
+      "category": "cardio",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "Invasive testing finds cause of chest pain in 30-50% of patients",
+      "summary": "Up to half of patients with chest pain and normal coronary arteries have abnormal blood flow. Invasive testing identified the cause in most cases, with no serious safety issues.",
+      "why_it_matters": "If you have chest pain but normal arteries, ask your doctor about functional testing to find the real cause.",
+      "graphic": null,
+      "strength": 0.9,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43202367/",
+      "factor_slug": "invasive_coronary_function_testing",
+      "outcome_slug": "ischemia_with_nonobstructive_coronary_arteries",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "invasive coronary function testing",
+        "summary": "In a study of 500 patients with suspected ischemic heart disease and nonobstructive coronary arteries, invasive coronary function testing identified a clinical vasomotor diagnosis in 94% of patients. The most common diagnoses were vasospastic angina (36.0%), mixed coronary microvascular dysfunction/vasospastic angina (27.8%), and coronary microvascular dysfunction (16.8%). The procedure changed the pre-procedure diagnosis in 89% of patients, with no serious safety issues reported during the procedure or within 30 days.",
+        "key_findings": [
+          "94% of patients had a clinical vasomotor diagnosis identified.",
+          "36.0% had vasospastic angina.",
+          "16.8% had coronary microvascular dysfunction.",
+          "27.8% had mixed coronary microvascular dysfunction/vasospastic angina.",
+          "Procedural serious adverse events occurred in 1.4% of patients."
+        ],
+        "study": {
+          "trial_name": "DISCOVER INOCA",
+          "participants": "500 patients (mean age 56.9\u00b112.3 years, 78% female)",
+          "follow_up": "30 days"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "No long-term outcome data reported."
+        ],
+        "next_steps": "Further studies are needed to determine whether this approach improves long-term outcomes compared with noninvasive diagnostic pathways.",
+        "who_it_applies_to": "Adults with suspected ischemic heart disease and nonobstructive coronary arteries who have chest pain and normal coronary angiograms.",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "39132594",
+            "title": "Determining the Cause of Coronary Vasomotor Disorders in Patients With Ischemia and Nonobstructive Coronary Arteries: Design and Rationale of the DISCOVER INOCA Prospective, Multicenter Registry.",
+            "journal": "Journal of the Society for Cardiovascular Angiography & Interventions",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39132594/"
+          },
+          {
+            "pmid": "43202367",
+            "title": "Invasive Coronary Function Testing in Patients With Ischemia With Nonobstructive Coronary Arteries: Initial Findings From the DISCOVER INOCA Registry.",
+            "journal": "Circulation. Cardiovascular interventions",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43202367/"
+          }
+        ],
+        "source_chars": 2321,
+        "enriched_at": "2026-12-18",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.design: unsupported wording (0.50)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "coronary_heart_disease",
+          "name": "Coronary heart disease",
+          "relation": "class"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 819,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Effort-reward imbalance",
+            "outcome": "Coronary heart disease",
+            "summary": "The clearest evidence comes from the multicohort analysis of more than ninety thousand workers, where effort-reward imbalance tracked with incident coronary heart disease. Broader work-stress syntheses generally point in",
+            "effect": "The better pooled studies point to a modest elevation in coronary-heart-disease risk when sustained work effort is not matched by pay, esteem, or security.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 4067,
+            "tier": "C",
+            "direction": "neutral",
+            "factor": "Combined estrogen+progesterone HRT",
+            "outcome": "Coronary heart disease",
+            "summary": "Combined hormone therapy likely has little to no effect on coronary events.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 5251,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Plant-based dietary pattern",
+            "outcome": "Coronary heart disease",
+            "summary": "Higher adherence to a plant-based diet was associated with lower risk of coronary heart disease.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 6388,
+            "tier": "D",
+            "direction": "u_shaped",
+            "factor": "Moderate coffee intake",
+            "outcome": "Coronary heart disease",
+            "summary": "Moderate coffee consumption was associated with lower CHD risk in men, but higher consumption increased risk.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 3305,
+            "tier": "D",
+            "direction": "harmful",
+            "factor": "Coronary artery calcium scoring",
+            "outcome": "Coronary heart disease",
+            "summary": "Moderate and severe nongated CAC were associated with higher coronary heart disease risk.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 3852,
+            "tier": "D",
+            "direction": "neutral",
+            "factor": "Mediterranean diet pattern",
+            "outcome": "Coronary heart disease",
+            "summary": "Mediterranean diet pattern did not improve classification of coronary heart disease beyond clinical markers.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 6,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_3421a1dd4bc95f36",
+      "published_at": "2026-12-17",
+      "category": "oncology",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "New radiation therapy as effective as ablation for small liver cancer",
+      "summary": "In a large trial, stereotactic body radiotherapy was found to be as effective as radiofrequency ablation for small liver tumors. Both treatments showed similar outcomes in patients with early-stage hepatocellular carcinoma.",
+      "why_it_matters": "If you or a loved one has small liver cancer, this offers a non-surgical option that may be easier to access.",
+      "graphic": {
+        "kind": "bar_delta",
+        "bars": [
+          {
+            "label": "2-year local progression-free survival",
+            "treatment": 92.0,
+            "control": 89.7
+          },
+          {
+            "label": "2-year local recurrence",
+            "treatment": 2.0,
+            "control": 4.4
+          },
+          {
+            "label": "2-year progression-free survival",
+            "treatment": 55.6,
+            "control": 51.5
+          },
+          {
+            "label": "2-year overall survival",
+            "treatment": 94.0,
+            "control": 94.0
+          }
+        ],
+        "unit": "%",
+        "treatment_label": "SBRT",
+        "control_label": "RFA"
+      },
+      "strength": 0.95,
+      "source_name": "JCO",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43204798/",
+      "factor_slug": "stereotactic_body_radiotherapy",
+      "outcome_slug": "hepatocellular_carcinoma",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Stereotactic body radiotherapy (SBRT)",
+        "summary": "In a phase 3 randomized trial, SBRT was tested against radiofrequency ablation (RFA) in adults with small (1\u20133 cm) unresectable primary or recurrent hepatocellular carcinoma (HCC). The study found that SBRT was noninferior to RFA for 2-year local progression-free survival, with similar outcomes in local recurrence, progression-free survival, and overall survival. Most adverse events were mild (grade 1\u20132), and no treatment-related deaths occurred. Crossover due to technical infeasibility was more common in the RFA group.",
+        "key_findings": [
+          "2-year local progression-free survival was 92.0% with SBRT and 89.7% with RFA (difference: 2.3%; 90% CI: -4.8% to 10.9%)",
+          "2-year local recurrence rates were 2.0% with SBRT and 4.4% with RFA",
+          "2-year progression-free survival was 55.6% with SBRT and 51.5% with RFA (hazard ratio: 0.93; 95% CI: 0.63 to 1.39)",
+          "2-year overall survival exceeded 94% in both groups",
+          "Crossover due to technical infeasibility occurred in 20.2% of RFA-assigned patients and 2.2% of SBRT-assigned patients"
+        ],
+        "study": {
+          "trial_name": "STEREO",
+          "design": "randomized, noninferiority, phase 3",
+          "comparator": "radiofrequency ablation (RFA)",
+          "primary_endpoint": "2-year local progression-free survival (LPFS)",
+          "follow_up": "2 years"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "The trial included only patients with small tumors (\u22643 cm), so results may not apply to larger tumors",
+          "Crossover due to technical infeasibility was higher in the RFA group, which may affect generalizability"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with small (1\u20133 cm), unresectable primary or recurrent hepatocellular carcinoma",
+        "evidence": [],
+        "source_chars": 2128,
+        "enriched_at": "2026-12-18",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.20)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "hepatocellular_carcinoma",
+          "name": "Hepatocellular carcinoma",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 3709,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Alcohol",
+            "outcome": "Hepatocellular carcinoma",
+            "summary": "Alcohol use was associated with a significantly higher risk of liver cancer compared to smoking-related lung cancer.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 7
+          },
+          {
+            "id": 268,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Aflatoxin exposure",
+            "outcome": "Hepatocellular carcinoma",
+            "summary": "Pooled meta-analytic evidence link aflatoxin exposure to higher risk of hepatocellular carcinoma in populations with dietary exposure. The average effect is usually large rather than dramatic, so this edge is better read",
+            "effect": "Pooled meta-analytic evidence suggest the direction is more reliable than any single pooled magnitude.",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 803,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Coffee",
+            "outcome": "Hepatocellular carcinoma",
+            "summary": "The most persuasive evidence comes from dose-response meta-analyses of cohort-heavy observational data rather than any single study. Those reviews consistently find lower hepatocellular carcinoma risk among coffee drinke",
+            "effect": "Across large observational datasets, habitual coffee intake is associated with a meaningfully lower incidence of hepatocellular carcinoma, with stronger protection at higher intake levels.",
+            "review": "verified_evidence",
+            "n_evidence": 7
+          },
+          {
+            "id": 6116,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Aflatoxin exposure",
+            "outcome": "Hepatocellular carcinoma",
+            "summary": "Aflatoxin B1 exposure is linked to increased liver cancer risk, especially in combination with chronic hepatitis B virus infection.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 4645,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Iron",
+            "outcome": "Hepatocellular carcinoma",
+            "summary": "Iron dysregulation is associated with increased risk of hepatocellular carcinoma in steatotic liver disease.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 5502,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Short sleep duration (<6h)",
+            "outcome": "Hepatocellular carcinoma",
+            "summary": "Insomnia was significantly associated with increased risk of hepatocellular carcinoma.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 15,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_5c0c4723ac687d1f",
+      "published_at": "2026-12-17",
+      "category": "oncology",
+      "stage": "phase1",
+      "audience": "general",
+      "headline": "New antibody-drug treatment shows promise in lung cancer",
+      "summary": "In a phase I trial, a new antibody-drug conjugate showed activity in patients with advanced non-small cell lung cancer. The treatment targeted c-Met and was tested in patients with EGFR-wildtype, nonsquamous disease.",
+      "why_it_matters": "This treatment offers a potential new option for certain lung cancer patients who haven't responded to standard therapies.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "JCO",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43204792/",
+      "factor_slug": "telisotuzumab_adizutecan",
+      "outcome_slug": "non_small_cell_lung_cancer",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Telisotuzumab adizutecan (Temab-A)",
+        "summary": "In a phase I trial, telisotuzumab adizutecan (Temab-A), an antibody-drug conjugate targeting c-Met, was tested in 114 patients with advanced non-small cell lung cancer (NSCLC). The treatment was given every 3 weeks at 2.4 or 3.0 mg/kg to patients with EGFR-wildtype, EGFR-mutant, or squamous NSCLC. The confirmed overall response rate was 50% in EGFR-wildtype NSCLC, 63% in EGFR-mutant NSCLC, and 16% in squamous NSCLC. Treatment-related adverse events occurred in 98% of patients, with 58% experiencing grade \u22653 events; fatal events occurred in 3 patients, all due to pneumonitis.",
+        "key_findings": [
+          "Confirmed overall response rate: 50% in EGFR-wildtype NSCLC",
+          "Confirmed overall response rate: 63% in EGFR-mutant NSCLC",
+          "Confirmed overall response rate: 16% in squamous NSCLC",
+          "Median duration of response: 5.6 months in EGFR-wildtype NSCLC",
+          "Median duration of response: 9.8 months in EGFR-mutant NSCLC"
+        ],
+        "study": {
+          "trial_name": "Phase I trial of telisotuzumab adizutecan (Temab-A) in advanced NSCLC",
+          "design": "phase 1",
+          "primary_endpoint": "safety, pharmacokinetics, and efficacy"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Phase I trial \u2013 early stage of development",
+          "High rate of treatment-related adverse events (98%)",
+          "Fatal treatment-related events occurred in 3 patients (all pneumonitis)",
+          "Most patients (74%) were unselected for c-Met expression"
+        ],
+        "next_steps": "These results support further clinical investigation of Temab-A in patients with NSCLC.",
+        "who_it_applies_to": "Patients with advanced non-small cell lung cancer, including those with EGFR-wildtype or EGFR-mutant nonsquamous disease.",
+        "evidence": [
+          {
+            "pmid": "38843488",
+            "title": "Telisotuzumab Vedotin Monotherapy in Patients With Previously Treated c-Met Protein-Overexpressing Advanced Nonsquamous EGFR-Wildtype Non-Small Cell Lung Cancer in the Phase II LUMINOSITY Trial.",
+            "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38843488/"
+          },
+          {
+            "pmid": "39805351",
+            "title": "Results from a phase Ib study of telisotuzumab vedotin in combination with osimertinib in patients with c-Met protein-overexpressing, EGFR-mutated locally advanced/metastatic non-small-cell lung cancer (NSCLC) after progression on prior osimertinib.",
+            "journal": "Annals of oncology : official journal of the European Society for Medical Oncology",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39805351/"
+          },
+          {
+            "pmid": "34426443",
+            "title": "Phase I Study of 2- or 3-Week Dosing of Telisotuzumab Vedotin, an Antibody-Drug Conjugate Targeting c-Met, Monotherapy in Patients with Advanced Non-Small Cell Lung Carcinoma.",
+            "journal": "Clinical cancer research : an official journal of the American Association for Cancer Research",
+            "year": "2021",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/34426443/"
+          }
+        ],
+        "source_chars": 2197,
+        "enriched_at": "2026-12-18",
+        "model": "qwen3:30b-instruct"
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "lung_cancer",
+          "name": "Lung cancer",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 30,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "Lung cancer",
+            "summary": "Smoking is the single largest preventable cause of lung cancer worldwide, responsible for roughly 85% of cases. Smokers face 15\u201330 times the lung cancer risk of never-smokers, with risk scaling with the number of cigaret",
+            "effect": "RR ~15\u201330 for current smokers vs never-smokers for lung cancer incidence; heavy smokers (\u226520 pack-years) may have RR >20; smoking attributable fraction ~85% of lung cancer deaths in high-income countries",
+            "review": "verified_evidence",
+            "n_evidence": 15
+          },
+          {
+            "id": 71,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Fine particulate air pollution (PM2.5)",
+            "outcome": "Lung cancer",
+            "summary": "Long-term exposure to fine particulate air pollution (PM2.5) is an established cause of lung cancer, classified as a Group 1 carcinogen by IARC. Risk increases with cumulative exposure, with a 9% higher lung cancer risk ",
+            "effect": "HR/RR ~1.09\u20131.33 per 10 \u00b5g/m\u00b3 increase in PM2.5; IARC meta-analysis RR ~1.09 (95% CI 1.04\u20131.14) per 10 \u00b5g/m\u00b3",
+            "review": "verified_evidence",
+            "n_evidence": 11
+          },
+          {
+            "id": 534,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Asbestos exposure",
+            "outcome": "Lung cancer",
+            "summary": "The strongest piece here is the 2025 Koehoorn meta analysis in Occup Environ Med, which ties asbestos exposure to lung cancer in a direction that later studies largely support. That makes this edge more about calibrating",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 460,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Secondhand smoke exposure",
+            "outcome": "Lung cancer",
+            "summary": "Secondhand smoke exposure appears tied to higher risk of lung cancer in non-smoking adults mainly through dose-response meta-analyses backed by prospective cohorts. The likely magnitude is modest, which is why the edge i",
+            "effect": "Dose-response meta-analyses backed by prospective cohorts suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 591,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Diesel exhaust exposure",
+            "outcome": "Lung cancer",
+            "summary": "For lung cancer, the most useful starting point is the 2025 Collatuzzo meta analysis in Med Lav. It found that diesel exhaust exposure tracks with higher risk or worse outcomes, and the follow-on evidence is broadly cons",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 718,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Residential radon exposure",
+            "outcome": "Lung cancer",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2025 Lesbek meta analysis in Biomedicines already points to residential radon exposure tracks with higher risk or worse ou",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 30,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_1092d527459e6c7d",
+      "published_at": "2026-12-17",
+      "category": "oncology",
+      "stage": "phase1",
+      "audience": "general",
+      "headline": "Engineered viruses train immune cells to fight cancer inside the body",
+      "summary": "In a small study, four out of six patients responded to an experimental treatment using engineered viruses to reprogram immune cells. The approach is being tested as a new way to treat cancer from within the body.",
+      "why_it_matters": "This new method could offer a less invasive option for treating certain cancers by harnessing the body's own immune system.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "Endpoints News",
+      "source_url": "https://endpoints.news/ash26-engineered-viruses-from-umoja-and-legend-fight-cancer-from-the-inside/",
+      "factor_slug": "engineered_virus_car_t",
+      "outcome_slug": "cancer_response",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "UB-VV400 and LB2501 (engineered viruses for in vivo CAR-T)",
+        "summary": "In a small study presented at ASH, six patients with B-cell cancer received an experimental treatment using engineered viruses to reprogram their immune cells inside the body. Four out of six patients responded to the treatment, with complete responses reported in approximately 67% to 83% of cases. Results were shared by Umoja Biopharma and Legend Biotech, marking early progress in this emerging field.",
+        "key_findings": [
+          "Four out of six patients responded to the treatment",
+          "Treatment used engineered viruses to reprogram immune cells in vivo"
+        ],
+        "study": {},
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "Patients with B-cell cancers, as tested in this small study",
+        "evidence": [],
+        "source_chars": 363,
+        "enriched_at": "2026-12-18",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.58)",
+          "study.design: 1",
+          "finding: unsupported wording (0.50)",
+          "finding: unsupported wording (0.33)",
+          "finding: unsupported wording (0.00)",
+          "caveat: 1",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "next_steps: unsupported wording (0.17)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "breast_cancer",
+          "name": "Breast cancer",
+          "relation": "class"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 146,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Combined estrogen+progesterone HRT",
+            "outcome": "Breast cancer",
+            "summary": "Taking combined estrogen-plus-progestogen hormone replacement therapy (HRT) is associated with a small but consistently demonstrated increase in breast cancer risk. Risk rises with longer duration of use and remains elev",
+            "effect": "RR ~1.24\u20131.26 for current/recent users",
+            "review": "verified_evidence",
+            "n_evidence": 10
+          },
+          {
+            "id": 28,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Alcohol",
+            "outcome": "Breast cancer",
+            "summary": "Drinking alcohol\u2014even at low to moderate levels\u2014is consistently associated with a small but real increase in breast cancer risk. The risk rises in a roughly dose-dependent fashion: each additional drink per day adds abou",
+            "effect": "~7\u201310% increased risk per 10 g/day alcohol",
+            "review": "verified_evidence",
+            "n_evidence": 8
+          },
+          {
+            "id": 276,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Moderate alcohol intake",
+            "outcome": "Breast cancer",
+            "summary": "In adult women, pooled meta-analytic evidence suggest that moderate alcohol intake tracks with higher risk of breast cancer. The breast-cancer signal for alcohol is usually shallow at low doses but remains directionally ",
+            "effect": "Pooled meta-analytic evidence suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "verified_evidence",
+            "n_evidence": 8
+          },
+          {
+            "id": 271,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Heavy alcohol intake",
+            "outcome": "Breast cancer",
+            "summary": "The breast-cancer signal for alcohol is usually shallow at low doses but remains directionally upward even below a drink a day. Pooled meta-analytic evidence link heavy alcohol intake to higher risk of breast cancer in a",
+            "effect": "Pooled meta-analytic evidence suggest a clinically meaningful but not extreme effect, especially in higher-risk or more exposed groups.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 368,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Combined menopausal hormone therapy",
+            "outcome": "Breast cancer",
+            "summary": "Pooled meta-analytic evidence link combined menopausal hormone therapy to higher risk of breast cancer in postmenopausal women. The average effect is usually moderate rather than dramatic, so this edge is better read as ",
+            "effect": "Pooled meta-analytic evidence suggest a clinically meaningful but not extreme effect, especially in higher-risk or more exposed groups.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 145,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Estrogen-only HRT",
+            "outcome": "Breast cancer",
+            "summary": "In post-menopausal women who have had a hysterectomy, taking estrogen-only hormone replacement therapy is associated with a small but statistically significant reduction in breast cancer incidence compared with placebo, ",
+            "effect": "HR ~0.78 in long-term WHI follow-up",
+            "review": "verified_evidence",
+            "n_evidence": 9
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 47,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_c6cc124c5b4c14ce",
+      "published_at": "2026-12-17",
+      "category": "oncology",
+      "stage": "phase2",
+      "audience": "general",
+      "headline": "mRNA vaccine shows early promise against bladder cancer",
+      "summary": "Preliminary results show the mRNA cancer vaccine reduced the risk of cancer progression or death in patients with advanced bladder cancer. The trial included a small group of patients with limited treatment options.",
+      "why_it_matters": "This early data offers hope for new treatment options in bladder cancer, especially for those who haven't responded to standard therapies.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "STAT News",
+      "source_url": "https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials/?utm_campaign=rss",
+      "factor_slug": "mrna_cancer_vaccine",
+      "outcome_slug": "bladder_cancer_progression",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "mRNA cancer vaccine (Merck and Moderna)",
+        "summary": "The mRNA cancer vaccine developed by Merck and Moderna showed preliminary efficacy in patients with advanced bladder cancer. The trial tested the vaccine in a small group of patients who had limited treatment options. Results indicated a reduced risk of cancer progression or death compared to control.",
+        "key_findings": [
+          "The vaccine reduced the risk of cancer progression or death",
+          "Results were observed in a small group of patients with advanced bladder cancer"
+        ],
+        "study": {
+          "participants": "small group of patients with advanced bladder cancer"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Small number of participants",
+          "Preliminary results not yet confirmed"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Patients with advanced bladder cancer who have limited treatment options",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "42766303",
+            "title": "Vaccines for Cancer: A Translational Science Review.",
+            "journal": "JAMA",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42766303/"
+          },
+          {
+            "pmid": "33910064",
+            "title": "Cancer/testis antigens: from serology to mRNA cancer vaccine.",
+            "journal": "Seminars in cancer biology",
+            "year": "2021",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33910064/"
+          },
+          {
+            "pmid": "36160466",
+            "title": "Potential of mRNA vaccines to become versatile cancer vaccines.",
+            "journal": "World journal of clinical oncology",
+            "year": "2022",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36160466/"
+          }
+        ],
+        "source_chars": 243,
+        "enriched_at": "2026-12-18",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: 2",
+          "study.design: 2",
+          "finding: 2",
+          "caveat: 2",
+          "caveat: unsupported wording (0.00)",
+          "next_steps: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "bladder_cancer",
+          "name": "Bladder cancer",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 6003,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Processed meat",
+            "outcome": "Bladder cancer",
+            "summary": "Higher processed meat intake associated with increased bladder cancer risk.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 828,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Hairdresser occupation",
+            "outcome": "Bladder cancer",
+            "summary": "The most direct pooled analysis found that bladder-cancer risk is elevated in hairdressers, and the broader occupation-level meta-analyses point in the same direction. This is not a giant effect, but it is one of the mor",
+            "effect": "Across occupation-focused meta-analyses, hairdressing work is associated with a modest excess in bladder-cancer risk, with the strongest signal seen in longer-duration exposure.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 6004,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Red meat",
+            "outcome": "Bladder cancer",
+            "summary": "Higher unprocessed red meat intake associated with a small increase in bladder cancer risk.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 569,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Chlorinated disinfection by-products",
+            "outcome": "Bladder cancer",
+            "summary": "The anchor for this edge is the 2026 Lim systematic review in BJUI Compass, which suggests that chlorinated disinfection by-products tracks with higher risk or worse outcomes for bladder cancer. Later papers point in muc",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 813,
+            "tier": "C",
+            "direction": "mixed",
+            "factor": "Cruciferous vegetables",
+            "outcome": "Bladder cancer",
+            "summary": "This edge is a good example of why Health Universe should default to the boring claim. The early literature looked protective, but once larger prospective-only datasets were pooled, the apparent benefit narrowed and in s",
+            "effect": "Older pooled observational datasets suggested lower bladder-cancer risk with higher cruciferous-vegetable intake, but newer prospective-only analyses are much closer to null.",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          },
+          {
+            "id": 4258,
+            "tier": "C",
+            "direction": "mixed",
+            "factor": "Coffee",
+            "outcome": "Bladder cancer",
+            "summary": "Three studies found no significant association; one reported a modest increased risk.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 11,
+        "factor_total": 0
+      }
+    },
     {
       "id": "br_a809fc7dbde555a7",
       "published_at": "2026-12-16",
@@ -1056,6 +2194,480 @@
           "caveat: unsupported wording (0.00)",
           "caveat: unsupported wording (0.17)",
           "caveat: unsupported wording (0.20)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_8081795df44872ac",
+      "published_at": "2026-12-15",
+      "category": "other",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New drug approved for chronic hepatitis B",
+      "summary": "The FDA has approved bepirovirsen, used with existing antiviral therapy, for adults with chronic hepatitis B who don't have cirrhosis. It is the first new treatment approved in over a decade.",
+      "why_it_matters": "People with chronic hepatitis B now have a new treatment option that may improve long-term outcomes.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "JAMA",
+      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2856883",
+      "factor_slug": "bepirovirsen",
+      "outcome_slug": "chronic_hepatitis_b",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "bepirovirsen",
+        "summary": "The FDA has approved bepirovirsen (Hibsago) for adults with chronic hepatitis B who do not have cirrhosis and who have been on nucleos(t)ide analog therapy for at least 6 months with suppressed HBV DNA and HBsAg levels \u22643,000 IU/mL. It is used in combination with existing antiviral therapy. In phase 3 trials, bepirovirsen led to a functional cure in 20% of patients in one trial and 19% in another, defined as sustained HBV DNA below the limit of quantification and HBsAg loss after stopping antiviral therapy. The drug is the first new treatment approved for chronic hepatitis B in over a decade.",
+        "key_findings": [
+          "Functional cure occurred in 20% of patients in B-Well 1 (127 of 650) and 19% in B-Well 2 (106 of 570) at week 72.",
+          "No patients in the placebo groups achieved a functional cure in either trial.",
+          "Grade 3 or higher adverse events occurred in 16% of bepirovirsen-treated patients versus 3% in placebo.",
+          "Increases in alanine aminotransferase (ALT) were the most common grade 3 adverse event (6% in bepirovirsen group).",
+          "On-treatment hepatic flares occurred in some patients, with ALT >20\u201340x ULN, mostly within the first 12 weeks."
+        ],
+        "study": {
+          "trial_name": "B-Well 1 and B-Well 2",
+          "design": "double-blind, randomized phase 3",
+          "participants": "650 in B-Well 1, 570 in B-Well 2",
+          "comparator": "placebo",
+          "primary_endpoint": "functional cure at week 72 (sustained HBV DNA < LLOQ and HBsAg loss after discontinuation of NA therapy)",
+          "follow_up": "72 weeks"
+        },
+        "regulatory_status": "FDA approved",
+        "caveats": [
+          "Approved only for patients without cirrhosis.",
+          "On-treatment hepatic flares and thrombocytopenia are serious risks.",
+          "HBsAg levels must be \u22643,000 IU/mL and patients must have been on NA therapy for at least 6 months."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with chronic hepatitis B virus infection who do not have cirrhosis, have been on nucleos(t)ide analog therapy for at least 6 months, and have HBsAg levels \u22643,000 IU/mL.",
+        "evidence": [
+          {
+            "pmid": "42206582",
+            "title": "Phase 3 Results of Bepirovirsen Treatment for Chronic Hepatitis B Virus Infection.",
+            "journal": "The New England journal of medicine",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42206582/"
+          }
+        ],
+        "fda_label": {
+          "brand": "Hibsago",
+          "generic": "bepirovirsen",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=bepirovirsen"
+        },
+        "source_chars": 0,
+        "enriched_at": "2026-12-18",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.33)",
+          "next_steps: unsupported wording (0.43)",
+          "graphic: 0"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_63e22d2921cf64dd",
+      "published_at": "2026-12-15",
+      "category": "longevity",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "First generic hormone patch approved for women",
+      "summary": "The FDA has approved the first once-weekly generic patch containing estradiol and levonorgestrel for hormone therapy in women. This approval offers a more affordable option for managing menopausal symptoms.",
+      "why_it_matters": "Women may now have access to a lower-cost, FDA-approved hormone therapy patch for menopause relief.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "JAMA",
+      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2856881",
+      "factor_slug": "estradiol_levonorgestrel_patch",
+      "outcome_slug": "menopausal_symptoms",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "estradiol and levonorgestrel once-weekly hormone therapy patch",
+        "summary": "The US Food and Drug Administration (FDA) has approved the first once-weekly generic hormone therapy patch containing estradiol and levonorgestrel for use in women. This approval applies to hormone therapy for managing menopausal symptoms.",
+        "key_findings": [],
+        "study": {},
+        "regulatory_status": "FDA approved",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "Women using hormone therapy for menopausal symptoms",
+        "evidence": [],
+        "source_chars": 0,
+        "enriched_at": "2026-12-18",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.25)",
+          "summary: unsupported wording (0.20)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.33)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "menopausal_symptoms",
+          "name": "Menopausal symptoms",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 1095,
+            "tier": "C",
+            "direction": "mixed",
+            "factor": "Systemic DHEA in postmenopausal women",
+            "outcome": "Menopausal symptoms",
+            "summary": "Systemic DHEA has not shown a dependable, across-the-board improvement in menopausal symptoms. Large reviews conclude that benefits are inconsistent, even though a few smaller trials suggest hot-flash or symptom-score im",
+            "effect": "The broad review literature does not support a reliable symptom benefit from systemic DHEA, but a few small trials report improvements in hot-flash scores or selected symptom domains. The safest reading is mixed evidence with no strong consistent effect.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 1289,
+            "tier": "C",
+            "direction": "mixed",
+            "factor": "Systemic DHEA in postmenopausal women",
+            "outcome": "Menopausal symptoms",
+            "summary": "For menopausal symptoms overall, DHEA is best read as mixed rather than clearly beneficial. Broad oral supplementation has not consistently improved quality of life or menopausal symptom scores, but intravaginal prastero",
+            "effect": "The best synthesis does not support a broad, reliable improvement in menopausal symptoms. Meanwhile, oral DHEA failed to improve menopausal quality-of-life scores in a 93-woman trial, whereas intravaginal prasterone improved dyspareunia and vaginal dryness in vulvovaginal atrophy studies.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 6309,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Yoga",
+            "outcome": "Menopausal symptoms",
+            "summary": "Mind-body medicine including yoga reduced menopausal symptoms in breast cancer patients on endocrine therapy.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 4613,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Ashwagandha",
+            "outcome": "Menopausal symptoms",
+            "summary": "Ashwagandha reduced menopausal symptom scores significantly.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 2612,
+            "tier": "D",
+            "direction": "protective",
+            "factor": "Combined estrogen+progesterone HRT",
+            "outcome": "Menopausal symptoms",
+            "summary": "Systemic hormone therapy initiation was associated with improved management of menopausal symptoms.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 2613,
+            "tier": "D",
+            "direction": "protective",
+            "factor": "Estrogen-only HRT",
+            "outcome": "Menopausal symptoms",
+            "summary": "Estrogen-alone therapy was a common initial formulation for symptom management.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 6,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_45a7ad1f80289bd8",
+      "published_at": "2026-12-15",
+      "category": "metabolic",
+      "stage": "guideline",
+      "audience": "general",
+      "headline": "New guidance on diabetes drugs during pregnancy and breastfeeding",
+      "summary": "ACOG released guidelines on using GLP-1 drugs before, during, and after pregnancy. Up to 1 in 300 women use these drugs before becoming pregnant.",
+      "why_it_matters": "Women of reproductive age should discuss GLP-1 use with their doctor before and during pregnancy.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "JAMA",
+      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2856880",
+      "factor_slug": "glp1_drugs",
+      "outcome_slug": "pregnancy_outcomes",
+      "edge_id": 3733,
+      "is_orphan": false,
+      "detail": {
+        "intervention": "GLP-1 drugs",
+        "summary": "The American College of Obstetricians and Gynecologists (ACOG) released new guidelines on the use of glucagon-like peptide-1 (GLP-1) drugs before, during, and after pregnancy. These medications are increasingly used by women of reproductive age, with up to 1 in 300 women using them before becoming pregnant.",
+        "key_findings": [
+          "Up to 1 in 300 women use GLP-1 drugs before becoming pregnant.",
+          "ACOG released new guidelines on GLP-1 drug use before, during, and after pregnancy.",
+          "The guidelines address the increasing use of GLP-1 drugs among women of reproductive age."
+        ],
+        "study": {},
+        "regulatory_status": "ACOG guidelines",
+        "caveats": [
+          "The evidence base for GLP-1 drugs in pregnancy is limited."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Women of reproductive age using or considering GLP-1 drugs before, during, or after pregnancy",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "41284263",
+            "title": "Gestational Weight Gain and Pregnancy Outcomes After GLP-1 Receptor Agonist Discontinuation.",
+            "journal": "JAMA",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41284263/"
+          },
+          {
+            "pmid": "32442310",
+            "title": "Obesity, Polycystic Ovary Syndrome, and Infertility: A New Avenue for GLP-1 Receptor Agonists.",
+            "journal": "The Journal of clinical endocrinology and metabolism",
+            "year": "2020",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32442310/"
+          },
+          {
+            "pmid": "38079178",
+            "title": "Safety of GLP-1 Receptor Agonists and Other Second-Line Antidiabetics in Early Pregnancy.",
+            "journal": "JAMA internal medicine",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38079178/"
+          }
+        ],
+        "source_chars": 0,
+        "enriched_at": "2026-12-18",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.14)",
+          "summary: unsupported wording (0.50)",
+          "finding: unsupported wording (0.00)",
+          "finding: unsupported wording (0.29)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.20)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": {
+          "slug": "glp1_agonists",
+          "name": "GLP-1 receptor agonists",
+          "relation": "same"
+        },
+        "outcome": {
+          "slug": "pregnancy_complications",
+          "name": "Pregnancy complications",
+          "relation": "same"
+        },
+        "pair": [
+          {
+            "id": 3733,
+            "tier": "D",
+            "direction": "neutral",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Postoperative complications",
+            "summary": "No significant differences in other postoperative complications were observed at 90 days or 2 years.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "outcome_edges": [
+          {
+            "id": 871,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Polycystic ovary syndrome",
+            "outcome": "Pregnancy complications",
+            "summary": "The most informative recent synthesis found that women with PCOS experienced more pregnancy complications than women without PCOS, and newer meta-analyses of pregnancy and birth outcomes point in the same direction. The ",
+            "effect": "Recent pooled evidence indicates that pregnancy in women with PCOS is associated with a higher burden of maternal complications, including gestational diabetes and hypertensive disorders.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 703,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Periodontal disease",
+            "outcome": "Pregnancy complications",
+            "summary": "The anchor for this edge is the 2025 Yasin meta analysis in Neonatology, which suggests that periodontal disease tracks with higher risk or worse outcomes for pregnancy complications. Later papers point in much the same ",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 6293,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Mediterranean diet",
+            "outcome": "Pregnancy complications",
+            "summary": "The Mediterranean Diet is linked to improved pregnancy outcomes, including reduced risk of complications.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 909,
+            "tier": "D",
+            "direction": "neutral",
+            "factor": "Vaginal birth",
+            "outcome": "Pregnancy complications",
+            "summary": "The study examined the success rate of vaginal delivery trials in women with various hypertensive disorders of and found high success rates across classifications.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [
+          {
+            "id": 2155,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Obesity",
+            "summary": "GLP-1 receptor agonists (GLP-1 RAs) consistently reduce body weight and BMI in adults with overweight or obesity. A high-quality meta-analysis of oral small-molecule GLP-1 RAs (n=10,000) confirms significant reductions i",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 23
+          },
+          {
+            "id": 2144,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Weight loss",
+            "summary": "GLP-1 receptor agonists consistently and significantly reduce body weight across multiple populations, including adults with obesity, type 2 diabetes, and polycystic ovary syndrome. Three independent meta-analyses and on",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 21
+          },
+          {
+            "id": 2156,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Type 2 diabetes",
+            "summary": "GLP-1 receptor agonists (GLP-1 RAs) are associated with improved glycemic control and reduced type 2 diabetes (T2D) risk across multiple study designs. A 2026 meta-analysis of oral small-molecule GLP-1RAs (n \u2248 10,000) de",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 21
+          },
+          {
+            "id": 210,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Cardiovascular disease",
+            "summary": "Multiple large cardiovascular outcome trials (CVOTs) have shown that GLP-1 receptor agonists reduce the risk of major adverse cardiovascular events (MACE\u2014heart attack, stroke, and CV death) by roughly 12\u201314% compared to ",
+            "effect": "~12\u201314% relative risk reduction in MACE in high-CV-risk T2D patients; Class-level meta-analyses confirm significant MACE reduction",
+            "review": "verified_evidence",
+            "n_evidence": 16
+          },
+          {
+            "id": 2139,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Major adverse cardiovascular events",
+            "summary": "GLP-1 receptor agonists consistently reduce major adverse cardiovascular events (MACE) across multiple high-quality study designs. A meta-analysis of ~10,000 patients and a high-quality RCT both demonstrate MACE reductio",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 11
+          },
+          {
+            "id": 2503,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "HbA1c",
+            "summary": "GLP-1 receptor agonists consistently lower HbA1c in adults with type 2 diabetes (and, to a lesser extent, type 1 diabetes). A 2026 meta-analysis of ~10,000 participants confirmed significant reductions with oral small-mo",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 10
+          }
+        ],
+        "outcome_total": 4,
+        "factor_total": 78
+      }
+    },
+    {
+      "id": "br_f000fad2ba14b397",
+      "published_at": "2026-12-15",
+      "category": "neuro",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "75% of deceased NFL players had brain disease linked to hits",
+      "summary": "A study of former NFL players who died between 2008 and 2023 found that 75% had chronic traumatic encephalopathy (CTE). This highlights the long-term brain risks of repeated head impacts in football.",
+      "why_it_matters": "Players and families should know that repeated head injuries in football may lead to serious brain disease later in life.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "JAMA",
+      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2856879",
+      "factor_slug": "repeated_head_impacts",
+      "outcome_slug": "chronic_traumatic_encephalopathy",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "",
+        "summary": "A cross-sectional study of former NFL players who died between 2008 and 2023 found that 75% had chronic traumatic encephalopathy (CTE) neuropathology. The study analyzed brain tissue from deceased players to determine CTE status and stage. Among 21 male brain donors who had participated in research at Boston University and later donated their brains, 18 were diagnosed with CTE. Plasma levels of eMTBR-tau were significantly higher in those with CTE, especially in high-stage cases and those with comorbid Alzheimer\u2019s disease neuropathology.",
+        "key_findings": [
+          "75% of former NFL players who died between 2008 and 2023 had CTE neuropathology.",
+          "Of 21 male brain donors, 18 had a neuropathologic diagnosis of CTE.",
+          "16 of the 18 CTE-positive participants had high-stage CTE (stage III or IV).",
+          "Plasma eMTBR-tau concentration was significantly higher in CTE-positive participants (median 0.019 pg/mL) than in CTE-negative participants (median 0.001 pg/mL).",
+          "Plasma eMTBR-tau was highest among CTE-positive participants with comorbid Alzheimer\u2019s disease neuropathologic change (median 0.082 pg/mL)."
+        ],
+        "study": {
+          "design": "cross-sectional study",
+          "participants": "21 male former American-style football players who donated their brains after death",
+          "primary_endpoint": "CTE status and stage"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Findings based on postmortem brain analysis, not in vivo diagnosis",
+          "Results may not generalize to all football players or other populations"
+        ],
+        "next_steps": "Larger autopsy and clinical validation studies are needed to establish diagnostic accuracy and specificity of plasma eMTBR-tau for CTE neuropathology.",
+        "who_it_applies_to": "Former NFL players and other American-style football players with history of repeated head impacts",
+        "evidence": [
+          {
+            "pmid": "43056497",
+            "title": "Plasma eMTBR-tau as a Biomarker for Chronic Traumatic Encephalopathy Tau Tangle Neuropathology.",
+            "journal": "JAMA",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43056497/",
+            "is_source": true
+          }
+        ],
+        "source_chars": 3490,
+        "enriched_at": "2026-12-18",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.40)"
         ]
       },
       "corpus": {
