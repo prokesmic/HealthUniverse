@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "items": [
     {
       "id": "br_8122341a9ad8a0b6",
@@ -1347,6 +1347,134 @@
           "slug": "bladder_cancer",
           "name": "Bladder cancer",
           "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 6003,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Processed meat",
+            "outcome": "Bladder cancer",
+            "summary": "Higher processed meat intake associated with increased bladder cancer risk.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 828,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Hairdresser occupation",
+            "outcome": "Bladder cancer",
+            "summary": "The most direct pooled analysis found that bladder-cancer risk is elevated in hairdressers, and the broader occupation-level meta-analyses point in the same direction. This is not a giant effect, but it is one of the mor",
+            "effect": "Across occupation-focused meta-analyses, hairdressing work is associated with a modest excess in bladder-cancer risk, with the strongest signal seen in longer-duration exposure.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 6004,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Red meat",
+            "outcome": "Bladder cancer",
+            "summary": "Higher unprocessed red meat intake associated with a small increase in bladder cancer risk.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 569,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Chlorinated disinfection by-products",
+            "outcome": "Bladder cancer",
+            "summary": "The anchor for this edge is the 2026 Lim systematic review in BJUI Compass, which suggests that chlorinated disinfection by-products tracks with higher risk or worse outcomes for bladder cancer. Later papers point in muc",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 813,
+            "tier": "C",
+            "direction": "mixed",
+            "factor": "Cruciferous vegetables",
+            "outcome": "Bladder cancer",
+            "summary": "This edge is a good example of why Health Universe should default to the boring claim. The early literature looked protective, but once larger prospective-only datasets were pooled, the apparent benefit narrowed and in s",
+            "effect": "Older pooled observational datasets suggested lower bladder-cancer risk with higher cruciferous-vegetable intake, but newer prospective-only analyses are much closer to null.",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          },
+          {
+            "id": 4258,
+            "tier": "C",
+            "direction": "mixed",
+            "factor": "Coffee",
+            "outcome": "Bladder cancer",
+            "summary": "Three studies found no significant association; one reported a modest increased risk.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 11,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_99d6621e17bef493",
+      "published_at": "2026-12-17",
+      "category": "oncology",
+      "stage": "phase2",
+      "audience": "general",
+      "headline": "mRNA vaccine shows promise in preventing bladder cancer recurrence",
+      "summary": "In a mid-stage trial, the mRNA vaccine reduced the risk of cancer returning in patients with bladder cancer. The treatment met the interim efficacy threshold for disease-free survival.",
+      "why_it_matters": "People with bladder cancer may benefit from a new vaccine that helps prevent the disease from coming back.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "Endpoints News",
+      "source_url": "https://endpoints.news/merck-moderna-push-mrna-vaccine-further-into-bladder-cancer/",
+      "factor_slug": "mrna_cancer_vaccine",
+      "outcome_slug": "disease_free_survival",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "intismeran",
+        "summary": "In a mid-stage trial, Merck and Moderna's mRNA vaccine intismeran was tested in patients with bladder cancer who had undergone surgery to remove their tumors. The vaccine met the interim efficacy threshold for disease-free survival, a primary endpoint. No detailed data were released, but the trial demonstrated that the treatment reduced the risk of cancer returning.",
+        "key_findings": [
+          "Met the interim efficacy threshold for disease-free survival"
+        ],
+        "study": {
+          "primary_endpoint": "disease-free survival"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Early phase trial (phase 2)",
+          "Results are based on an interim analysis"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "",
+        "evidence": [],
+        "source_chars": 316,
+        "enriched_at": "2026-12-20",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.00)",
+          "study.design: unsupported wording (0.50)",
+          "finding: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "next_steps: unsupported wording (0.17)",
+          "who_it_applies_to: unsupported wording (0.33)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "bladder_cancer",
+          "name": "Bladder cancer",
+          "relation": "class"
         },
         "pair": [],
         "outcome_edges": [
@@ -3041,6 +3169,154 @@
         "outcome_edges": [],
         "factor_edges": [],
         "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_f50712df7c7848f5",
+      "published_at": "2026-12-15",
+      "category": "cardio",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "New pacing method may reduce heart failure risk",
+      "summary": "In patients with heart block and normal heart function, left bundle-branch area pacing reduced heart failure hospitalizations compared to traditional pacing over 24 months.",
+      "why_it_matters": "If you have a pacemaker, ask your doctor if left bundle-branch area pacing could help protect your heart.",
+      "graphic": {
+        "kind": "bar_delta",
+        "bars": [
+          {
+            "label": "Primary Endpoint",
+            "treatment": 2.4,
+            "control": 12.5
+          },
+          {
+            "label": "Heart Failure Events",
+            "treatment": 3.4,
+            "control": 11.3
+          }
+        ],
+        "unit": "%",
+        "treatment_label": "LBBAP",
+        "control_label": "RVP"
+      },
+      "strength": 0.95,
+      "source_name": "JAMA",
+      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2855972",
+      "factor_slug": "left_bundle_branch_area_pacing",
+      "outcome_slug": "heart_failure_hospitalization",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "left bundle-branch area pacing (LBBAP)",
+        "summary": "In patients with atrioventricular block and normal heart function (LVEF \u226550%) requiring high-burden ventricular pacing, left bundle-branch area pacing (LBBAP) was tested against traditional right ventricular pacing (RVP). Over 24 months, LBBAP significantly reduced heart failure hospitalizations and other major adverse events compared to RVP. The study included 482 patients across 14 Chinese hospitals. LBBAP showed a substantial reduction in the primary composite endpoint, with no significant difference in all-cause death or device complications.",
+        "key_findings": [
+          "LBBAP reduced the primary endpoint (all-cause death, heart failure events, or upgrade to biventricular pacing) from 12.5% to 2.4% at 24 months.",
+          "Heart failure events were 11.3% in the RVP group versus 3.4% in the LBBAP group.",
+          "The 24-month Kaplan-Meier cumulative incidence of the primary endpoint was 5.0% for LBBAP versus 13.2% for RVP.",
+          "The hazard ratio for the primary endpoint was 0.37 (95% CI, 0.19 to 0.73).",
+          "Acute procedure success was 97.9% for LBBAP and 99.6% for RVP."
+        ],
+        "study": {
+          "trial_name": "LEAP-Block Randomized Clinical Trial",
+          "design": "prospective, multicenter, randomized, controlled, superiority trial",
+          "participants": "482 patients (mean age 67 years, 46% female) with atrioventricular block and preserved LVEF (\u226550%) requiring high-burden ventricular pacing",
+          "comparator": "right ventricular pacing (RVP)",
+          "primary_endpoint": "composite of all-cause death, heart failure events, or upgrade to biventricular pacing at 24 months",
+          "follow_up": "24 months"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "The study was conducted in China; results may not generalize to other populations.",
+          "No significant difference was found in all-cause mortality, suggesting the benefit may be driven primarily by heart failure events."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Patients with atrioventricular block and normal heart function (LVEF \u226550%) who require high-burden ventricular pacing.",
+        "evidence": [
+          {
+            "pmid": "42949742",
+            "title": "Left Bundle-Branch Area Pacing vs Right Ventricular Pacing for Atrioventricular Block and Preserved Left Ventricular Function: The LEAP-Block Randomized Clinical Trial.",
+            "journal": "JAMA",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42949742/",
+            "is_source": true
+          }
+        ],
+        "source_chars": 2796,
+        "enriched_at": "2026-12-20",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.17)",
+          "next_steps: unsupported wording (0.17)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "hf_hospitalization",
+          "name": "Heart-failure hospitalization",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 1973,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "SGLT2 inhibitor therapy in HFpEF",
+            "outcome": "Heart-failure hospitalization",
+            "summary": "This is one of the cleanest modern HFpEF benefit signals. The dominant benefit is fewer heart-failure hospitalizations and urgent worsening-HF events rather than a large clear mortality reduction.",
+            "effect": "Across EMPEROR-Preserved and DELIVER, SGLT2 inhibition consistently reduced heart-failure worsening and hospitalization; EMPEROR-Preserved lowered total HF hospitalizations with HR 0.73, and DELIVER lowered worsening HF with HR 0.79.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 2004,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "SGLT2 inhibitors",
+            "outcome": "Heart-failure hospitalization",
+            "summary": "Meta-analysis of real-world data shows SGLT2 inhibitors reduce heart failure hospitalisation rates.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 2093,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Catheter ablation for persistent atrial fibrillation",
+            "outcome": "Heart-failure hospitalization",
+            "summary": "Catheter ablation reduced heart failure hospitalizations in AF patients with HFrEF.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 6193,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Magnesium",
+            "outcome": "Heart-failure hospitalization",
+            "summary": "Hypermagnesemia associated with higher heart failure hospitalization.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 4576,
+            "tier": "D",
+            "direction": "harmful",
+            "factor": "Mineralocorticoid receptor antagonist therapy for HFrEF",
+            "outcome": "Heart-failure hospitalization",
+            "summary": "Eplerenone was associated with higher risk of HF hospitalization, though this was attenuated when death was treated as a competing risk.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 5,
         "factor_total": 0
       }
     },
