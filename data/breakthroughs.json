@@ -1,8 +1,549 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "items": [
+    {
+      "id": "br_ebd021f3530366a3",
+      "published_at": "2026-12-22",
+      "category": "neuro",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "Generic esketamine nasal spray approved for treatment-resistant depression",
+      "summary": "The FDA has approved the first generic version of esketamine nasal spray for adults with treatment-resistant depression. It must be used with an oral antidepressant and administered only by a healthcare provider.",
+      "why_it_matters": "This approval offers a more affordable option for a serious depression treatment, available only in clinical settings.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "FDA Drug Safety",
+      "source_url": "http://www.fda.gov/drugs/drug-alerts-and-statements/fda-approves-generic-nasal-spray-treatment-resistant-depression-be-administered-only-healthcare",
+      "factor_slug": "esketamine_nasal_spray",
+      "outcome_slug": "treatment_resistant_depression",
+      "edge_id": 658,
+      "is_orphan": false,
+      "detail": {
+        "intervention": "generic esketamine nasal spray",
+        "summary": "The FDA has approved the first generic version of esketamine nasal spray for adults with treatment-resistant depression. It must be used in combination with an oral antidepressant and administered only by a healthcare provider under a restricted distribution program. The approval is based on the same safety and efficacy profile as the brand-name drug Spravato. The drug carries a boxed warning for risks including sedation, dissociation, respiratory depression, abuse and misuse, and suicidal thoughts or behaviors. Patients must be monitored for at least two hours after administration.",
+        "key_findings": [
+          "The generic esketamine nasal spray is approved for use in adults with treatment-resistant depression when used with an oral antidepressant.",
+          "It is also approved for depressive symptoms in adults with major depressive disorder and acute suicidal ideation or behavior.",
+          "The drug is available only through a restricted distribution program (REMS) due to serious safety risks.",
+          "Patients must be monitored for at least two hours after administration due to risks of sedation, dissociation, and respiratory depression.",
+          "The prescribing information includes a boxed warning for sedation, dissociation, respiratory depression, abuse and misuse, and suicidal thoughts and behaviors."
+        ],
+        "study": {},
+        "regulatory_status": "FDA approved; available only through a restricted distribution program (REMS)",
+        "caveats": [
+          "The drug must be administered only by a healthcare provider and monitored for at least two hours afterward.",
+          "It carries a boxed warning for serious risks including sedation, dissociation, respiratory depression, abuse and misuse, and suicidal thoughts or behaviors.",
+          "The effectiveness of esketamine in preventing suicide or reducing suicidal ideation has not been demonstrated.",
+          "It is not approved for use in pediatric patients."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with treatment-resistant depression or major depressive disorder with acute suicidal ideation or behavior who have not responded to at least two oral antidepressants.",
+        "evidence": [
+          {
+            "pmid": "40712624",
+            "title": "Bipolar disorder.",
+            "journal": "Lancet (London, England)",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40712624/"
+          },
+          {
+            "pmid": "40601310",
+            "title": "Esketamine Monotherapy in Adults With Treatment-Resistant Depression: A Randomized Clinical Trial.",
+            "journal": "JAMA psychiatry",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40601310/"
+          },
+          {
+            "pmid": "31109201",
+            "title": "Efficacy and Safety of Flexibly Dosed Esketamine Nasal Spray Combined With a Newly Initiated Oral Antidepressant in Treatment-Resistant Depression: A Randomized Double-Blind Active-Controlled Study.",
+            "journal": "The American journal of psychiatry",
+            "year": "2019",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31109201/"
+          }
+        ],
+        "fda_label": {
+          "brand": "Spravato",
+          "generic": "esketamine hydrochloride",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=esketamine"
+        },
+        "source_chars": 1873,
+        "enriched_at": "2026-12-22",
+        "model": "qwen3:30b-instruct"
+      },
+      "corpus": {
+        "factor": {
+          "slug": "ketamine_esketamine",
+          "name": "Ketamine or esketamine treatment",
+          "relation": "same"
+        },
+        "outcome": {
+          "slug": "treatment_resistant_depression",
+          "name": "Treatment-resistant depression",
+          "relation": "same"
+        },
+        "pair": [
+          {
+            "id": 658,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Ketamine or esketamine treatment",
+            "outcome": "Depression",
+            "summary": "The anchor for this edge is the 2026 Saun meta analysis in Rev Recent Clin Trials, which suggests that ketamine or esketamine treatment tracks with lower risk or better outcomes for depression. Later papers point in much",
+            "effect": "The strongest quantitative studies point in a protective direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          }
+        ],
+        "outcome_edges": [
+          {
+            "id": 1691,
+            "tier": "B",
+            "direction": "mixed",
+            "factor": "Transcranial direct current stimulation",
+            "outcome": "Treatment-resistant depression",
+            "summary": "tDCS for difficult-to-treat depression remains a cautious mixed edge. Across meta-analyses it tends to improve depressive symptom scores modestly, but those benefits do not consistently translate into clear remission or ",
+            "effect": "The signal is directionally positive but not decisive. Recent tDCS syntheses in depressive episodes show modest symptom reductions versus sham, yet the same reviews often fail to show consistent remission gains and remain sensitive to trial design and sample differences.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 1197,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Vagus-nerve stimulation",
+            "outcome": "Treatment-resistant depression",
+            "summary": "Vagus nerve stimulation appears to help some people with treatment-resistant depression, but the signal is more persuasive for long-term adjunctive benefit than for dramatic short-term superiority on every depression sca",
+            "effect": "In a 2025 sham-controlled trial of 493 adults with marked treatment-resistant depression, active vagus nerve stimulation did not beat sham on the primary MADRS endpoint but did improve several secondary response measures. A 5-year observational registry of 795 patients also found higher cumulative response and remission rates with adjunctive VNS than treatment as usual alone.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 1390,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Vagus-nerve stimulation",
+            "outcome": "Treatment-resistant depression",
+            "summary": "The human literature suggests that vagus nerve stimulation can help a subset of people with treatment-resistant depression, but the effect is slower and less uniform than the early enthusiasm implied. The strongest long-",
+            "effect": "In a 12-month sham-controlled trial of 493 adults with marked treatment-resistant depression, active vagus nerve stimulation did not beat sham on the primary MADRS time-in-response endpoint, but several secondary clinician- and patient-rated response measures favored active stimulation; in a 5-year registry of 795 patients, cumulative response was 67.6% with adjunctive vagus nerve stimulation versus 40.9% with treatment as usual, and remission was 43.3% versus 25.7%.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 2421,
+            "tier": "D",
+            "direction": "harmful",
+            "factor": "Antidepressant treatment",
+            "outcome": "Treatment-resistant depression",
+            "summary": "Polygenic scores for depression were predictive of treatment outcomes, indicating potential for treatment resistance.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 6824,
+            "tier": "D",
+            "direction": "protective",
+            "factor": "Electroconvulsive therapy",
+            "outcome": "Treatment-resistant depression",
+            "summary": "EEG, MOT, AMP, and MHR showed high stability, indicating potential for monitoring treatment response in treatment-resistant depression.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [
+          {
+            "id": 659,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Ketamine or esketamine treatment",
+            "outcome": "Suicidality",
+            "summary": "For suicidality, the most useful starting point is the 2025 Fountoulakis meta analysis in Am J Psychiatry. It found that ketamine or esketamine treatment tracks with lower risk or better outcomes, and the follow-on evide",
+            "effect": "The strongest quantitative studies point in a protective direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 4592,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Ketamine or esketamine treatment",
+            "outcome": "Sleep quality",
+            "summary": "Across several 2026 randomized trials and one meta-analysis (pooled n\u22482,868), perioperative esketamine consistently improved subjective sleep quality in the first 1-2 nights after surgery \u2014 colorectal, abdominal, thoraco",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          },
+          {
+            "id": 4601,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Ketamine or esketamine treatment",
+            "outcome": "Pain severity",
+            "summary": "Esketamine combined with oxycodone reduced moderate-to-severe pain after abdominal surgery in elderly patients.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 6101,
+            "tier": "C",
+            "direction": "neutral",
+            "factor": "Ketamine or esketamine treatment",
+            "outcome": "Sleep apnea outcomes",
+            "summary": "Esketamine reduced postoperative sleep disturbance incidence.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 6102,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Ketamine or esketamine treatment",
+            "outcome": "Depression severity",
+            "summary": "Esketamine reduced postoperative depression scores.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 4590,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Ketamine or esketamine treatment",
+            "outcome": "Anxiety disorders",
+            "summary": "Esketamine reduced postoperative anxiety scores in colorectal cancer patients.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "outcome_total": 5,
+        "factor_total": 8
+      }
+    },
+    {
+      "id": "br_2f16a94c5b510fb3",
+      "published_at": "2026-12-21",
+      "category": "oncology",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New treatment improves survival for advanced nose cancer",
+      "summary": "After six years, more than half of patients with advanced nasopharyngeal cancer treated with immunotherapy and chemotherapy were still alive. Quality of life was also better compared to standard treatment.",
+      "why_it_matters": "People with advanced nose cancer now have a better chance of long-term survival and improved quality of life with this treatment.",
+      "graphic": {
+        "kind": "kaplan_meier",
+        "treatment_label": "Toripalimab + chemo",
+        "control_label": "Placebo + chemo",
+        "median_t": 64.8,
+        "median_c": 33.7,
+        "hr": 0.62,
+        "ci_low": 0.45,
+        "ci_high": 0.85,
+        "x_label": "Months",
+        "y_label": "Overall Survival Probability"
+      },
+      "strength": 0.95,
+      "source_name": "JCO",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43222650/",
+      "factor_slug": "immunotherapy_plus_chemotherapy",
+      "outcome_slug": "overall_survival",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "toripalimab plus gemcitabine-cisplatin",
+        "summary": "In a phase 3 trial, patients with advanced nasopharyngeal cancer received either toripalimab plus chemotherapy or placebo plus chemotherapy. After six years of follow-up, the median overall survival was 64.8 months in the toripalimab group versus 33.7 months in the placebo group. Quality of life was better in the toripalimab group, particularly in swallowing, social eating, and social contact. Early clearance of Epstein-Barr virus DNA by cycle 3 was linked to longer survival.",
+        "key_findings": [
+          "Median overall survival was 64.8 months in the toripalimab arm versus 33.7 months in the placebo arm.",
+          "Hazard ratio for death was 0.62 (95% CI, 0.45 to 0.85).",
+          "Early Epstein-Barr virus DNA clearance by cycle 3 was associated with prolonged survival.",
+          "Clinically meaningful improvements in quality of life were seen in swallowing, social eating, and social contact domains."
+        ],
+        "study": {
+          "trial_name": "JUPITER-02",
+          "participants": "289 patients with recurrent or metastatic nasopharyngeal carcinoma",
+          "comparator": "placebo plus gemcitabine-cisplatin",
+          "follow_up": "6 years (68 months after last enrollment)"
+        },
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with advanced (recurrent or metastatic) nasopharyngeal cancer who have not received prior systemic chemotherapy for this stage.",
+        "evidence": [],
+        "source_chars": 1300,
+        "enriched_at": "2026-12-22",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.design: unsupported wording (0.33)",
+          "study.primary_endpoint: unsupported wording (0.29)",
+          "finding: 1",
+          "caveat: unsupported wording (0.20)",
+          "caveat: unsupported wording (0.20)",
+          "caveat: unsupported wording (0.20)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "nasopharyngeal_cancer",
+          "name": "Nasopharyngeal cancer",
+          "relation": "class"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 616,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Formaldehyde exposure",
+            "outcome": "Nasopharyngeal cancer",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2025 Nie cohort in Ann Work Expo Health already points to formaldehyde exposure tracks with higher risk or worse outcomes,",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 1,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_bac1dde9d1260db2",
+      "published_at": "2026-12-21",
+      "category": "oncology",
+      "stage": "phase2",
+      "audience": "general",
+      "headline": "Continuing targeted therapy with chemo after cancer spread improves outcomes",
+      "summary": "In patients with EGFR-mutant lung cancer and controlled brain metastases, continuing treatment with targeted therapy and chemotherapy after cancer spread outside the brain improved outcomes. The study was a randomized phase II trial.",
+      "why_it_matters": "If you or a loved one has this type of lung cancer, ask your doctor about continuing treatment after cancer spreads outside the brain.",
+      "graphic": {
+        "kind": "kaplan_meier",
+        "treatment_label": "Osimertinib + chemo",
+        "control_label": "Chemo alone",
+        "median_t": 6.2,
+        "median_c": 3.8,
+        "hr": 0.49,
+        "ci_low": 0.31,
+        "ci_high": 0.76,
+        "x_label": "Months",
+        "y_label": "Progression-free survival"
+      },
+      "strength": 0.85,
+      "source_name": "JCO",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43222645/",
+      "factor_slug": "osimertinib_platinum_pemetrexed",
+      "outcome_slug": "progression_free_survival",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "osimertinib with platinum-pemetrexed",
+        "summary": "In a randomized phase II trial, patients with EGFR-mutant non-small cell lung cancer and controlled brain metastases who experienced cancer spread outside the brain were assigned to continue osimertinib with platinum-pemetrexed or receive chemotherapy alone. The addition of continued osimertinib significantly improved progression-free survival. It also reduced the risk of cancer spreading to the brain.",
+        "key_findings": [
+          "Median progression-free survival was 6.2 months with continued osimertinib versus 3.8 months with chemotherapy alone.",
+          "Adjusted hazard ratio for progression-free survival was 0.49 (95% CI, 0.31\u20130.76; one-sided P = 0.0007).",
+          "12-month cumulative incidence of CNS progression was 11.1% with continued osimertinib versus 40.0% with chemotherapy alone.",
+          "Adjusted hazard ratio for CNS progression was 0.25 (95% CI, 0.10\u20130.59; P = 0.0006).",
+          "Grade \u22653 adverse events occurred in 80.0% of patients receiving both treatments versus 53.3% in the chemotherapy-alone group."
+        ],
+        "study": {
+          "trial_name": "EPONA (TORG1938)",
+          "design": "randomized phase II",
+          "participants": "90 patients (45 per group)",
+          "comparator": "platinum-pemetrexed without continued osimertinib",
+          "primary_endpoint": "progression-free survival (PFS)",
+          "follow_up": "interim analysis at 61 deaths"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Results based on interim analysis",
+          "Increased toxicity with combination therapy",
+          "Findings may not apply to patients without controlled brain metastases"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Patients with EGFR-mutant non-small cell lung cancer and controlled brain metastases who have experienced cancer spread outside the brain",
+        "evidence": [
+          {
+            "pmid": "38042525",
+            "title": "CNS Efficacy of Osimertinib With or Without Chemotherapy in Epidermal Growth Factor Receptor-Mutated Advanced Non-Small-Cell Lung Cancer.",
+            "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38042525/"
+          }
+        ],
+        "source_chars": 1827,
+        "enriched_at": "2026-12-22",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "lung_cancer",
+          "name": "Lung cancer",
+          "relation": "class"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 30,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "Lung cancer",
+            "summary": "Smoking is the single largest preventable cause of lung cancer worldwide, responsible for roughly 85% of cases. Smokers face 15\u201330 times the lung cancer risk of never-smokers, with risk scaling with the number of cigaret",
+            "effect": "RR ~15\u201330 for current smokers vs never-smokers for lung cancer incidence; heavy smokers (\u226520 pack-years) may have RR >20; smoking attributable fraction ~85% of lung cancer deaths in high-income countries",
+            "review": "verified_evidence",
+            "n_evidence": 15
+          },
+          {
+            "id": 71,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Fine particulate air pollution (PM2.5)",
+            "outcome": "Lung cancer",
+            "summary": "Long-term exposure to fine particulate air pollution (PM2.5) is an established cause of lung cancer, classified as a Group 1 carcinogen by IARC. Risk increases with cumulative exposure, with a 9% higher lung cancer risk ",
+            "effect": "HR/RR ~1.09\u20131.33 per 10 \u00b5g/m\u00b3 increase in PM2.5; IARC meta-analysis RR ~1.09 (95% CI 1.04\u20131.14) per 10 \u00b5g/m\u00b3",
+            "review": "verified_evidence",
+            "n_evidence": 11
+          },
+          {
+            "id": 534,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Asbestos exposure",
+            "outcome": "Lung cancer",
+            "summary": "The strongest piece here is the 2025 Koehoorn meta analysis in Occup Environ Med, which ties asbestos exposure to lung cancer in a direction that later studies largely support. That makes this edge more about calibrating",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 460,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Secondhand smoke exposure",
+            "outcome": "Lung cancer",
+            "summary": "Secondhand smoke exposure appears tied to higher risk of lung cancer in non-smoking adults mainly through dose-response meta-analyses backed by prospective cohorts. The likely magnitude is modest, which is why the edge i",
+            "effect": "Dose-response meta-analyses backed by prospective cohorts suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 591,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Diesel exhaust exposure",
+            "outcome": "Lung cancer",
+            "summary": "For lung cancer, the most useful starting point is the 2025 Collatuzzo meta analysis in Med Lav. It found that diesel exhaust exposure tracks with higher risk or worse outcomes, and the follow-on evidence is broadly cons",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 718,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Residential radon exposure",
+            "outcome": "Lung cancer",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2025 Lesbek meta analysis in Biomedicines already points to residential radon exposure tracks with higher risk or worse ou",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 30,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_111ed6e0d8e89bf6",
+      "published_at": "2026-12-21",
+      "category": "cardio",
+      "stage": "phase3",
+      "audience": "technical",
+      "headline": "New MRI method detects hidden heart disease",
+      "summary": "Cardiovascular MRI identified previously undetected cardiac histiocytosis in patients with unexplained heart issues. The technique revealed abnormal tissue buildup in the heart muscle not visible with standard imaging.",
+      "why_it_matters": "If you have unexplained heart symptoms, ask your doctor about advanced MRI scans.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43222527/",
+      "factor_slug": "cvmr",
+      "outcome_slug": "cardiac_histiocytosis",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "cardiovascular magnetic resonance (CMR)",
+        "summary": "Cardiovascular MRI was used to detect hidden heart disease in patients with unexplained cardiac symptoms. The technique identified abnormal tissue buildup in the heart muscle, specifically cardiac histiocytosis, which was not visible with standard imaging.",
+        "key_findings": [
+          "Cardiac histiocytosis was identified in patients with unexplained heart issues using CMR.",
+          "Abnormal tissue buildup in the heart muscle was detected that was not visible on standard imaging.",
+          "CMR revealed previously undetected structural abnormalities in the heart muscle.",
+          "The method successfully identified occult disease in patients with normal conventional imaging results."
+        ],
+        "study": {},
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "Patients with unexplained heart symptoms who have normal results on standard cardiac imaging.",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "25738753",
+            "title": "Cardiovascular manifestations of Erdheim-Chester disease.",
+            "journal": "Clinical and experimental rheumatology",
+            "year": "2015",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25738753/"
+          },
+          {
+            "pmid": "30569522",
+            "title": "Cardiovascular manifestations of Erdheim-Chester disease.",
+            "journal": "Echocardiography (Mount Kisco, N.Y.)",
+            "year": "2019",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/30569522/"
+          },
+          {
+            "pmid": "27663675",
+            "title": "Cardiac involvement in Erdheim-Chester disease: an MRI study.",
+            "journal": "Blood",
+            "year": "2016",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/27663675/"
+          }
+        ],
+        "source_chars": 78,
+        "enriched_at": "2026-12-22",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.33)",
+          "summary: unsupported wording (0.56)",
+          "summary: unsupported wording (0.43)",
+          "study.design: 3",
+          "finding: unsupported wording (0.00)",
+          "caveat: 15",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
     {
       "id": "br_8122341a9ad8a0b6",
       "published_at": "2026-12-19",
