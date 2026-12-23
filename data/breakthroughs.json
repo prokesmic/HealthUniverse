@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "items": [
     {
       "id": "br_ebd021f3530366a3",
@@ -223,6 +223,135 @@
         ],
         "outcome_total": 5,
         "factor_total": 8
+      }
+    },
+    {
+      "id": "br_8600368f0eda3e39",
+      "published_at": "2026-12-22",
+      "category": "cardio",
+      "stage": "phase2",
+      "audience": "general",
+      "headline": "New oral drug reduces heart risk in mid-stage trial",
+      "summary": "A Phase 2 trial showed the drug significantly reduced cardiovascular events. The study met its primary endpoint.",
+      "why_it_matters": "This suggests a promising new option for lowering heart disease risk, potentially benefiting millions.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "Endpoints News",
+      "source_url": "https://endpoints.news/bioage-meets-cardio-endpoint-but-stock-falls-incyte-skin-data-are-uneven/",
+      "factor_slug": "nlrp3_inhibitor",
+      "outcome_slug": "cardiovascular_events",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "BGE-102",
+        "summary": "A mid-stage trial tested the oral NLRP3 inhibitor BGE-102 in patients with cardiovascular risk factors. The study evaluated whether the drug reduced cardiovascular events.",
+        "key_findings": [
+          "The drug met its primary endpoint"
+        ],
+        "study": {},
+        "regulatory_status": "",
+        "caveats": [
+          "Early phase trial (phase 2)"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "patients with cardiovascular risk factors",
+        "evidence": [],
+        "source_chars": 262,
+        "enriched_at": "2026-12-23",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.50)",
+          "summary: unsupported wording (0.14)",
+          "study.design: unsupported wording (0.33)",
+          "study.participants: unsupported wording (0.00)",
+          "study.comparator: unsupported wording (0.00)",
+          "study.primary_endpoint: unsupported wording (0.00)",
+          "finding: unsupported wording (0.50)",
+          "finding: unsupported wording (0.50)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "cardiovascular_events",
+          "name": "Cardiovascular events",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 1557,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "High arterial stiffness by pulse wave velocity",
+            "outcome": "Cardiovascular events",
+            "summary": "This edge is stronger than many biomarker-prognosis links because arterial stiffness repeatedly adds information beyond routine blood pressure and lipid measures. The literature is not just showing correlation with aging",
+            "effect": "In the individual-participant meta-analysis of 11 cohorts, each 1-SD increase in carotid-femoral pulse wave velocity carried a 1.21-fold higher ASCVD risk. In the Kailuan cohort, estimated PWV of at least 10 m/s increased cardiovascular event risk by 32%, and in the Korean prevention cohort brachial-ankle PWV independently improved major adverse cardiovascular event prediction beyond pooled-cohort-equation risk.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 1594,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Low grip strength",
+            "outcome": "Cardiovascular events",
+            "summary": "The cardiovascular signal is real but slightly less tidy than the all-cause mortality signal. Lower grip strength repeatedly marks people who go on to have more cardiovascular events or cardiovascular deaths, though the ",
+            "effect": "The largest dose-response review found lower grip strength associated with higher cardiovascular mortality across 3,135,473 participants, and a 5,300-person prospective cohort found the low-stable grip-strength trajectory doubled incident cardiovascular disease risk with a hazard ratio of 2.17.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 1647,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Omega-3 index high above 8%",
+            "outcome": "Cardiovascular events",
+            "summary": "This is one of the cleaner biomarker-threshold stories in the manifest. The literature does not prove that 8% is a magical cliff, but cohort-based analyses repeatedly treat values above roughly 8% as the low-risk end of ",
+            "effect": "The 2017 Omega-3 Index analysis estimated about a 30% reduction in fatal coronary heart disease risk moving from around 4% to 8%, reinforcing the clinical convention that values above 8% sit in a lower-risk zone. In Framingham Offspring, higher omega-3 index improved 10-year cardiovascular-event prediction beyond traditional pooled-cohort risk modeling, and in MESA higher plasma EPA and DHA were independently associated with fewer long-term cardiovascular events, with the absolute benefit greatest when subclinical atherosclerosis was already present.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 1302,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Erythritol",
+            "outcome": "Cardiovascular events",
+            "summary": "Circulating erythritol is consistently associated with adverse cardiovascular outcomes in observational cohorts, and mechanistic work suggests biologic plausibility through platelet activation. The key uncertainty is whe",
+            "effect": "Across discovery and validation cohorts totaling 4,139 patients undergoing cardiac risk assessment, the highest versus lowest erythritol quartile was associated with incident major adverse cardiovascular events with adjusted HRs of 1.80 (95% CI 1.18-2.77) and 2.21 (95% CI 1.20-4.07)",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 1600,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "hs-CRP high above 3 mg/L",
+            "outcome": "Cardiovascular events",
+            "summary": "The literature is consistent enough that hs-CRP above about 3 mg/L is best viewed as an unfavorable cardiovascular-risk zone. The signal is not perfectly specific, because CRP rises in many inflammatory states, but acros",
+            "effect": "In stable coronary disease, the 2022 meta-analysis of 22,602 patients found a pooled risk ratio of 1.77 for major adverse cardiovascular events comparing the highest versus lowest CRP groups. Large pooled prospective data also show that CRP meaningfully improves first-event prediction on top of conventional risk factors.",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 1637,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Chronic NSAID use",
+            "outcome": "Cardiovascular events",
+            "summary": "This edge is harmful overall, but it is driven more by dose and molecule than by a perfectly uniform class effect. The most credible evidence shows that repeated use of higher-risk NSAIDs, especially diclofenac and some ",
+            "effect": "In the large randomized-trial meta-analysis, major vascular events increased by about one-third with coxibs or diclofenac",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 25,
+        "factor_total": 0
       }
     },
     {
@@ -541,6 +670,271 @@
         "outcome_edges": [],
         "factor_edges": [],
         "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_bf86517ee2e31e8f",
+      "published_at": "2026-12-21",
+      "category": "cardio",
+      "stage": "preclinical",
+      "audience": "general",
+      "headline": "Blocking SDF-1/CXCR4 may reduce AF in heart failure patients",
+      "summary": "Researchers found that SDF-1/CXCR4 signaling contributes to atrial fibrillation in heart failure patients with preserved ejection fraction. This pathway may be a new target for treating irregular heartbeats in this group.",
+      "why_it_matters": "People with heart failure and normal pumping ability may benefit from future treatments targeting this pathway to reduce stroke risk from irregular heart rhythms.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43222523/",
+      "factor_slug": "sdf1_cxcr4_signaling",
+      "outcome_slug": "atrial_fibrillation",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "",
+        "summary": "Researchers investigated the role of SDF-1/CXCR4 signaling in atrial fibrillation (AF) among patients with heart failure with preserved ejection fraction (HFpEF). They found that this signaling pathway contributes to the development of AF in these patients.",
+        "key_findings": [],
+        "study": {},
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "Patients with heart failure with preserved ejection fraction (HFpEF) who have or are at risk for atrial fibrillation",
+        "evidence": [],
+        "source_chars": 102,
+        "enriched_at": "2026-12-23",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.00)",
+          "summary: unsupported wording (0.50)",
+          "finding: unsupported wording (0.57)",
+          "finding: unsupported wording (0.29)",
+          "finding: unsupported wording (0.33)",
+          "finding: unsupported wording (0.40)",
+          "finding: unsupported wording (0.50)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "next_steps: unsupported wording (0.29)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "atrial_fibrillation",
+          "name": "Atrial fibrillation",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 4390,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Omega-3 (EPA/DHA)",
+            "outcome": "Atrial fibrillation",
+            "summary": "High-dose omega-3 supplementation is associated with a dose-dependent increase in atrial fibrillation risk.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 5
+          },
+          {
+            "id": 733,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Obstructive sleep apnea",
+            "outcome": "Atrial fibrillation",
+            "summary": "The anchor for this edge is the 2026 Makris meta analysis in Catheter Cardiovasc Interv, which suggests that obstructive sleep apnea tracks with higher risk or worse outcomes for atrial fibrillation. Later papers point i",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          },
+          {
+            "id": 664,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Levothyroxine over-replacement",
+            "outcome": "Atrial fibrillation",
+            "summary": "The strongest piece here is the 2026 Cai meta analysis in Front Cardiovasc Med, which ties levothyroxine over- replacement to atrial fibrillation in a direction that later studies largely support. That makes this edge mo",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 2349,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "SGLT2 inhibitors",
+            "outcome": "Atrial fibrillation",
+            "summary": "SGLT-2 inhibitors were associated with a lower risk of atrial fibrillation compared to GLP-1 receptor agonists and DPP-4 inhibitors.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 4016,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Magnesium",
+            "outcome": "Atrial fibrillation",
+            "summary": "Magnesium toxicity caused reversible high-degree atrioventricular block in a pregnant patient with severe pre-eclampsia.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 5
+          },
+          {
+            "id": 3707,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Adverse childhood experiences",
+            "outcome": "Atrial fibrillation",
+            "summary": "Adverse childhood experiences are associated with increased risk of atrial fibrillation.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 26,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_e5d7edb4e1ef8ce4",
+      "published_at": "2026-12-21",
+      "category": "cardio",
+      "stage": "phase2",
+      "audience": "general",
+      "headline": "Passive heart monitoring at home shows high adherence",
+      "summary": "In a study of 114 heart failure patients, 100 completed six months of remote monitoring using a bed-based sensor. The system required no daily patient action and maintained high data collection rates.",
+      "why_it_matters": "This passive monitoring method could help heart failure patients stay on track without daily effort, improving long-term care.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43222548/",
+      "factor_slug": "passive_bed_based_ballistocardiograph",
+      "outcome_slug": "remote_patient_monitoring_adherence",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "passive bed-based ballistocardiograph",
+        "summary": "In a feasibility study of 114 heart failure patients, a passive bed-based sensor was used for remote monitoring without requiring daily patient action. Of these, 100 completed six months of monitoring with the sensor, weight scale, blood pressure cuff, and tablet. The ballistocardiograph showed high data transmission persistence, with a median of 89.8% of days transmitting data. Transmission from patient-activated devices declined more rapidly over time. No significant changes were seen in health status or unplanned care outcomes compared to historical controls.",
+        "key_findings": [
+          "100 out of 114 patients completed six months of monitoring.",
+          "Median transmission for the ballistocardiograph was 89.8% (95% CI, 87.4%\u201396.4%) of monitored days.",
+          "Median transmission for the blood pressure cuff was 75.0% (95% CI, 68.1%\u201387.4%).",
+          "Median transmission for the weight scale was 77.5% (95% CI, 70.3%\u201386.5%).",
+          "Transmission from patient-activated devices declined more rapidly than from the ballistocardiograph (sensor-by-month interaction P<0.001)."
+        ],
+        "study": {
+          "trial_name": "Passive Ambient Sensing in Remote Patient Monitoring for Heart Failure",
+          "design": "prospective, single-arm feasibility study",
+          "participants": "114 heart failure patients",
+          "follow_up": "6 months"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Exploratory comparison with historical controls not randomized.",
+          "No significant changes in health status or unplanned care outcomes reported.",
+          "Patient experience survey response rates declined over time."
+        ],
+        "next_steps": "Passive, low-burden monitoring warrants evaluation in randomized studies to determine whether greater data persistence improves clinical outcomes.",
+        "who_it_applies_to": "Heart failure patients who can use a bed-based sensor at home without daily actions.",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "43222548",
+            "title": "Passive Ambient Sensing in Remote Patient Monitoring for Heart Failure: A Prospective Feasibility Study.",
+            "journal": "Circulation. Heart failure",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43222548/"
+          }
+        ],
+        "source_chars": 2253,
+        "enriched_at": "2026-12-23",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.20)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "adherence",
+          "name": "Adherence",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 1719,
+            "tier": "C",
+            "direction": "mixed",
+            "factor": "Cardiac rehabilitation for women",
+            "outcome": "Adherence",
+            "summary": "The strongest current review concludes that adherence may be better with gender-tailored cardiac rehabilitation, but the evidence is not definitive enough to call the effect uniformly beneficial. Trial and prospective da",
+            "effect": "Women-focused or women-only rehabilitation can improve adherence for some participants, but the benefit is inconsistent and appears dependent on how much the program is genuinely tailored rather than merely sex-segregated.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 5206,
+            "tier": "C",
+            "direction": "mixed",
+            "factor": "Early time-restricted eating",
+            "outcome": "Adherence",
+            "summary": "Adherence was influenced by unique barriers and facilitators, including medication management and routine consistency.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 4655,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Cardiac rehabilitation after myocardial infarction",
+            "outcome": "Adherence",
+            "summary": "Home-based cardiac rehabilitation showed good adherence in oncology populations.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 6630,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Mandibular advancement device for mild to moderate obstructive sleep apnea",
+            "outcome": "Adherence",
+            "summary": "MAD showed significantly greater adherence than CPAP.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 3885,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "High CPAP adherence",
+            "outcome": "Adherence",
+            "summary": "A clinic-level intervention improved consistent daily methadone adherence in patients.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 2515,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Antidepressant treatment",
+            "outcome": "Adherence",
+            "summary": "Structured follow-up and patient-centered care improve adherence.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 19,
         "factor_total": 0
       }
     },
@@ -3858,6 +4252,63 @@
         ],
         "factor_edges": [],
         "outcome_total": 5,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_2fca457b59ae2a7e",
+      "published_at": "2026-12-15",
+      "category": "cardio",
+      "stage": "phase2",
+      "audience": "technical",
+      "headline": "DTI detects early heart changes in gene carriers",
+      "summary": "Diffusion tensor imaging found subtle heart changes in people with a sarcomere gene mutation before symptoms appear. These changes were detectable even in those with normal heart function.",
+      "why_it_matters": "People with a family history of HCM may benefit from early detection using advanced imaging.",
+      "graphic": null,
+      "strength": 0.9,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43191825/",
+      "factor_slug": "diffusion_tensor_imaging",
+      "outcome_slug": "subclinical_hcm",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Diffusion tensor imaging (DTI)",
+        "summary": "Diffusion tensor imaging detected subtle heart changes in people with a sarcomere gene mutation before symptoms appeared.",
+        "key_findings": [
+          "Subtle heart changes were detected in gene carriers using DTI even when heart function was normal."
+        ],
+        "study": {},
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "People with a sarcomere gene mutation who have not yet developed symptoms of hypertrophic cardiomyopathy.",
+        "evidence": [],
+        "source_chars": 134,
+        "enriched_at": "2026-12-23",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.56)",
+          "summary: unsupported wording (0.44)",
+          "summary: unsupported wording (0.00)",
+          "study.design: 2",
+          "finding: unsupported wording (0.44)",
+          "finding: unsupported wording (0.50)",
+          "finding: unsupported wording (0.25)",
+          "finding: unsupported wording (0.33)",
+          "caveat: 2",
+          "caveat: unsupported wording (0.20)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
         "factor_total": 0
       }
     },
