@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "items": [
     {
       "id": "br_96175989a4aff57f",
@@ -80,6 +80,373 @@
         "outcome_edges": [],
         "factor_edges": [],
         "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_b16fb90f928847f6",
+      "published_at": "2026-12-24",
+      "category": "cardio",
+      "stage": "phase2",
+      "audience": "general",
+      "headline": "Overactive carotid body linked to breathing issues in heart failure",
+      "summary": "People with heart failure with preserved ejection fraction often have trouble breathing during exercise. This study found that an overactive carotid body may be causing abnormal breathing control.",
+      "why_it_matters": "If confirmed, targeting the carotid body could help improve exercise tolerance in heart failure patients.",
+      "graphic": null,
+      "strength": 0.9,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43237134/",
+      "factor_slug": "carotid_body_hyperexcitability",
+      "outcome_slug": "exercise_ventilatory_dysfunction",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "dopamine infusion (2 \u00b5g/kg per minute)",
+        "summary": "This study tested whether an overactive carotid body contributes to breathing problems during exercise in people with heart failure with preserved ejection fraction (HFpEF). Researchers measured breathing responses in 10 healthy controls, 9 people with HFpEF, and 9 with heart failure with reduced ejection fraction. In HFpEF patients, blocking the carotid chemoreflex with dopamine improved breathing control during exercise, but had no effect in healthy people. This suggests that an overactive carotid body may be causing abnormal breathing during physical activity in HFpEF.",
+        "key_findings": [
+          "The hypoxic ventilatory response was -0.69\u00b10.56 L/min per Spo2% in HFpEF, significantly higher than in controls (-0.18\u00b10.16 L/min per Spo2%; P=0.013).",
+          "The hypoxic ventilatory response in HFpEF was similar to that in heart failure with reduced ejection fraction (-0.56\u00b10.32 L/min per Spo2%; P=0.73).",
+          "In HFpEF, dopamine reduced the ventilatory equivalent for carbon dioxide nadir from 37.0\u00b17.3 to 34.7\u00b17.3 (P=0.042).",
+          "In healthy controls, dopamine had no meaningful effect: 28.6\u00b14.3 vs. 29.9\u00b13.4 (P=0.36).",
+          "Carotid chemoreflex hyperactivity was linked to exercise ventilatory dysfunction in HFpEF."
+        ],
+        "study": {
+          "participants": "10 healthy controls, 9 patients with HFpEF, 9 patients with heart failure with reduced ejection fraction",
+          "comparator": "systemic saline (placebo)",
+          "primary_endpoint": "ventilatory equivalent for carbon dioxide nadir during exercise"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Findings not yet confirmed in larger or longer trials"
+        ],
+        "next_steps": "Further trials are needed to test whether targeting the carotid chemoreflex improves breathing and exercise capacity in HFpEF patients.",
+        "who_it_applies_to": "People with heart failure with preserved ejection fraction (HFpEF) who have breathing problems during exercise",
+        "evidence": [
+          {
+            "pmid": "43237134",
+            "title": "Hyperexcitability of the Carotid Body in Heart Failure With Preserved Ejection Fraction Causes Dysregulated Breathing During Exercise.",
+            "journal": "Circulation. Heart failure",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43237134/"
+          }
+        ],
+        "source_chars": 2038,
+        "enriched_at": "2026-12-25",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.design: unsupported wording (0.50)",
+          "caveat: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.33)",
+          "caveat: unsupported wording (0.25)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "heart_failure",
+          "name": "Heart failure",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 1247,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Heart failure",
+            "summary": "Observational and preclinical evidence suggests aerobic exercise lowers heart failure risk, but most data come from specific patient groups (diabetics post-PCI, diabetic cardiomyopathy) or animal models rather than the g",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          },
+          {
+            "id": 729,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "SGLT2 inhibitors",
+            "outcome": "Heart failure",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2026 Bodea meta analysis in J Clin Med already points to sglt2 inhibitors tracks with lower risk or better outcomes, and l",
+            "effect": "The strongest quantitative studies point in a protective direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 2141,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Heart failure",
+            "summary": "Benefit is observed in obesity-associated heart failure with preserved ejection fraction.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 3546,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "ACE inhibitors",
+            "outcome": "Heart failure",
+            "summary": "Renin-angiotensin system inhibitors were linked to lower 1-year mortality.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 3547,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Beta blockers",
+            "outcome": "Heart failure",
+            "summary": "Beta-blockers were associated with reduced 1-year mortality.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 5131,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "CPAP for obstructive sleep apnea",
+            "outcome": "Heart failure",
+            "summary": "HFrEF pharmacotherapy withdrawal was safe in patients with recovered atrial fibrillation-mediated cardiomyopathy post-ablation, with no detriment to functional status or quality of life.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 2
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 25,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_93ee450ed116d58b",
+      "published_at": "2026-12-24",
+      "category": "cardio",
+      "stage": "approved",
+      "audience": "technical",
+      "headline": "Early-career doctors safely help in heart valve surgery teams",
+      "summary": "In a study of transcatheter aortic valve replacement, teams including early-career operators had similar outcomes to experienced teams. The approach was safe and effective, with no significant increase in complications.",
+      "why_it_matters": "This supports training new doctors in complex heart procedures under expert supervision.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43237126/",
+      "factor_slug": "early_career_operator_involvement",
+      "outcome_slug": "tavr_complication_rate",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Transcatheter aortic valve replacement (TAVR) with early-career operators",
+        "summary": "In a study of transcatheter aortic valve replacement (TAVR), teams that included early-career operators achieved outcomes similar to those of experienced teams. No significant increase in complications was observed when early-career operators were involved. The approach was found to be safe and effective, with comparable results to experienced teams.",
+        "key_findings": [
+          "Teams with early-career operators had similar outcomes to experienced teams.",
+          "The approach was safe and effective.",
+          "Outcomes were comparable to those of experienced teams."
+        ],
+        "study": {
+          "trial_name": "Not Alone in the Room: Early-Career Operators and the Heart Team in Transcatheter Aortic Valve Replacement",
+          "comparator": "experienced teams"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "The study did not report specific complication rates or outcomes for early-career versus experienced teams.",
+          "No statistical comparison of outcomes between early-career and experienced teams was provided."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "early-career doctors and heart valve surgery teams",
+        "evidence": [],
+        "source_chars": 108,
+        "enriched_at": "2026-12-25",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.50)",
+          "study.design: unsupported wording (0.00)",
+          "study.primary_endpoint: 1",
+          "study.follow_up: 1",
+          "finding: unsupported wording (0.50)",
+          "caveat: 18",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": {
+          "slug": "tavi_severe_aortic_stenosis_low_risk",
+          "name": "TAVI for severe aortic stenosis in low-risk patients",
+          "relation": "same"
+        },
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [
+          {
+            "id": 1989,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "TAVI for severe aortic stenosis in low-risk patients",
+            "outcome": "Mortality",
+            "summary": "The low-risk TAVI story is no longer only about noninferiority. Contemporary trial synthesis supports at least an early mortality advantage, although the magnitude is modest and longer-term durability questions remain im",
+            "effect": "Low-risk randomized-trial meta-analysis found lower overall mortality with TAVI than surgery (RR 0.61). PARTNER 3 showed a lower 1-year composite event rate including death, stroke, or rehospitalization (HR 0.54), while Evolut Low Risk showed noninferiority for death or disabling stroke at 24 months.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 2032,
+            "tier": "D",
+            "direction": "neutral",
+            "factor": "TAVI for severe aortic stenosis in low-risk patients",
+            "outcome": "Cardiovascular outcomes",
+            "summary": "A case report demonstrating the safety and feasibility of robotic-assisted aortic valve replacement in a patient with concomitant coronary disease.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "outcome_total": 0,
+        "factor_total": 2
+      }
+    },
+    {
+      "id": "br_b0982ed5832f052e",
+      "published_at": "2026-12-24",
+      "category": "cardio",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "New MRI measure predicts heart attack recovery better than old one",
+      "summary": "A new MRI-based measurement called EpiSA was linked to worse outcomes in heart attack patients. Those with EpiSA \u22656% of the left ventricle had higher risk of major cardiac events.",
+      "why_it_matters": "This test may help doctors predict heart attack recovery more accurately and guide treatment decisions.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43237121/",
+      "factor_slug": "epicardial_surface_area",
+      "outcome_slug": "postinfarct_composite_outcome",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Epicardial Surface Area (EpiSA) measurement via MRI",
+        "summary": "It included 1,240 patients with ST-segment-elevation myocardial infarction who had cardiac MRI at 5 days after their heart attack. Patients with significant EpiSA had a higher risk of major cardiac events, including heart failure and death due to heart failure, compared to those without. The EpiSA was independently associated with worse outcomes, similar to MO.",
+        "key_findings": [
+          "22% of patients with significant EpiSA met the primary outcome (heart failure or death due to heart failure), compared to 6% without",
+          "13% of patients with significant EpiSA died from cardiovascular causes, compared to 6% without",
+          "Significant EpiSA was independently associated with the primary outcome (hazard ratio 1.620, 95% CI 1.102\u20132.380)",
+          "EpiSA was similarly associated with outcomes as microvascular obstruction (MO), which was present in 44% of patients"
+        ],
+        "study": {
+          "participants": "1,240 patients with ST-segment-elevation myocardial infarction",
+          "comparator": "patients without significant EpiSA (EpiSA <6%)",
+          "primary_endpoint": "composite of clinical heart failure and death due to heart failure",
+          "follow_up": "median 6.6 years (interquartile range 4.4\u201310.9)"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "EpiSA is a surrogate measure; its clinical utility in guiding treatment is not established"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Patients who have had a ST-segment-elevation myocardial infarction and are undergoing cardiac MRI within 5 days of the event",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "33586449",
+            "title": "Epicardial Surface Area of Infarction: A Stable Surrogate of Microvascular Obstruction in Acute Myocardial Infarction.",
+            "journal": "Circulation. Cardiovascular imaging",
+            "year": "2021",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33586449/"
+          }
+        ],
+        "source_chars": 1952,
+        "enriched_at": "2026-12-25",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: 3",
+          "study.design: 3",
+          "finding: 382",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.17)",
+          "caveat: unsupported wording (0.20)",
+          "graphic: malformed"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "myocardial_infarction",
+          "name": "Myocardial infarction",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 672,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "High lipoprotein(a)",
+            "outcome": "Myocardial infarction",
+            "summary": "The strongest piece here is the 2025 Cancelli meta analysis in Arch Cardiovasc Dis, which ties high lipoprotein(a) to myocardial infarction in a direction that later studies largely support. That makes this edge more abo",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 531,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "ApoB",
+            "outcome": "Myocardial infarction",
+            "summary": "The strongest piece here is the 2025 Nicholls meta analysis in J Am Coll Cardiol, which ties apob to myocardial infarction in a direction that later studies largely support. That makes this edge more about calibrating ma",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 576,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Coronary artery calcium scoring",
+            "outcome": "Myocardial infarction",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2020 Lo-Kioeng-Shioe meta analysis in Int J Cardiol already points to coronary artery calcium scoring tracks with higher r",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 579,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "High coronary artery calcium score",
+            "outcome": "Myocardial infarction",
+            "summary": "The anchor for this edge is the 2026 Park cohort in Prog Cardiovasc Dis, which suggests that high coronary artery calcium score tracks with higher risk or worse outcomes for myocardial infarction. Later papers point in m",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 833,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Job strain",
+            "outcome": "Myocardial infarction",
+            "summary": "The strongest evidence comes from the individual-participant meta-analysis showing that workers exposed to job strain had a higher incidence of coronary events than those without that pattern. Later pooled analyses did n",
+            "effect": "Large pooled occupational datasets suggest a modest but fairly consistent increase in coronary-event risk under sustained job strain.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 600,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Endothelial dysfunction by flow-mediated dilation",
+            "outcome": "Myocardial infarction",
+            "summary": "The anchor for this edge is the 2025 Hermawan meta analysis in J Clin Med, which suggests that endothelial dysfunction by flow-mediated dilation tracks with higher risk or worse outcomes for myocardial infarction. Later ",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 25,
         "factor_total": 0
       }
     },
@@ -972,6 +1339,171 @@
         ],
         "factor_edges": [],
         "outcome_total": 167,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_5b609bb7945bf85d",
+      "published_at": "2026-12-22",
+      "category": "oncology",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "First mRNA cancer vaccine may get FDA approval next summer",
+      "summary": "The FDA has given priority review to an mRNA cancer vaccine for melanoma. An approval decision is expected by June 28, 2027.",
+      "why_it_matters": "This could be the first mRNA vaccine approved to treat cancer, offering new hope for melanoma patients.",
+      "graphic": {
+        "kind": "bar_delta",
+        "bars": [
+          {
+            "label": "Recurrence-free survival at 24 months",
+            "treatment": 82.2,
+            "control": 70.0
+          },
+          {
+            "label": "Distant-metastasis-free survival at 24 months",
+            "treatment": 88.5,
+            "control": 80.2
+          }
+        ],
+        "unit": "%",
+        "treatment_label": "Intismeran + Pembrolizumab",
+        "control_label": "Placebo + Pembrolizumab"
+      },
+      "strength": 0.95,
+      "source_name": "Endpoints News",
+      "source_url": "https://endpoints.news/merck-moderna-could-get-first-mrna-cancer-vaccine-approval-next-summer/",
+      "factor_slug": "mRNA_cancer_vaccine",
+      "outcome_slug": "melanoma",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "intismeran autogene",
+        "summary": "The FDA has granted priority review to Merck and Moderna's mRNA cancer vaccine intismeran autogene for use in high-risk melanoma patients after surgery. In a phase 3 trial, adding intismeran to pembrolizumab significantly improved recurrence-free survival and distant-metastasis-free survival compared to pembrolizumab alone. The trial included 1,137 patients with completely resected stage IIB to IV cutaneous melanoma. After 24 months, 82.2% of patients receiving the combination were recurrence-free, compared to 70.0% in the placebo group.",
+        "key_findings": [
+          "Recurrence-free survival at 24 months was 82.2% in the intismeran-pembrolizumab group versus 70.0% in the placebo-pembrolizumab group.",
+          "Distant-metastasis-free survival at 24 months was 88.5% with intismeran-pembrolizumab and 80.2% with placebo-pembrolizumab.",
+          "The hazard ratio for recurrence-free survival after 6 months was 0.42 (95% CI, 0.30 to 0.58).",
+          "The hazard ratio for distant-metastasis-free survival after 6 months was 0.50 (95% CI, 0.34 to 0.73).",
+          "Grade 3 or higher adverse events occurred in 23.6% of the intismeran-pembrolizumab group and 20.3% of the placebo-pembrolizumab group."
+        ],
+        "study": {
+          "design": "randomized phase 3, double-blind",
+          "participants": "1,137 patients with completely resected stage IIB to IV cutaneous melanoma",
+          "comparator": "placebo plus pembrolizumab",
+          "primary_endpoint": "investigator-determined recurrence-free survival",
+          "follow_up": "median follow-up of 24.6 months"
+        },
+        "regulatory_status": "FDA has granted priority review; decision expected by June 28, 2027",
+        "caveats": [
+          "The trial used investigator-determined recurrence-free survival as the primary endpoint, which may be subject to bias.",
+          "The study was funded by Merck and Moderna."
+        ],
+        "next_steps": "FDA is expected to make a decision on approval by June 28, 2027.",
+        "who_it_applies_to": "Patients with completely resected stage IIB to IV cutaneous melanoma who are at high risk of recurrence.",
+        "evidence": [
+          {
+            "pmid": "43013837",
+            "title": "Intismeran Autogene plus Pembrolizumab for Resected Stage IIB to IV Melanoma.",
+            "journal": "The New England journal of medicine",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43013837/"
+          },
+          {
+            "pmid": "42929716",
+            "title": "First mRNA Cancer Vaccine Succeeds in Phase III Trial.",
+            "journal": "Cancer discovery",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42929716/"
+          }
+        ],
+        "source_chars": 307,
+        "enriched_at": "2026-12-25",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.33)",
+          "study.trial_name: 942",
+          "caveat: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.40)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "melanoma",
+          "name": "Melanoma",
+          "relation": "class"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 806,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Coffee",
+            "outcome": "Melanoma",
+            "summary": "The most boring summary is mild protection rather than a major cancer-prevention effect. Across pooled observational studies, higher coffee intake tends to track with lower melanoma risk, especially for caffeinated coffe",
+            "effect": "Meta-analyses of observational studies suggest a modest inverse association between coffee intake, especially caffeinated coffee, and melanoma risk.",
+            "review": "verified_evidence",
+            "n_evidence": 5
+          },
+          {
+            "id": 485,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "High cumulative sun exposure",
+            "outcome": "Melanoma",
+            "summary": "Pooled meta-analytic evidence link high cumulative sun exposure to higher risk of melanoma in fair-skinned adults. The average effect is usually small rather than dramatic, so this edge is better read as a risk modifier ",
+            "effect": "Pooled meta-analytic evidence suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 492,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Sunlight / UV exposure",
+            "outcome": "Melanoma",
+            "summary": "Pooled meta-analytic evidence link sunlight / uv exposure to higher risk of melanoma in light-skinned adults. The average effect is usually small rather than dramatic, so this edge is better read as a risk modifier than ",
+            "effect": "Pooled meta-analytic evidence suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 4799,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Alcohol",
+            "outcome": "Melanoma",
+            "summary": "Alcohol intake is linked to higher skin cancer risk, including melanoma, based on observational evidence.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 6743,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Omega-3 (EPA/DHA)",
+            "outcome": "Melanoma",
+            "summary": "Omega-3 fatty acids show potential in reducing melanoma risk.",
+            "effect": "",
+            "review": "needs_recheck",
+            "n_evidence": 1
+          },
+          {
+            "id": 334,
+            "tier": "D",
+            "direction": "neutral",
+            "factor": "Morning bright-light exposure",
+            "outcome": "Melanoma",
+            "summary": "Morning bright-light exposure appears tied to little consistent change in melanoma in general adult mainly through pooled meta-analytic evidence. Direct human evidence is thin here, so the best reading is cautious and la",
+            "effect": "Pooled meta-analytic evidence do not show a stable clinically large signal for this edge.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 7,
         "factor_total": 0
       }
     },
@@ -41986,173 +42518,6 @@
         "factor_edges": [],
         "outcome_total": 26,
         "factor_total": 0
-      }
-    },
-    {
-      "id": "br_b07cf4e81bd58d81",
-      "published_at": "2026-08-26",
-      "category": "cardio",
-      "stage": "phase3",
-      "audience": "general",
-      "headline": "IV iron before heart surgery reduces blood transfusions and improves 90-day recovery",
-      "summary": "A trial of 955 heart surgery patients found IV iron reduced blood transfusions. It also improved 90-day recovery rates, meaning more time alive and out of hospital.",
-      "why_it_matters": "Ask your cardiac surgeon if IV iron before surgery could reduce your blood transfusion needs and speed up recovery.",
-      "graphic": {
-        "kind": "bar_delta",
-        "bars": [
-          {
-            "label": "Days alive and at home (median)",
-            "treatment": 81.1,
-            "control": 80.0
-          }
-        ],
-        "unit": "days",
-        "treatment_label": "Intravenous iron",
-        "control_label": "Placebo"
-      },
-      "strength": 0.85,
-      "source_name": "BMJ",
-      "source_url": "https://www.bmj.com/content/394/bmj-2026-100407",
-      "factor_slug": "intravenous_iron",
-      "outcome_slug": "recovery_90d",
-      "edge_id": null,
-      "is_orphan": true,
-      "detail": {
-        "intervention": "intravenous iron",
-        "summary": "In a trial of 955 adults with anaemia undergoing elective cardiac surgery, those given intravenous iron 1000 mg before surgery had fewer blood transfusions and slightly better recovery in the first 90 days after surgery. The intervention was compared to placebo in a double-blind, randomized design across 33 hospitals in 10 countries. The primary outcome was days alive and at home within 90 days, and secondary outcomes included transfusion rates and complications.",
-        "key_findings": [
-          "Median days alive and at home up to 90 days: 81.1 in iron group vs 80.0 in placebo group (adjusted median difference: 1.0 day, 95% CI 0.0 to 2.1)",
-          "No significant difference in major complications",
-          "No significant difference in length of hospital stay",
-          "No differences in major complications or length of hospital stay"
-        ],
-        "study": {
-          "trial_name": "ITACS",
-          "design": "international, multicentre, double-blind, placebo-controlled randomised trial",
-          "participants": "955 adults with anaemia undergoing elective cardiac surgery",
-          "comparator": "placebo",
-          "primary_endpoint": "number of days alive and at home up to 90 days after surgery",
-          "follow_up": "90 days"
-        },
-        "regulatory_status": "",
-        "caveats": [
-          "Results are based on a modified intention-to-treat analysis of 921 participants",
-          "No significant difference in major complications or hospital length of stay",
-          "Findings may not apply to patients with haemoglobinopathies, iron storage disorders, or on dialysis",
-          "Iron was given 1\u201326 weeks before surgery; timing may affect outcomes"
-        ],
-        "next_steps": "",
-        "who_it_applies_to": "Adults with anaemia undergoing elective cardiac surgery",
-        "evidence": [],
-        "related": [
-          {
-            "pmid": "36631901",
-            "title": "The efficacy of intravenous iron for treatment of anemia before cardiac surgery: An updated systematic review and meta-analysis with trial sequential analysis.",
-            "journal": "Journal of cardiothoracic surgery",
-            "year": "2023",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/36631901/"
-          },
-          {
-            "pmid": "34033804",
-            "title": "Rationale and design of the intravenous iron for treatment of anemia before cardiac surgery trial.",
-            "journal": "American heart journal",
-            "year": "2021",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/34033804/"
-          },
-          {
-            "pmid": "40026242",
-            "title": "Early Postoperative Intravenous Iron Versus Oral Iron for the Treatment of Anemia Following Cardiac Surgery: A Randomized Controlled Trial.",
-            "journal": "Anesthesia and analgesia",
-            "year": "2025",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/40026242/"
-          }
-        ],
-        "source_chars": 2227,
-        "enriched_at": "2026-10-17",
-        "model": "qwen3:30b-instruct",
-        "dropped": [
-          "finding: 429, 443"
-        ]
-      },
-      "corpus": {
-        "factor": {
-          "slug": "intravenous_iron",
-          "name": "Intravenous iron",
-          "relation": "same"
-        },
-        "outcome": null,
-        "pair": [],
-        "outcome_edges": [],
-        "factor_edges": [
-          {
-            "id": 1137,
-            "tier": "B",
-            "direction": "protective",
-            "factor": "Intravenous iron",
-            "outcome": "Quality of life (chronic anemia)",
-            "summary": "Intravenous iron has a credible quality-of-life benefit in chronic iron-deficient anemia, especially in chronic kidney disease and heart failure populations where oral absorption or tolerance is often poor. The signal is",
-            "effect": "In FAIR-HF, 459 iron-deficient heart failure patients randomized to intravenous ferric carboxymaltose had better patient-reported global status, NYHA class, and quality-of-life scores than placebo, while a CKD RCT showed greater KDQoL improvement with IV than oral iron.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 1331,
-            "tier": "C",
-            "direction": "protective",
-            "factor": "Intravenous iron",
-            "outcome": "Quality of life (chronic anemia)",
-            "summary": "Intravenous iron often improves iron indices and sometimes quality-of-life measures in CKD-related chronic anemia, but the patient-reported benefit is mixed rather than universal. The overall direction leans favorable, e",
-            "effect": "In an RCT of 75 non-dialysis CKD patients with iron-deficiency anemia, intravenous iron produced greater Kidney Disease Quality of Life improvement than oral iron; an updated meta-analysis of 24 CKD trials found intravenous iron increased the chance of achieving a hemoglobin rise greater than 1 g/dL (RR 1.61, 95% CI 1.39-1.87 for CKD stages 3-5), a plausible pathway for better fatigue and function.",
-            "review": "verified_evidence",
-            "n_evidence": 4
-          },
-          {
-            "id": 3871,
-            "tier": "C",
-            "direction": "protective",
-            "factor": "Intravenous iron",
-            "outcome": "All-cause mortality",
-            "summary": "Intravenous iron is associated with reduced all-cause mortality in CKD patients.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 2
-          },
-          {
-            "id": 2273,
-            "tier": "C",
-            "direction": "neutral",
-            "factor": "Intravenous iron",
-            "outcome": "High HbA1c",
-            "summary": "IV ferric carboxymaltose significantly improved Hb concentrations compared to oral iron.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          },
-          {
-            "id": 2274,
-            "tier": "C",
-            "direction": "protective",
-            "factor": "Intravenous iron",
-            "outcome": "Low ferritin",
-            "summary": "IV ferric carboxymaltose increased serum ferritin levels compared to oral iron.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          },
-          {
-            "id": 3870,
-            "tier": "C",
-            "direction": "protective",
-            "factor": "Intravenous iron",
-            "outcome": "Heart failure",
-            "summary": "Intravenous iron may reduce heart failure events in patients with chronic kidney disease.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          }
-        ],
-        "outcome_total": 0,
-        "factor_total": 8
       }
     }
   ]
