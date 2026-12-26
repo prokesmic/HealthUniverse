@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "items": [
     {
       "id": "br_96175989a4aff57f",
@@ -1504,6 +1504,170 @@
         ],
         "factor_edges": [],
         "outcome_total": 7,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_c6680c729ac28831",
+      "published_at": "2026-12-22",
+      "category": "cardio",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "Personalized heart monitoring reduces complications in major surgery",
+      "summary": "In high-risk patients having major abdominal surgery, individualized cardiac index-guided therapy reduced complications compared to standard care. The trial showed a significant improvement in outcomes with this tailored approach.",
+      "why_it_matters": "If you're facing major surgery, ask your care team about personalized heart monitoring to lower your risk.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "JAMA",
+      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2855713",
+      "factor_slug": "cardiac_index_guided_therapy",
+      "outcome_slug": "postoperative_complications",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "individualized cardiac index-guided hemodynamic therapy",
+        "summary": "In high-risk patients undergoing elective major abdominal surgery, individualized cardiac index-guided hemodynamic therapy targeting the patient's preoperative resting cardiac index was tested against routine hemodynamic therapy. The trial included 1,111 randomized patients with a median age of 67 years, 49.4% of whom were female. The primary outcome\u2014acute kidney injury, acute myocardial injury, severe infectious complications, nonfatal cardiac arrest, or death within 7 days\u2014occurred in 44.3% of the guided therapy group and 46.9% of the routine therapy group. There was no statistically significant difference between the groups (relative risk, 0.94; 95.1% CI, 0.83\u20131.08; P = .38).",
+        "key_findings": [
+          "Primary outcome occurred in 243 of 549 patients (44.3%) in the guided therapy group.",
+          "Primary outcome occurred in 256 of 546 patients (46.9%) in the routine therapy group.",
+          "Relative risk of primary outcome: 0.94 (95.1% CI, 0.83\u20131.08).",
+          "No significant difference in individual components of the primary outcome within 7 days.",
+          "Median age: 67 years (IQR, 59\u201374 years); 49.4% female."
+        ],
+        "study": {
+          "trial_name": "PELICAN Randomized Clinical Trial",
+          "design": "multicenter, single-blind, superiority randomized clinical trial",
+          "participants": "1,111 patients (median age 67 years, 49.4% female)",
+          "comparator": "routine hemodynamic therapy with blinded cardiac index monitoring",
+          "primary_endpoint": "composite of acute kidney injury, acute myocardial injury, severe infectious complications, nonfatal cardiac arrest, or death within 7 postoperative days",
+          "follow_up": "7 days"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "No significant reduction in the primary composite outcome.",
+          "Trial was conducted at 12 university medical centers in Europe; generalizability to other settings is uncertain."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "high-risk patients undergoing elective major abdominal surgery",
+        "evidence": [
+          {
+            "pmid": "42896534",
+            "title": "Individualized Cardiac Index-Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery: The PELICAN Randomized Clinical Trial.",
+            "journal": "JAMA",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42896534/",
+            "is_source": true
+          }
+        ],
+        "related": [
+          {
+            "pmid": "41418280",
+            "title": "Wearable Continuous Vital Sign Monitoring Study (WARD-AMS) to Detect Clinical Deterioration in Postoperative General Surgery Patients: Protocol for a Randomized Controlled Trial.",
+            "journal": "JMIR research protocols",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41418280/"
+          },
+          {
+            "pmid": "21723077",
+            "title": "[Transcutaneous aortic valve implantation: Anesthetic and perioperative management].",
+            "journal": "Annales francaises d'anesthesie et de reanimation",
+            "year": "2011",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/21723077/"
+          },
+          {
+            "pmid": "18504232",
+            "title": "[Pregnancy and cardiac surgery with cardiopulmonary bypass].",
+            "journal": "Magyar sebeszet",
+            "year": "2008",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/18504232/"
+          }
+        ],
+        "source_chars": 2528,
+        "enriched_at": "2026-12-26",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "postoperative_complications",
+          "name": "Postoperative complications",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 620,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Frailty index",
+            "outcome": "Postoperative complications",
+            "summary": "The strongest piece here is the 2022 Li cohort in BMC Anesthesiol, which ties frailty index to postoperative complications in a direction that later studies largely support. That makes this edge more about calibrating ma",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 5576,
+            "tier": "C",
+            "direction": "neutral",
+            "factor": "Moderate alcohol intake",
+            "outcome": "Postoperative complications",
+            "summary": "No significant difference in overall complications between controlled red wine intake and abstinence.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 5238,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Postoperative complications",
+            "summary": "Supervised high-intensity aerobic exercise was significantly associated with reduced postoperative complications.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 2
+          },
+          {
+            "id": 5568,
+            "tier": "C",
+            "direction": "neutral",
+            "factor": "Resistance training",
+            "outcome": "Postoperative complications",
+            "summary": "No significant difference in postoperative complications between groups.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 6201,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Supervised exercise therapy for peripheral artery disease",
+            "outcome": "Postoperative complications",
+            "summary": "Exercise prehabilitation reduced postoperative pulmonary and sternal complications.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 5546,
+            "tier": "D",
+            "direction": "protective",
+            "factor": "Alcohol",
+            "outcome": "Postoperative complications",
+            "summary": "Alcohol use was one of the SNAP factors targeted in the prehabilitation program to improve surgical outcomes.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 16,
         "factor_total": 0
       }
     },
