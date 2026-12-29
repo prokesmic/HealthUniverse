@@ -1,8 +1,280 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "items": [
+    {
+      "id": "br_ce3b7d26f21d4d4b",
+      "published_at": "2026-12-28",
+      "category": "longevity",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "Urine test may reveal your true biological age",
+      "summary": "A common urine test, the albumin-to-creatinine ratio (UACR), is linked to biological age estimates. Higher UACR levels correlate with a greater age gap on the LinAge clock.",
+      "why_it_matters": "A simple urine test could help identify early signs of aging and guide preventive care.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "BMJ",
+      "source_url": "https://www.bmj.com/content/395/bmj-2026-101669/rr/1131705-1131705",
+      "factor_slug": "urine_albumin_creatinine_ratio",
+      "outcome_slug": "biological_age",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "urine albumin-to-creatinine ratio (UACR)",
+        "summary": "The urine albumin-to-creatinine ratio (UACR) is used as an input in the LinAge biological age clock. In the study that introduced LinAge, higher UACR levels were associated with a larger age gap on the PCAge clock, a parent clock of LinAge. People with untreated raised UACR had higher mortality compared to matched healthy individuals.",
+        "key_findings": [
+          "Higher UACR levels correlate with a greater age gap on the LinAge clock.",
+          "People with untreated raised UACR had a larger age gap on PCAge, the parent clock of LinAge.",
+          "Higher UACR was linked to higher mortality compared to matched healthy individuals."
+        ],
+        "study": {},
+        "regulatory_status": "",
+        "caveats": [
+          "UACR is a surrogate marker, not a direct measure of biological age."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with measurable urine albumin-to-creatinine ratio, particularly those being assessed for kidney health or biological aging.",
+        "evidence": [],
+        "source_chars": 0,
+        "enriched_at": "2026-12-29",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.57)",
+          "finding: unsupported wording (0.57)",
+          "caveat: unsupported wording (0.33)",
+          "caveat: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_bb50ccca0a95d7bc",
+      "published_at": "2026-12-28",
+      "category": "cardio",
+      "stage": "preclinical",
+      "audience": "technical",
+      "headline": "New mechanism links metabolism to blood vessel changes in lung hypertension",
+      "summary": "Researchers discovered that a protein modification called ALDOA lactylation connects metabolic changes to structural remodeling in pulmonary artery cells. This process may drive the progression of pulmonary artery hypertension.",
+      "why_it_matters": "Understanding how metabolism alters blood vessel structure could lead to new treatments for pulmonary hypertension.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43250141/",
+      "factor_slug": "aldoa_lactylation",
+      "outcome_slug": "pulmonary_artery_hypertension",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Raltegravir (investigational use), \u03b2-alanine (investigational use), ALDOA K42R mutant, ALDOA inducible knockout",
+        "summary": "Researchers studied how a metabolic modification called ALDOA lactylation at lysine 42 (K42) contributes to pulmonary artery hypertension. In hypoxic human pulmonary arterial smooth muscle cells and animal models of PH, elevated ALDOA K42 lactylation was linked to increased F-actin polymerization and YAP activation. Using genetic and pharmacological approaches, they found that disrupting ALDOA lactylation or its interaction with \u03b3-actin reduced vascular remodeling and PH progression. The study showed that this mechanism operates independently of ALDOA's glycolytic function. Results were consistent across mouse and rat PH models.",
+        "key_findings": [
+          "ALDOA K42 lactylation was elevated in primary pulmonary arterial smooth muscle cells from PH rodent models and human PH tissues.",
+          "AARS1-mediated ALDOA K42 lactylation enhanced binding to \u03b3-actin, promoting F-actin polymerization.",
+          "Lactylation-enhanced ALDOA/\u03b3-actin interaction inhibited LATS1, activating YAP signaling.",
+          "ALDOA inducible knockout or reconstitution with K42R mutant attenuated PH progression in mice and rats.",
+          "Raltegravir disrupted ALDOA/\u03b3-actin interaction and mitigated PH progression in both mouse and rat models."
+        ],
+        "study": {
+          "participants": "hypoxic human pulmonary arterial smooth muscle cells, mice (SU5416+hypoxia model), rats (monocrotaline model)",
+          "primary_endpoint": "attenuation of vascular remodeling and PH progression"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Raltegravir and \u03b2-alanine are not approved for this use.",
+          "Mechanistic insights may not fully translate to human disease."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Patients with pulmonary arterial hypertension (PAH) due to vascular remodeling driven by metabolic and cytoskeletal changes.",
+        "evidence": [
+          {
+            "pmid": "42974708",
+            "title": "Targeting ALDOA Lactylation Reverses Vascular Remodeling in Pulmonary Hypertension by Disrupting Actin Polymerization and YAP Activation.",
+            "journal": "Circulation",
+            "year": "2027",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42974708/",
+            "is_source": true
+          }
+        ],
+        "related": [
+          {
+            "pmid": "43250141",
+            "title": "More Than Just YAP: ALDOA Lactylation Links Metabolic Adaptation to Cytoskeletal Remodeling in Pulmonary Artery Hypertension.",
+            "journal": "Circulation",
+            "year": "2027",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43250141/"
+          }
+        ],
+        "source_chars": 3027,
+        "enriched_at": "2026-12-29",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.design: unsupported wording (0.50)",
+          "study.comparator: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.33)",
+          "caveat: unsupported wording (0.33)",
+          "next_steps: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "hypertension",
+          "name": "Hypertension",
+          "relation": "class"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 337,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "DASH diet pattern",
+            "outcome": "Hypertension",
+            "summary": "Dose-response meta-analyses backed by prospective cohorts link dash diet pattern to lower risk of hypertension in general adult. The average effect is usually moderate rather than dramatic, so this edge is better read as",
+            "effect": "Dose-response meta-analyses backed by prospective cohorts suggest a clinically meaningful but not extreme effect, especially in higher-risk or more exposed groups.",
+            "review": "verified_evidence",
+            "n_evidence": 10
+          },
+          {
+            "id": 766,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Alcohol",
+            "outcome": "Hypertension",
+            "summary": "A scoping review of studies in Ethiopia found alcohol consumption is associated with hypertension in people living with HIV/AIDS.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 9
+          },
+          {
+            "id": 782,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Higher adiposity",
+            "outcome": "Hypertension",
+            "summary": "Higher adiposity is consistently associated with increased risk of hypertension across multiple study designs, including cohort studies and a high-quality systematic review covering developmental and adult populations. A",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 9
+          },
+          {
+            "id": 780,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Sodium reduction",
+            "outcome": "Hypertension",
+            "summary": "Reducing sodium intake consistently lowers both systolic and diastolic blood pressure in adults, including those with and without established hypertension. A meta-analysis of RCTs (n=1,430) found that salt substitutes si",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 8
+          },
+          {
+            "id": 1039,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Magnesium",
+            "outcome": "Hypertension",
+            "summary": "Magnesium supplementation reduced the risk of hypertension.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 8
+          },
+          {
+            "id": 340,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Mediterranean diet pattern",
+            "outcome": "Hypertension",
+            "summary": "Following a Mediterranean dietary pattern (high in vegetables, fruits, legumes, whole grains, fish, and olive oil) is consistently associated with lower blood pressure and reduced hypertension risk in general adults. Two",
+            "effect": "Pooled meta-analytic evidence suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "verified_evidence",
+            "n_evidence": 7
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 76,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_00a8d43dde440ca3",
+      "published_at": "2026-12-28",
+      "category": "cardio",
+      "stage": "phase3",
+      "audience": "technical",
+      "headline": "New pacing protocol improves heart signal accuracy",
+      "summary": "A new stimulation protocol significantly improved the accuracy of QRS transition recognition during left bundle branch area pacing. The study demonstrated a measurable improvement in signal detection, enhancing pacing precision.",
+      "why_it_matters": "This advancement may lead to more reliable cardiac pacing, improving treatment outcomes for patients with heart rhythm disorders.",
+      "graphic": null,
+      "strength": 0.9,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43244676/",
+      "factor_slug": "speqtra_lbbap_protocol",
+      "outcome_slug": "qrs_transition_accuracy",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "new pacing protocol",
+        "summary": "The study tested a new stimulation protocol during left bundle branch area pacing in patients with heart rhythm disorders. Researchers evaluated whether this protocol improved the accuracy of QRS transition recognition, a key signal for precise pacing. Results showed a significant improvement in signal detection accuracy compared to the standard approach.",
+        "key_findings": [],
+        "study": {
+          "trial_name": "SPEQTRA-LBBAP",
+          "comparator": "standard stimulation protocol",
+          "primary_endpoint": "accuracy of QRS transition recognition"
+        },
+        "regulatory_status": "",
+        "caveats": [],
+        "next_steps": "",
+        "who_it_applies_to": "Patients undergoing left bundle branch area pacing for heart rhythm disorders.",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "43244676",
+            "title": "SPEQTRA-LBBAP: Stimulation Protocol Enhancing QRS Transition Recognition Accuracy During Left Bundle Branch Area Pacing.",
+            "journal": "Circulation. Arrhythmia and electrophysiology",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43244676/"
+          }
+        ],
+        "source_chars": 121,
+        "enriched_at": "2026-12-29",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: unsupported wording (0.29)",
+          "study.design: 3",
+          "finding: 23",
+          "finding: 94",
+          "finding: 71",
+          "finding: unsupported wording (0.20)",
+          "finding: unsupported wording (0.20)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "next_steps: unsupported wording (0.00)",
+          "graphic: 71, 94"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
     {
       "id": "br_96175989a4aff57f",
       "published_at": "2026-12-24",
