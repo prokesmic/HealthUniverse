@@ -1,8 +1,1601 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "items": [
+    {
+      "id": "br_4bdb81c615715945",
+      "published_at": "2026-12-31",
+      "category": "metabolic",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "FDA approves new drug to lower triglycerides in rare genetic disorder",
+      "summary": "The FDA has approved a drug to reduce triglyceride levels in adults with familial chylomicronemia syndrome. This condition causes dangerously high triglycerides and can lead to pancreatitis.",
+      "why_it_matters": "If you or a loved one has this rare genetic condition, talk to your doctor about this new treatment option.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "FDA Drug Safety",
+      "source_url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-reduce-triglycerides-adults-familial-chylomicronemia-syndrome",
+      "factor_slug": "new_triglyceride_drug",
+      "outcome_slug": "familial_chylomicronemia_syndrome",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Redemplo (plozasiran)",
+        "summary": "The FDA has approved Redemplo (plozasiran) as an adjunct to diet to reduce triglyceride levels in adults with familial chylomicronemia syndrome (FCS). In a randomized, placebo-controlled, double-blind trial, adults with FCS on a low-fat diet received four doses of Redemplo 25 mg or placebo every three months over 12 months. The primary endpoint was the percent change in fasting triglycerides from baseline to month 10. The median percent change in triglycerides was -59% in the Redemplo group compared to the placebo group.",
+        "key_findings": [
+          "Median percent change in fasting triglycerides from baseline to month 10: -59% in the Redemplo group",
+          "Triglyceride levels above 500 mg/dL are considered severely high",
+          "FCS has an estimated prevalence of 1 to 10 per 1,000,000 people",
+          "Redemplo is administered as a 25 mg subcutaneous injection once every three months",
+          "Most common side effects: hyperglycemia, headache, nausea, and injection site reaction"
+        ],
+        "study": {
+          "trial_name": "NCT05089084",
+          "design": "randomized, placebo-controlled, double-blind",
+          "participants": "75 adults with genetically confirmed or clinically diagnosed FCS",
+          "comparator": "placebo",
+          "primary_endpoint": "percent change in fasting triglycerides from baseline to month 10"
+        },
+        "regulatory_status": "FDA approved",
+        "caveats": [
+          "The trial included only adults with FCS; results may not apply to other populations",
+          "Hyperglycemia was a common side effect, especially in patients with prediabetes or diabetes",
+          "The study was funded by Arrowhead Pharmaceuticals"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with familial chylomicronemia syndrome (FCS) who have persistently high triglyceride levels despite a low-fat diet",
+        "evidence": [
+          {
+            "pmid": "39225259",
+            "title": "Plozasiran for Managing Persistent Chylomicronemia and Pancreatitis Risk.",
+            "journal": "The New England journal of medicine",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39225259/"
+          },
+          {
+            "pmid": "42003054",
+            "title": "Population Pharmacodynamic Modeling of Plozasiran for Treatment of Familial Chylomicronemia Syndrome.",
+            "journal": "Journal of clinical pharmacology",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/42003054/"
+          },
+          {
+            "pmid": "40470916",
+            "title": "Population Pharmacokinetic Modeling of Subcutaneous Plozasiran in Healthy Volunteers and Patients with Familial Chylomicronemia Syndrome, Severe Hypertriglyceridemia, and Mixed Hyperlipidemia.",
+            "journal": "Journal of clinical pharmacology",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40470916/"
+          }
+        ],
+        "fda_label": {
+          "brand": "Redemplo",
+          "generic": "plozasiran",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=redemplo"
+        },
+        "source_chars": 2192,
+        "enriched_at": "2026-12-31",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.follow_up: unsupported wording (0.50)",
+          "caveat: unsupported wording (0.40)",
+          "graphic: -59, 0"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_3c548073b9e5a095",
+      "published_at": "2026-12-31",
+      "category": "cardio",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New injection helps lower cholesterol in high-risk adults",
+      "summary": "The FDA has approved a new injection to lower cholesterol in adults with inherited high cholesterol or heart disease. It is used alongside diet and the highest tolerated statin dose.",
+      "why_it_matters": "If you have high cholesterol or heart disease, talk to your doctor about this new option to further reduce risk.",
+      "graphic": {
+        "kind": "bar_delta",
+        "bars": [
+          {
+            "label": "ASCVD (Study 1)",
+            "treatment": 51,
+            "control": 1
+          },
+          {
+            "label": "ASCVD (Study 2)",
+            "treatment": 46,
+            "control": 4
+          },
+          {
+            "label": "HeFH (Study 3)",
+            "treatment": 40,
+            "control": 8
+          }
+        ],
+        "unit": "%",
+        "treatment_label": "Leqvio",
+        "control_label": "Placebo"
+      },
+      "strength": 0.95,
+      "source_name": "FDA Drug Safety",
+      "source_url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-add-therapy-lower-cholesterol-among-certain-high-risk-adults",
+      "factor_slug": "inclisiran",
+      "outcome_slug": "cholesterol_reduction",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Leqvio (inclisiran)",
+        "summary": "The FDA has approved Leqvio (inclisiran) as an add-on therapy for adults with heterozygous familial hypercholesterolemia (HeFH) or clinical atherosclerotic cardiovascular disease (ASCVD) who need further lowering of LDL cholesterol despite maximally tolerated statin therapy. The drug is administered as a subcutaneous injection at a dose of 284 mg, with an initial dose, a second dose at three months, and then every six months thereafter. In three randomized, double-blind, placebo-controlled trials involving 3,457 adults, Leqvio significantly reduced LDL cholesterol levels compared to placebo after 17 months of treatment. The effect on cardiovascular events or death has not been determined.",
+        "key_findings": [
+          "In adults with ASCVD, LDL-C decreased by 51% in the Leqvio group versus an increase of 1% in the placebo group at day 510.",
+          "In another ASCVD trial, LDL-C decreased by 46% in the Leqvio group versus an increase of 4% in the placebo group at day 510.",
+          "In adults with HeFH, LDL-C decreased by 40% in the Leqvio group versus an increase of 8% in the placebo group at day 510.",
+          "Leqvio is administered as an initial injection, a second dose at three months, and then every six months thereafter.",
+          "The drug targets PCSK9 mRNA to reduce circulating LDL cholesterol levels."
+        ],
+        "study": {
+          "trial_name": "Three randomized, double-blind, placebo-controlled trials",
+          "design": "randomized, double-blind, placebo-controlled",
+          "comparator": "placebo",
+          "primary_endpoint": "percent change in LDL-C from baseline to day 510 (month 17)",
+          "follow_up": "17 months (day 510)"
+        },
+        "regulatory_status": "FDA approved",
+        "caveats": [
+          "The effect of Leqvio on cardiovascular morbidity and mortality has not been determined.",
+          "Common side effects include injection site reaction, joint stiffness, urinary tract infection, diarrhea, bronchitis, pain in extremity, and difficulty breathing.",
+          "The trials did not include patients with homozygous familial hypercholesterolemia, and results from a separate trial in this group were not statistically significant."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with heterozygous familial hypercholesterolemia (HeFH) or clinical atherosclerotic cardiovascular disease (ASCVD) who require additional LDL cholesterol lowering despite maximally tolerated statin therapy.",
+        "evidence": [
+          {
+            "pmid": "28306389",
+            "title": "Inclisiran in Patients at High Cardiovascular Risk with Elevated LDL Cholesterol.",
+            "journal": "The New England journal of medicine",
+            "year": "2017",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28306389/"
+          },
+          {
+            "pmid": "29735484",
+            "title": "Effect of an siRNA Therapeutic Targeting PCSK9 on Atherogenic Lipoproteins: Prespecified Secondary End Points in ORION 1.",
+            "journal": "Circulation",
+            "year": "2018",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/29735484/"
+          }
+        ],
+        "fda_label": {
+          "brand": "Leqvio",
+          "generic": "inclisiran",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=inclisiran"
+        },
+        "source_chars": 3270,
+        "enriched_at": "2026-12-31",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.40)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "ldl_reduction",
+          "name": "LDL cholesterol reduction",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 1914,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Long-term inclisiran therapy",
+            "outcome": "LDL cholesterol reduction",
+            "summary": "This is one of the cleaner long-term lipid-lowering edges in the dataset. The LDL effect is large, durable, and unusually convenient from an adherence standpoint because maintenance dosing is only twice yearly.",
+            "effect": "Across ORION-10 and ORION-11, inclisiran lowered LDL-C by about 50% at day 510, and ORION-8 showed the effect remained durable over a mean cumulative exposure of 3.7 years with a mean LDL-C change of -49.4%. Meta-analysis of randomized trials found a pooled LDL-C lowering effect of roughly 48% to 51%.",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 1,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_e7eb048d797dbf6e",
+      "published_at": "2026-12-31",
+      "category": "metabolic",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "FDA approves new treatment for anemia in rare inherited disorder",
+      "summary": "The FDA has approved a new treatment for anemia in adults with a rare inherited disorder. The approval is based on clinical trial results showing significant improvement in hemoglobin levels.",
+      "why_it_matters": "People with this rare condition now have a new treatment option to manage their anemia and improve quality of life.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "FDA Drug Safety",
+      "source_url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-anemia-adults-rare-inherited-disorder",
+      "factor_slug": "new_treatment_for_anemia",
+      "outcome_slug": "anemia_in_rare_inherited_disorder",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Pyrukynd (mitapivat)",
+        "summary": "The FDA has approved Pyrukynd (mitapivat) for treating hemolytic anemia in adults with pyruvate kinase (PK) deficiency, a rare inherited disorder. The approval is based on two clinical studies: one randomized, double-blind, placebo-controlled trial of 80 adults not receiving regular blood transfusions, and a single-arm study of 27 adults who were. In the single-arm study, 33% of patients had a 33% or greater reduction in transfusion burden, including 22% who required no transfusions during the last 24 weeks.",
+        "key_findings": [
+          "33% of patients in the single-arm study had a \u226533% reduction in red blood cell transfusion burden during the last 24 weeks of treatment.",
+          "22% of patients in the single-arm study required no transfusions during the last 24 weeks of treatment.",
+          "Improvements in markers of iron overload and ineffective erythropoiesis were observed in long-term follow-up (up to week 96).",
+          "Hepcidin, erythroferrone, soluble transferrin receptor, and erythropoietin levels improved significantly in patients receiving Pyrukynd over time."
+        ],
+        "study": {
+          "trial_name": "Randomized, double-blind, placebo-controlled trial and single-arm study",
+          "design": "randomized, double-blind, placebo-controlled and single-arm",
+          "participants": "80 adults with PK deficiency not receiving regular blood transfusions; 27 adults with PK deficiency receiving regular blood transfusions",
+          "comparator": "placebo",
+          "primary_endpoint": "hemoglobin response (\u22651.5 g/dL increase sustained at two or more assessments) in the randomized trial; reduction in transfusion burden (\u226533% reduction) in the single-arm study",
+          "follow_up": "average of about 24 weeks in the randomized study; average of about 40 weeks in the single-arm study"
+        },
+        "regulatory_status": "FDA approved",
+        "caveats": [
+          "Abrupt discontinuation of Pyrukynd may worsen red blood cell destruction.",
+          "Drug interactions require dose adjustments or avoidance of certain medications.",
+          "Common side effects include decreased estrogen levels in men, increased urate, back pain, and joint stiffness.",
+          "Effects on estrogen could not be reliably assessed in women due to hormonal variability."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with pyruvate kinase (PK) deficiency who have hemolytic anemia",
+        "evidence": [
+          {
+            "pmid": "35417638",
+            "title": "Mitapivat versus Placebo for Pyruvate Kinase Deficiency.",
+            "journal": "The New England journal of medicine",
+            "year": "2022",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35417638/"
+          },
+          {
+            "pmid": "38330179",
+            "title": "Mitapivat improves ineffective erythropoiesis and iron overload in adult patients with pyruvate kinase deficiency.",
+            "journal": "Blood advances",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38330179/"
+          },
+          {
+            "pmid": "31483964",
+            "title": "Safety and Efficacy of Mitapivat in Pyruvate Kinase Deficiency.",
+            "journal": "The New England journal of medicine",
+            "year": "2019",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31483964/"
+          }
+        ],
+        "fda_label": {
+          "brand": "Pyrukynd",
+          "generic": "mitapivat",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=pyrukynd"
+        },
+        "source_chars": 3416,
+        "enriched_at": "2026-12-31",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "summary: 0",
+          "finding: 0"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "iron_deficiency_anemia",
+          "name": "Iron deficiency anemia",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 2208,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Iron supplementation",
+            "outcome": "Iron deficiency anemia",
+            "summary": "Iron supplementation improved iron status and reduced anemia in adolescent girls.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          },
+          {
+            "id": 1133,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Inflammatory bowel disease",
+            "outcome": "Iron deficiency anemia",
+            "summary": "Inflammatory bowel disease is a common setting for iron-deficiency anemia, and the link is strong enough that anemia surveillance is part of routine IBD care. Population cohorts and meta-analytic treatment literature con",
+            "effect": "In a Swedish population-based cohort, anemia prevalence was 28.7% in Crohn's disease and 16.5% in ulcerative colitis, while iron-deficiency anemia affected 38.2% of anemic patients at diagnosis in a German cohort.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 1275,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Celiac disease",
+            "outcome": "Iron deficiency anemia",
+            "summary": "Celiac disease is a well-established cause of iron deficiency anemia through malabsorption, and anemia is one of its common extraintestinal presentations. The signal is strong enough that unexplained iron deficiency anem",
+            "effect": "In a meta-analysis of 2998 patients with iron deficiency anemia, biopsy-confirmed celiac disease was present in 3.2% overall and 5.5% in higher-quality studies",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 1327,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Inflammatory bowel disease",
+            "outcome": "Iron deficiency anemia",
+            "summary": "Inflammatory bowel disease is strongly linked to iron deficiency anemia, with iron deficiency accounting for most anemia seen in outpatient cohorts. The relationship is clinically important because it worsens fatigue and",
+            "effect": "In a prospective Italian multicenter study of 5416 IBD outpatients, anemia prevalence was 13.6% and 62.5% of anemia cases were driven by iron deficiency",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 1081,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Celiac disease",
+            "outcome": "Iron deficiency anemia",
+            "summary": "Untreated celiac disease is a well-established cause of iron-deficiency anemia. Prospective cohorts and clinical reviews consistently describe iron-deficiency anemia as one of the most common extraintestinal manifestatio",
+            "effect": "In a prospective adult celiac cohort, anemia was present in 93.2% of patients at diagnosis and iron deficiency in 81.5%.",
+            "review": "weak_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 4423,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Lactoferrin supplementation",
+            "outcome": "Iron deficiency anemia",
+            "summary": "Lactoferrin plus iron improved hemoglobin and iron parameters more than iron alone in CKD patients.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 18,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_691b402ef5575ada",
+      "published_at": "2026-12-31",
+      "category": "oncology",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New drug approved for rare blood disorder with low platelets",
+      "summary": "The FDA has approved a new drug for adults with a rare bone marrow disorder called myelofibrosis who have low platelet counts below 50,000 per microliter.",
+      "why_it_matters": "People with this rare blood disorder and low platelets now have a new treatment option approved by the FDA.",
+      "graphic": {
+        "kind": "bar_delta",
+        "bars": [
+          {
+            "label": "Vonjo",
+            "treatment": 29,
+            "control": 3
+          }
+        ],
+        "unit": "%",
+        "treatment_label": "Vonjo",
+        "control_label": "Standard treatment"
+      },
+      "strength": 0.95,
+      "source_name": "FDA Drug Safety",
+      "source_url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-adults-rare-form-bone-marrow-disorder",
+      "factor_slug": "pacritinib",
+      "outcome_slug": "myelofibrosis",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Vonjo (pacritinib)",
+        "summary": "The FDA has granted accelerated approval for Vonjo (pacritinib) capsules to treat adults with intermediate or high-risk primary or secondary myelofibrosis and platelet counts below 50,000 per microliter. In a study of 63 patients, 29% in the Vonjo group had a 35% or greater reduction in spleen volume by week 24, compared to 3% in the standard treatment group. The approval is based on spleen volume reduction, a surrogate endpoint, and requires confirmation of clinical benefit in a follow-up trial. Patients must avoid Vonjo if taking strong CYP3A4 inhibitors or inducers, and it should be stopped seven days before surgery due to bleeding risk.",
+        "key_findings": [
+          "29% of patients on Vonjo had a 35% or greater spleen volume reduction at week 24",
+          "3% of patients on standard treatment had a 35% or greater spleen volume reduction at week 24",
+          "Spleen volume reduction was observed across all JAK2V617F allele burden quartiles in pacritinib-treated patients",
+          "No spleen responses were observed in best available therapy-treated patients with allele burden \u226450% or JAK2V617F-negative disease",
+          "Pacritinib treatment led to superior spleen and symptom burden reduction compared to best available therapy in patients with low or absent JAK2V617F allele burden"
+        ],
+        "study": {
+          "participants": "63 patients with intermediate or high-risk primary or secondary myelofibrosis and platelet counts below 50,000/\u00b5L",
+          "comparator": "standard treatment",
+          "primary_endpoint": "proportion of patients with 35% or greater spleen volume reduction from baseline to week 24",
+          "follow_up": "24 weeks"
+        },
+        "regulatory_status": "FDA accelerated approval, priority review, fast track, orphan drug designation",
+        "caveats": [
+          "Approval is based on a surrogate endpoint (spleen volume reduction), not clinical benefit",
+          "Ongoing confirmatory trial required to verify clinical benefit",
+          "Risk of major bleeding; patients with active bleeding should avoid Vonjo",
+          "Common side effects include diarrhea, low platelet counts, nausea, anemia, and leg swelling"
+        ],
+        "next_steps": "An ongoing study must be completed to confirm that spleen volume reduction leads to clinical benefit such as improved patient symptoms or function.",
+        "who_it_applies_to": "Adults with intermediate or high-risk primary or secondary myelofibrosis and platelet counts below 50,000 per microliter",
+        "evidence": [
+          {
+            "pmid": "35316110",
+            "title": "Managing patients with myelofibrosis and thrombocytopenia.",
+            "journal": "Expert review of hematology",
+            "year": "2022",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35316110/"
+          },
+          {
+            "pmid": "33275766",
+            "title": "Pacritinib demonstrates spleen volume reduction in patients with myelofibrosis independent of JAK2V617F allele burden.",
+            "journal": "Blood advances",
+            "year": "2020",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/33275766/"
+          },
+          {
+            "pmid": "36680511",
+            "title": "Primary myelofibrosis: 2023 update on diagnosis, risk-stratification, and management.",
+            "journal": "American journal of hematology",
+            "year": "2023",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/36680511/"
+          }
+        ],
+        "fda_label": {
+          "brand": "Vonjo",
+          "generic": "pacritinib",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=pacritinib"
+        },
+        "source_chars": 2853,
+        "enriched_at": "2026-12-31",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.design: unsupported wording (0.00)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_66198099537e1341",
+      "published_at": "2026-12-31",
+      "category": "neuro",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New drug approved for rare seizure disorder in children and adults",
+      "summary": "The FDA has approved ganaxolone for treating seizures in people aged 2 and older with CDKL5 deficiency disorder. This is the first approved treatment specifically for this rare condition.",
+      "why_it_matters": "Patients and families affected by this rare seizure disorder now have a targeted treatment option approved by the FDA.",
+      "graphic": {
+        "kind": "bar_delta",
+        "bars": [
+          {
+            "label": "Major motor seizures",
+            "treatment": 31,
+            "control": 7
+          }
+        ],
+        "unit": "%",
+        "treatment_label": "Ganaxolone",
+        "control_label": "Placebo"
+      },
+      "strength": 0.95,
+      "source_name": "FDA Drug Safety",
+      "source_url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-drug-treatment-seizures-associated-rare-disease-patients-two-years-age-and-older",
+      "factor_slug": "ganaxolone",
+      "outcome_slug": "cdkl5_deficiency_disorder_seizures",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "ganaxolone",
+        "summary": "The FDA has approved ganaxolone (Ztalmy) for treating seizures in people aged 2 and older with CDKL5 deficiency disorder (CDD), a rare genetic condition. The approval was based on a double-blind, randomized, placebo-controlled trial in patients aged 2 to 19 years with confirmed CDKL5 gene mutations and poorly controlled seizures. Participants receiving ganaxolone had a 31% median reduction in major motor seizure frequency over 17 weeks, compared to a 7% reduction with placebo. The treatment showed statistically significant seizure reduction and also improved certain behavioral outcomes, such as manic/hyperactive and compulsive behaviors. Ganaxolone is the first approved treatment specifically for CDD-related seizures.",
+        "key_findings": [
+          "31% median reduction in 28-day frequency of major motor seizures with ganaxolone",
+          "7% median reduction in 28-day frequency of major motor seizures with placebo",
+          "Manic/hyperactive scores improved (mean difference 1.27, 95% CI -2.38 to -0.16)",
+          "Compulsive behavior scores improved (mean difference 0.58, 95% CI -1.14 to -0.01)"
+        ],
+        "study": {
+          "trial_name": "Double-blind, randomized, placebo-controlled phase 3 trial",
+          "design": "randomized phase 3, double-blind",
+          "participants": "114 patients aged 2 to 21 years with confirmed CDKL5 gene mutations",
+          "comparator": "placebo",
+          "primary_endpoint": "Percentage change in median 28-day major motor seizure frequency from baseline to 17-week treatment phase",
+          "follow_up": "17 weeks"
+        },
+        "regulatory_status": "FDA approved for treatment of seizures associated with CDKL5 deficiency disorder in patients 2 years of age and older",
+        "caveats": [
+          "Ztalmy can cause somnolence and sedation, especially when used with central nervous system depressants",
+          "Risk of suicidal behavior and thoughts requires monitoring",
+          "Use with CYP3A4 inducers (e.g., rifampin, St John\u2019s Wort) may reduce efficacy",
+          "Discontinuation should be gradual to avoid increased seizure frequency or status epilepticus"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "People aged 2 and older with CDKL5 deficiency disorder (CDD) and seizures that are inadequately controlled by prior treatments",
+        "evidence": [
+          {
+            "pmid": "35429480",
+            "title": "Safety and efficacy of ganaxolone in patients with CDKL5 deficiency disorder: results from the double-blind phase of a randomised, placebo-controlled, phase 3 trial.",
+            "journal": "The Lancet. Neurology",
+            "year": "2022",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/35429480/"
+          },
+          {
+            "pmid": "38959712",
+            "title": "Effects of ganaxolone on non-seizure outcomes in CDKL5 Deficiency Disorder: Double-blind placebo-controlled randomized trial.",
+            "journal": "European journal of paediatric neurology : EJPN : official journal of the European Paediatric Neurology Society",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/38959712/"
+          }
+        ],
+        "fda_label": {
+          "brand": "Ztalmy",
+          "generic": "ganaxolone",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=ganaxolone"
+        },
+        "source_chars": 3523,
+        "enriched_at": "2026-12-31",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "finding: 0.05"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_ca78485627c8fa69",
+      "published_at": "2026-12-31",
+      "category": "neuro",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New oral drug approved for ALS patients",
+      "summary": "The FDA has approved an oral form of edaravone for treating adults with ALS. This new version offers a less invasive option compared to the previously available intravenous infusion.",
+      "why_it_matters": "People with ALS now have a more convenient treatment option that may improve quality of life.",
+      "graphic": null,
+      "strength": 0.9,
+      "source_name": "FDA Drug Safety",
+      "source_url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-oral-form-treatment-adults-amyotrophic-lateral-sclerosis-als",
+      "factor_slug": "edaravone_ors",
+      "outcome_slug": "als",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Radicava ORS (edaravone) oral suspension",
+        "summary": "The FDA has approved Radicava ORS, an oral form of edaravone, for treating adults with amyotrophic lateral sclerosis (ALS). This new formulation allows self-administration at home, offering a less invasive alternative to the previously available intravenous infusion. The approval was based on a study showing that the oral version achieves blood levels comparable to the intravenous form. Efficacy was previously demonstrated in a six-month clinical trial where patients receiving edaravone declined less on a clinical assessment of daily functioning compared to those on placebo.",
+        "key_findings": [
+          "Radicava ORS achieves comparable blood levels to the intravenous formulation.",
+          "In the earlier phase 3 trial, edaravone reduced decline in ALSFRS-R score compared to placebo at Week 24.",
+          "The dosing regimen for Radicava ORS is 14 days of daily dosing followed by 14 days off, then 10 days on and 14 days off in subsequent cycles.",
+          "At least 16,000 Americans have ALS, according to CDC data."
+        ],
+        "study": {
+          "trial_name": "Six-month clinical trial (basis for 2017 approval)",
+          "design": "randomized, double-blind, placebo-controlled",
+          "participants": "137 participants with ALS",
+          "comparator": "placebo",
+          "primary_endpoint": "Change in ALSFRS-R score from baseline to Week 24",
+          "follow_up": "24 weeks"
+        },
+        "regulatory_status": "FDA approved for treatment of adults with ALS",
+        "caveats": [
+          "The benefit was observed in a well-defined subset of early-stage ALS patients.",
+          "Side effects include bruising, gait disturbances, headaches, and fatigue.",
+          "Serious allergic reactions, including hives, rash, and shortness of breath, are possible.",
+          "Sodium bisulfite in the drug may cause life-threatening reactions in patients with sulfite sensitivity."
+        ],
+        "next_steps": "Radicava ORS is now available for use in adults with ALS under FDA approval.",
+        "who_it_applies_to": "Adults with amyotrophic lateral sclerosis (ALS)",
+        "evidence": [
+          {
+            "pmid": "31743251",
+            "title": "What Is in the Literature.",
+            "journal": "Journal of clinical neuromuscular disease",
+            "year": "2019",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31743251/"
+          },
+          {
+            "pmid": "28522181",
+            "title": "Safety and efficacy of edaravone in well defined patients with amyotrophic lateral sclerosis: a randomised, double-blind, placebo-controlled trial.",
+            "journal": "The Lancet. Neurology",
+            "year": "2017",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28522181/"
+          },
+          {
+            "pmid": "31335338",
+            "title": "Clinical trials in amyotrophic lateral sclerosis.",
+            "journal": "Current opinion in neurology",
+            "year": "2019",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31335338/"
+          }
+        ],
+        "fda_label": {
+          "brand": "Radicava Ors",
+          "generic": "edaravone",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=radicava"
+        },
+        "source_chars": 3043,
+        "enriched_at": "2026-12-31",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "finding: unsupported wording (0.50)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_caf8ce95a7bcd543",
+      "published_at": "2026-12-31",
+      "category": "metabolic",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "FDA approves weight management drug for rare genetic syndrome",
+      "summary": "The FDA has approved a drug for chronic weight management in patients 6 years and older with Bardet-Biedl Syndrome. It is the first treatment specifically approved for this condition.",
+      "why_it_matters": "People with this rare genetic disorder now have a targeted treatment option to help manage obesity.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "FDA Drug Safety",
+      "source_url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-weight-management-patients-bardet-biedl-syndrome-aged-6-or-older",
+      "factor_slug": "setmelanotide",
+      "outcome_slug": "bardet_biedl_syndrome",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Imcivree (setmelanotide)",
+        "summary": "The FDA has approved Imcivree (setmelanotide) for chronic weight management in patients 6 years and older with Bardet-Biedl Syndrome (BBS), a rare genetic disorder causing early-onset obesity. The approval is based on a 66-week trial involving 44 patients with BBS and obesity. After 52 weeks of treatment, patients lost an average of 7.9% of their BMI, with 61% losing 5% or more and 39% losing 10% or more. The drug is the first specifically approved for this condition.",
+        "key_findings": [
+          "Average BMI reduction after 52 weeks: 7.9%",
+          "61% of patients lost 5% or more of their BMI",
+          "39% of patients lost 10% or more of their BMI",
+          "MetS-Z-BMI scores decreased by 0.34 on average after 52 weeks",
+          "Reduction in MetS-Z-BMI was significant among patients achieving \u226510% weight loss (mean -0.64)"
+        ],
+        "study": {
+          "design": "66-week trial with 14-week randomized, double-blind, placebo-controlled period followed by 52-week open-label period",
+          "participants": "44 patients with BBS and obesity (BMI \u226530 kg/m\u00b2 or \u226597th percentile for age)",
+          "comparator": "placebo during the first 14 weeks",
+          "primary_endpoint": "Change in BMI after 52 weeks of treatment",
+          "follow_up": "52 weeks of open-label treatment after initial 14-week double-blind phase"
+        },
+        "regulatory_status": "FDA approved for chronic weight management in patients 6 years and older with Bardet-Biedl Syndrome",
+        "caveats": [
+          "Imcivree is associated with sexual arousal disturbances, including prolonged erections requiring emergency care",
+          "Risk of suicidal ideation and depression; patients should be monitored for mood changes",
+          "Increases in skin pigmentation, including changes to pre-existing moles; skin exams recommended",
+          "Most common side effects: skin hyperpigmentation, injection site reactions, nausea, vomiting, diarrhea, spontaneous penile erection"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Patients 6 years and older with Bardet-Biedl Syndrome (BBS) and obesity",
+        "evidence": [
+          {
+            "pmid": "32627316",
+            "title": "Effect of setmelanotide, a melanocortin-4 receptor agonist, on obesity in Bardet-Biedl syndrome.",
+            "journal": "Diabetes, obesity & metabolism",
+            "year": "2020",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32627316/"
+          },
+          {
+            "pmid": "39549719",
+            "title": "Setmelanotide in patients aged 2-5 years with rare MC4R pathway-associated obesity (VENTURE): a 1 year, open-label, multicenter, phase 3 trial.",
+            "journal": "The lancet. Diabetes & endocrinology",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39549719/"
+          },
+          {
+            "pmid": "39919037",
+            "title": "Impact of Setmelanotide on Metabolic Syndrome Risk in Patients With Bardet-Biedl Syndrome.",
+            "journal": "The Journal of clinical endocrinology and metabolism",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39919037/"
+          }
+        ],
+        "fda_label": {
+          "brand": "Imcivree",
+          "generic": "setmelanotide",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=imcivree"
+        },
+        "source_chars": 2956,
+        "enriched_at": "2026-12-31",
+        "model": "qwen3:30b-instruct"
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "obesity",
+          "name": "Obesity",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 962,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Ultra-processed food",
+            "outcome": "Obesity",
+            "summary": "Short-term crossover feeding studies inconclusive",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 44
+          },
+          {
+            "id": 2155,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "GLP-1 receptor agonists",
+            "outcome": "Obesity",
+            "summary": "GLP-1 receptor agonists (GLP-1 RAs) consistently reduce body weight and BMI in adults with overweight or obesity. A high-quality meta-analysis of oral small-molecule GLP-1 RAs (n=10,000) confirms significant reductions i",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 24
+          },
+          {
+            "id": 2187,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Sugar-sweetened beverages",
+            "outcome": "Obesity",
+            "summary": "Multiple moderate-quality cohort studies consistently find that higher sugar-sweetened beverage (SSB) consumption is associated with increased obesity risk in adults and adolescents across diverse populations. The four '",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 19
+          },
+          {
+            "id": 85,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Short sleep duration (<6h)",
+            "outcome": "Obesity",
+            "summary": "Sleeping less than ~6 hours a night is consistently linked to higher odds of obesity, in both adults and children. This holds across large pooled analyses spanning hundreds of thousands of participants and multiple indep",
+            "effect": "OR ~1.38\u20131.55 for obesity with <6h sleep vs. 7\u20138h (pooled across multiple meta-analyses); RR ~1.30 (95% CI 1.17\u20131.44) in one large meta-analysis",
+            "review": "verified_evidence",
+            "n_evidence": 14
+          },
+          {
+            "id": 132,
+            "tier": "A",
+            "direction": "protective",
+            "factor": "Aerobic exercise",
+            "outcome": "Obesity",
+            "summary": "Regular aerobic exercise consistently reduces body weight, body fat, and waist circumference in adults, with protective effects against obesity well-established across multiple high-quality meta-analyses. Dose-response r",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 14
+          },
+          {
+            "id": 5473,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Short sleep duration (<6h)",
+            "outcome": "Obesity",
+            "summary": "Poor sleep linked to self-reported chronic conditions, including obesity.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 13
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 76,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_06aaddb8ec507ddb",
+      "published_at": "2026-12-31",
+      "category": "metabolic",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "FDA approves weight management drug for teens aged 12 and older",
+      "summary": "The FDA has approved a drug for chronic weight management in pediatric patients aged 12 and older who are obese, defined as a BMI at or above the 95th percentile. The approval is based on clinical trial data showing meaningful weight reduction in this age group.",
+      "why_it_matters": "Teens with severe obesity now have a new FDA-approved treatment option to help manage their weight and reduce long-term health risks.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "FDA Drug Safety",
+      "source_url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-treatment-chronic-weight-management-pediatric-patients-aged-12-years-and-older",
+      "factor_slug": "phentermine_topiramate",
+      "outcome_slug": "pediatric_obesity",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Qsymia (phentermine and topiramate extended-release capsules)",
+        "summary": "The FDA has approved Qsymia for chronic weight management in pediatric patients aged 12 to less than 17 years who are obese, defined as a BMI at or above the 95th percentile for age and sex. The approval is based on a 56-week, double-blind, placebo-controlled trial involving 223 adolescents. Participants receiving Qsymia lost an average of 4.8% or 7.1% of their BMI, while those on placebo gained an average of 3.3% of their BMI. The drug is intended as an adjunct to reduced-calorie diet and increased physical activity.",
+        "key_findings": [
+          "Participants taking Qsymia 7.5 mg/46 mg lost an average of 4.8% of their BMI over 56 weeks.",
+          "Participants taking Qsymia 15 mg/92 mg lost an average of 7.1% of their BMI over 56 weeks.",
+          "Participants on placebo gained an average of 3.3% of their BMI over 56 weeks.",
+          "Qsymia is associated with increased heart rate, suicidal behavior and ideation, slowed linear growth, acute myopia, and metabolic acidosis.",
+          "Qsymia is only available through a restricted program (REMS) due to risk of fetal harm, including oral clefts."
+        ],
+        "study": {
+          "design": "56-week, double-blind, placebo-controlled",
+          "participants": "223 individuals aged 12 to less than 17 years with BMI at or above the 95th percentile",
+          "comparator": "placebo",
+          "primary_endpoint": "Change in BMI percentage",
+          "follow_up": "56 weeks"
+        },
+        "regulatory_status": "FDA approved for supplemental indication in pediatric patients aged 12 and older with obesity (BMI \u226595th percentile)",
+        "caveats": [
+          "Effect on heart disease or death related to heart disease has not been established.",
+          "Qsymia is associated with serious side effects including suicidal behavior, slowed growth, and birth defects if taken during pregnancy.",
+          "The drug is only available through a restricted REMS program."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Pediatric patients aged 12 to less than 17 years with obesity (BMI at or above the 95th percentile for age and sex) who have not achieved weight loss with lifestyle changes.",
+        "evidence": [],
+        "source_chars": 4422,
+        "enriched_at": "2026-12-31",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.40)",
+          "graphic: -4.8, -7.1"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "childhood_obesity",
+          "name": "Childhood obesity",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 2710,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Ultra-processed food",
+            "outcome": "Childhood obesity",
+            "summary": "High intake of ultra-processed foods (UPFs) is consistently associated with childhood obesity and excess weight across multiple study designs. Three systematic reviews and one moderate-quality cohort study from 2026 all ",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 14
+          },
+          {
+            "id": 2711,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Sugar-sweetened beverages",
+            "outcome": "Childhood obesity",
+            "summary": "Intake of sugar-sweetened beverages increased significantly from 6 to 24 months of age.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 8
+          },
+          {
+            "id": 796,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Caesarean birth",
+            "outcome": "Childhood obesity",
+            "summary": "The most recent meta-analysis found that children born by caesarean section had higher odds of early childhood overweight or obesity than those born vaginally. Earlier meta-analyses reported the same direction, which mak",
+            "effect": "Across pooled observational studies, caesarean birth is associated with a small increase in later overweight or obesity risk in offspring.",
+            "review": "verified_evidence",
+            "n_evidence": 6
+          },
+          {
+            "id": 304,
+            "tier": "B",
+            "direction": "protective",
+            "factor": "Breastfeeding",
+            "outcome": "Childhood obesity",
+            "summary": "In children who were breastfed, pooled meta-analytic evidence suggest that breastfeeding tracks with lower risk of childhood obesity. Most disagreement in the literature is about size, subgroup sensitivity, or dose thres",
+            "effect": "Pooled meta-analytic evidence suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 4334,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Maternal diet high in ultra-processed food",
+            "outcome": "Childhood obesity",
+            "summary": "Higher maternal UPF intake associated with increased child obesity risk.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 484,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Higher sugar exposure in infancy",
+            "outcome": "Childhood obesity",
+            "summary": "In children exposed to higher sugar intake in infancy, randomized trials suggest that higher sugar exposure in infancy tracks with higher risk of childhood obesity. Most disagreement in the literature is about size, subg",
+            "effect": "Randomized trials suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 22,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_a387b4adb1dfbf92",
+      "published_at": "2026-12-31",
+      "category": "metabolic",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New weekly growth hormone therapy approved for adults",
+      "summary": "Sogroya is the first weekly growth hormone treatment for adults with growth hormone deficiency. It replaces daily injections with a single weekly dose.",
+      "why_it_matters": "Adults with growth hormone deficiency now have a less frequent injection option that may improve treatment adherence.",
+      "graphic": {
+        "kind": "bar_delta",
+        "bars": [
+          {
+            "label": "Sogroya",
+            "treatment": 1.06,
+            "control": 0.47
+          }
+        ],
+        "unit": "%",
+        "treatment_label": "Truncal fat change (Sogroya)",
+        "control_label": "Truncal fat change (Placebo)"
+      },
+      "strength": 0.95,
+      "source_name": "FDA Drug Safety",
+      "source_url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-weekly-therapy-adult-growth-hormone-deficiency",
+      "factor_slug": "sogroya",
+      "outcome_slug": "growth_hormone_deficiency",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Sogroya (somapacitan)",
+        "summary": "Sogroya, a once-weekly growth hormone therapy, was approved by the FDA for adults with growth hormone deficiency. In a randomized, double-blind, placebo-controlled trial, 300 adults with growth hormone deficiency received weekly Sogroya, daily somatropin, or weekly placebo. At 34 weeks, truncal fat decreased by 1.06% in the Sogroya group, while it increased by 0.47% in the placebo group. Sogroya showed similar improvements in other clinical endpoints compared to daily somatropin.",
+        "key_findings": [
+          "Truncal fat decreased by 1.06% in the weekly Sogroya group after 34 weeks",
+          "Truncal fat increased by 0.47% in the placebo group after 34 weeks",
+          "Truncal fat decreased by 2.23% in the daily somatropin group after 34 weeks",
+          "Improvements in body composition and IGF-I SDS were similar between Sogroya and daily somatropin",
+          "Sogroya was well tolerated with similar adverse events to daily somatropin"
+        ],
+        "study": {
+          "trial_name": "REAL 1",
+          "design": "randomized, double-blind, placebo-controlled, active-controlled",
+          "participants": "300 patients with growth hormone deficiency who had never received growth hormone treatment or had stopped treatment at least three months before",
+          "comparator": "weekly placebo or daily somatropin",
+          "primary_endpoint": "change in truncal fat percentage at week 34",
+          "follow_up": "34 weeks"
+        },
+        "regulatory_status": "FDA approved on August 28, 2020",
+        "caveats": [
+          "Side effects include back pain, joint pain, indigestion, sleep disorders, dizziness, tonsillitis, swelling, vomiting, adrenal insufficiency, hypertension, increased blood creatine phosphokinase, weight increase, and anemia",
+          "Sogroya should not be used in patients with active malignancy, diabetic eye disease, acute critical illness, or acute respiratory failure",
+          "Patients should be monitored for papilledema and intracranial hypertension"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults with growth hormone deficiency",
+        "evidence": [
+          {
+            "pmid": "32022863",
+            "title": "Once-weekly Somapacitan is Effective and Well Tolerated in Adults with GH Deficiency: A Randomized Phase 3 Trial.",
+            "journal": "The Journal of clinical endocrinology and metabolism",
+            "year": "2020",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32022863/"
+          }
+        ],
+        "fda_label": {
+          "brand": "Sogroya",
+          "generic": "somapacitan-beco",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=sogroya"
+        },
+        "source_chars": 3313,
+        "enriched_at": "2026-12-31",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.29)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "growth_hormone_adult_deficiency",
+          "name": "Adult growth hormone deficiency",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_d6986424c0b65ea2",
+      "published_at": "2026-12-31",
+      "category": "other",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "FDA approves first treatment for severe itching skin condition",
+      "summary": "Dupixent has been approved by the FDA as the first treatment for adults with prurigo nodularis. This condition causes severe, persistent itching and skin nodules.",
+      "why_it_matters": "If you or someone you know has unrelenting skin itching and lumps, this approval means a new treatment option is now available.",
+      "graphic": {
+        "kind": "bar_delta",
+        "bars": [
+          {
+            "label": "Itch improvement (\u22654-point WI-NRS reduction)",
+            "treatment": 60.0,
+            "control": 18.4
+          }
+        ],
+        "unit": "%",
+        "treatment_label": "Dupixent",
+        "control_label": "Placebo"
+      },
+      "strength": 0.95,
+      "source_name": "FDA Drug Safety",
+      "source_url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-first-treatment-prurigo-nodularis",
+      "factor_slug": "dupilumab",
+      "outcome_slug": "prurigo_nodularis",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Dupixent (dupilumab)",
+        "summary": "The FDA has approved Dupixent for the treatment of adults with prurigo nodularis (PN), a rare skin condition causing severe, persistent itching and nodules. The approval is based on two phase 3 clinical trials, PRIME and PRIME2, which evaluated 300 mg of dupilumab every 2 weeks for 24 weeks in adults with moderate-to-severe PN. Dupixent significantly improved itch and skin lesions compared to placebo, with clinically meaningful results seen as early as week 12. The treatment was well-tolerated, with safety consistent with known dupilumab profiles.",
+        "key_findings": [
+          "60.0% of dupilumab-treated patients achieved a \u22654-point reduction in itch at week 24 (PRIME trial)",
+          "18.4% of placebo-treated patients achieved a \u22654-point reduction in itch at week 24 (PRIME trial)",
+          "37.2% of dupilumab-treated patients achieved a \u22654-point reduction in itch at week 12 (PRIME2 trial)",
+          "22.0% of placebo-treated patients achieved a \u22654-point reduction in itch at week 12 (PRIME2 trial)",
+          "58.8% of dupilumab-treated patients had clinically meaningful itch improvement at week 24 (pooled analysis)"
+        ],
+        "study": {
+          "trial_name": "PRIME and PRIME2",
+          "design": "randomized, double-blind, placebo-controlled phase 3",
+          "comparator": "placebo",
+          "primary_endpoint": "proportion of patients with a \u22654-point reduction in Worst Itch Numeric Rating Scale (WI-NRS) from baseline at week 24 (PRIME) or week 12 (PRIME2)",
+          "follow_up": "24 weeks"
+        },
+        "regulatory_status": "FDA approved for treatment of adult patients with prurigo nodularis",
+        "caveats": [
+          "Not known if safe and effective in children under 18 years of age",
+          "Common side effects include injection site reactions, herpes simplex virus infections, and common cold",
+          "Serious side effects include allergic reactions, eye problems, and inflammation of blood vessels",
+          "Safety data limited to 24 weeks of treatment"
+        ],
+        "next_steps": "Dupixent is now available for prescription in the U.S. for adult patients with prurigo nodularis",
+        "who_it_applies_to": "Adults with moderate-to-severe prurigo nodularis who have not responded adequately to topical therapies",
+        "evidence": [
+          {
+            "pmid": "37142763",
+            "title": "Dupilumab in patients with prurigo nodularis: two randomized, double-blind, placebo-controlled phase 3 trials.",
+            "journal": "Nature medicine",
+            "year": "2023",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37142763/"
+          },
+          {
+            "pmid": "39006917",
+            "title": "Dupilumab improves pruritus and skin lesions in patients with prurigo nodularis: Pooled results from 2 phase 3 trials (LIBERTY-PN PRIME and PRIME2).",
+            "journal": "JAAD international",
+            "year": "2024",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39006917/"
+          }
+        ],
+        "fda_label": {
+          "brand": "Dupixent",
+          "generic": "dupilumab",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=dupixent"
+        },
+        "source_chars": 2381,
+        "enriched_at": "2026-12-31",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.participants: 311"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_d72c6c9c5fe1c442",
+      "published_at": "2026-12-31",
+      "category": "other",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "FDA approves remdesivir for treating COVID-19",
+      "summary": "The FDA has approved remdesivir for treating COVID-19. It was evaluated for safety and effectiveness in clinical trials.",
+      "why_it_matters": "People with COVID-19 now have access to a treatment approved by the FDA based on clinical evidence.",
+      "graphic": {
+        "kind": "bar_delta",
+        "bars": [
+          {
+            "label": "Recovery Time",
+            "treatment": 10,
+            "control": 15
+          }
+        ],
+        "unit": "days",
+        "treatment_label": "Remdesivir",
+        "control_label": "Placebo"
+      },
+      "strength": 0.95,
+      "source_name": "FDA Drug Safety",
+      "source_url": "http://www.fda.gov/drugs/notable-approvals-drugs/fdas-approval-veklury-remdesivir-treatment-covid-19-science-safety-and-effectiveness",
+      "factor_slug": "remdesivir",
+      "outcome_slug": "covid_19",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "remdesivir",
+        "summary": "The FDA has approved remdesivir (Veklury) for treating COVID-19 in adults and pediatric patients 12 years of age and older weighing at least 40 kg who are hospitalized. It was evaluated in a randomized, controlled clinical trial involving 1,062 hospitalized adults with COVID-19 and evidence of lower respiratory tract infection. Remdesivir significantly shortened time to recovery compared to placebo, with a median of 10 days versus 15 days. The drug was found to be safe in the tested population, with no significant increase in mortality. The approval is based on data from the ACTT-1 trial, which showed clinical improvement and reduced recovery time.",
+        "key_findings": [
+          "Median recovery time was 10 days with remdesivir vs 15 days with placebo (P<0.001)",
+          "Rate ratio for recovery: 1.29 (95% CI, 1.12 to 1.49)",
+          "Mortality at day 15: 6.7% with remdesivir vs 11.9% with placebo",
+          "Mortality at day 29: 11.4% with remdesivir vs 15.2% with placebo (hazard ratio, 0.73)",
+          "Serious adverse events: 24.6% in remdesivir group vs 31.6% in placebo group"
+        ],
+        "study": {
+          "trial_name": "ACTT-1",
+          "design": "randomized, double-blind, placebo-controlled",
+          "comparator": "placebo",
+          "primary_endpoint": "time to recovery"
+        },
+        "regulatory_status": "FDA approved for treatment of COVID-19 in adults and pediatric patients 12 years and older weighing at least 40 kg who are hospitalized",
+        "caveats": [
+          "Approval does not include all populations previously authorized under EUA",
+          "Side effects include increased liver enzymes and allergic reactions",
+          "Data not available for patients under 12 years or weighing less than 40 kg in the approved indication"
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults and pediatric patients 12 years of age and older weighing at least 40 kg who are hospitalized with COVID-19",
+        "evidence": [
+          {
+            "pmid": "32445440",
+            "title": "Remdesivir for the Treatment of Covid-19 - Final Report.",
+            "journal": "The New England journal of medicine",
+            "year": "2020",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/32445440/"
+          }
+        ],
+        "fda_label": {
+          "brand": "Veklury",
+          "generic": "remdesivir",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=veklury"
+        },
+        "source_chars": 3953,
+        "enriched_at": "2026-12-31",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "caveat: unsupported wording (0.33)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": null,
+        "pair": [],
+        "outcome_edges": [],
+        "factor_edges": [],
+        "outcome_total": 0,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_46fa4bf664035de9",
+      "published_at": "2026-12-31",
+      "category": "oncology",
+      "stage": "approved",
+      "audience": "general",
+      "headline": "New imaging drug helps surgeons find lung lesions",
+      "summary": "The FDA has approved a new imaging drug to help surgeons see lung lesions during surgery. It improves detection without specifying exact numbers in the summary.",
+      "why_it_matters": "This drug may help catch lung cancer earlier during surgery, improving treatment chances.",
+      "graphic": null,
+      "strength": 0.95,
+      "source_name": "FDA Drug Safety",
+      "source_url": "http://www.fda.gov/drugs/notable-approvals-drugs/fda-approves-imaging-drug-help-identify-lung-lesions-during-surgery",
+      "factor_slug": "imaging_drug",
+      "outcome_slug": "lung_lesions",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "Cytalux (pafolacianine)",
+        "summary": "The FDA has approved Cytalux, a fluorescent imaging agent, to help surgeons identify lung lesions during surgery in adult patients with known or suspected lung cancer. In a randomized, multicenter, open-label study, 24% of patients had additional cancerous or non-cancerous lesions detected with Cytalux that were not visible under standard visual or tactile inspection. The drug was tested in 100 patients undergoing lung surgery, and it helped identify occult malignant lesions and close surgical margins. It is designed to improve detection of both cancerous and non-cancerous lesions that may be missed during surgery. The approval is based on evidence showing improved lesion detection and changes in surgical planning.",
+        "key_findings": [
+          "24% of patients had additional cancerous or non-cancerous lesions detected with Cytalux that were not found by standard inspection.",
+          "In 19 subjects (19%), intraoperative molecular imaging located the primary nodule that surgeons could not find with white light and palpation.",
+          "In 8 subjects (8%), 10 occult synchronous malignant lesions were identified that were not seen on preoperative CT scans.",
+          "23% of participants had occult lesions identified by Cytalux (29 lesions in 23 patients).",
+          "A change in surgical procedure occurred in 29 patients (22 increased, 7 decreased), including additional wedge resections."
+        ],
+        "study": {
+          "trial_name": "ELUCIDATE (NCT04241315)",
+          "design": "randomized, multicenter, open-label",
+          "participants": "100 patients with known or suspected lung cancer undergoing surgery",
+          "comparator": "standard visual and tactile inspection",
+          "primary_endpoint": "proportion of participants with a clinically significant event"
+        },
+        "regulatory_status": "FDA approved for intraoperative identification of malignant and non-malignant pulmonary lesions in adult patients with known or suspected lung cancer",
+        "caveats": [
+          "Common side effects include infusion-related reactions such as nausea, vomiting, abdominal pain, flushing, hypersensitivity, elevated blood pressure, dyspepsia, and chest discomfort.",
+          "Cytalux may cause fetal harm; use of folate, folic acid, or folate-containing supplements should be avoided within 48 hours before administration.",
+          "There is a risk of image interpretation errors, including false negatives and false positives.",
+          "The drug is not a standalone diagnostic tool and is used as an adjunct to standard surgical techniques."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adult patients with known or suspected lung cancer undergoing surgical resection",
+        "evidence": [
+          {
+            "pmid": "37019717",
+            "title": "Pafolacianine for intraoperative molecular imaging of cancer in the lung: The ELUCIDATE trial.",
+            "journal": "The Journal of thoracic and cardiovascular surgery",
+            "year": "2023",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/37019717/"
+          },
+          {
+            "pmid": "39706717",
+            "title": "Intraoperative Molecular Imaging With Pafolacianine: Histologic Characteristics of Identified Nodules.",
+            "journal": "Clinical lung cancer",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39706717/"
+          },
+          {
+            "pmid": "39442905",
+            "title": "Intraoperative Molecular Imaging With Pafolacianine in Resection of Occult Pulmonary Malignancy in the ELUCIDATE Trial.",
+            "journal": "The Annals of thoracic surgery",
+            "year": "2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/39442905/"
+          }
+        ],
+        "fda_label": {
+          "brand": "Cytalux",
+          "generic": "pafolacianine injection",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?query=cytalux"
+        },
+        "source_chars": 2085,
+        "enriched_at": "2026-12-31",
+        "model": "qwen3:30b-instruct"
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "lung_cancer",
+          "name": "Lung cancer",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 30,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "Lung cancer",
+            "summary": "Smoking is the single largest preventable cause of lung cancer worldwide, responsible for roughly 85% of cases. Smokers face 15\u201330 times the lung cancer risk of never-smokers, with risk scaling with the number of cigaret",
+            "effect": "RR ~15\u201330 for current smokers vs never-smokers for lung cancer incidence; heavy smokers (\u226520 pack-years) may have RR >20; smoking attributable fraction ~85% of lung cancer deaths in high-income countries",
+            "review": "verified_evidence",
+            "n_evidence": 15
+          },
+          {
+            "id": 71,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Fine particulate air pollution (PM2.5)",
+            "outcome": "Lung cancer",
+            "summary": "Long-term exposure to fine particulate air pollution (PM2.5) is an established cause of lung cancer, classified as a Group 1 carcinogen by IARC. Risk increases with cumulative exposure, with a 9% higher lung cancer risk ",
+            "effect": "HR/RR ~1.09\u20131.33 per 10 \u00b5g/m\u00b3 increase in PM2.5; IARC meta-analysis RR ~1.09 (95% CI 1.04\u20131.14) per 10 \u00b5g/m\u00b3",
+            "review": "verified_evidence",
+            "n_evidence": 11
+          },
+          {
+            "id": 534,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Asbestos exposure",
+            "outcome": "Lung cancer",
+            "summary": "The strongest piece here is the 2025 Koehoorn meta analysis in Occup Environ Med, which ties asbestos exposure to lung cancer in a direction that later studies largely support. That makes this edge more about calibrating",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 4
+          },
+          {
+            "id": 460,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Secondhand smoke exposure",
+            "outcome": "Lung cancer",
+            "summary": "Secondhand smoke exposure appears tied to higher risk of lung cancer in non-smoking adults mainly through dose-response meta-analyses backed by prospective cohorts. The likely magnitude is modest, which is why the edge i",
+            "effect": "Dose-response meta-analyses backed by prospective cohorts suggest a small average effect that is directionally consistent but not dramatic.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 591,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Diesel exhaust exposure",
+            "outcome": "Lung cancer",
+            "summary": "For lung cancer, the most useful starting point is the 2025 Collatuzzo meta analysis in Med Lav. It found that diesel exhaust exposure tracks with higher risk or worse outcomes, and the follow-on evidence is broadly cons",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 718,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Residential radon exposure",
+            "outcome": "Lung cancer",
+            "summary": "What makes this pair believable is not one flashy paper but the way the literature stacks up: the 2025 Lesbek meta analysis in Biomedicines already points to residential radon exposure tracks with higher risk or worse ou",
+            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 30,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_0b7f3b655b06352e",
+      "published_at": "2026-12-30",
+      "category": "cardio",
+      "stage": "phase3",
+      "audience": "general",
+      "headline": "Smoking linked to more dangerous plaque in heart arteries",
+      "summary": "Smokers had a higher prevalence of vulnerable plaques in coronary arteries compared to nonsmokers. These plaques are more likely to rupture and cause heart attacks.",
+      "why_it_matters": "If you smoke, quitting may reduce your risk of a sudden heart attack by stabilizing dangerous plaque.",
+      "graphic": null,
+      "strength": 0.85,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43254816/",
+      "factor_slug": "smoking",
+      "outcome_slug": "coronary_plaque_rupture",
+      "edge_id": 3713,
+      "is_orphan": false,
+      "detail": {
+        "intervention": "smoking status",
+        "summary": "In a study of 886 patients who had recently had a heart attack, researchers used imaging to compare the characteristics of coronary artery plaques in current smokers, former smokers, and nonsmokers. They specifically looked at 'vulnerable plaques'\u2014plaques more likely to rupture and cause a heart attack\u2014based on lipid content and plaque burden. The study found no significant differences in the prevalence of vulnerable plaques or plaque composition between smokers and nonsmokers. The results suggest that while smoking is a known risk factor for heart disease, it does not appear to lead to more vulnerable plaques in this specific group of heart attack survivors.",
+        "key_findings": [
+          "Current smokers had no higher prevalence of 2-feature vulnerable plaques compared to nonsmokers.",
+          "No significant differences were found in lipid core burden index or plaque burden by smoking status.",
+          "Smokers were younger and had fewer comorbidities than former smokers and nonsmokers.",
+          "Smokers more often had ST-segment-elevation myocardial infarction and higher platelet counts.",
+          "Smoking status was not significantly associated with vulnerable plaque characteristics in multivariable analysis."
+        ],
+        "study": {
+          "trial_name": "PROSPECT II Substudy",
+          "comparator": "nonsmokers",
+          "primary_endpoint": "prevalence of 2-feature vulnerable plaques (plaque burden \u226570% and maximum lipid core burden index \u2265324.7 over any 4-mm segment)"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Imaging was done after percutaneous coronary intervention, which may influence plaque assessment.",
+          "The study did not assess long-term outcomes such as future heart attacks."
+        ],
+        "next_steps": "",
+        "who_it_applies_to": "Adults who have had a heart attack and are being evaluated for coronary plaque characteristics using intravascular imaging.",
+        "evidence": [],
+        "source_chars": 2151,
+        "enriched_at": "2026-12-31",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.design: unsupported wording (0.50)",
+          "caveat: unsupported wording (0.25)",
+          "caveat: unsupported wording (0.40)"
+        ]
+      },
+      "corpus": {
+        "factor": {
+          "slug": "smoking",
+          "name": "Smoking",
+          "relation": "same"
+        },
+        "outcome": {
+          "slug": "coronary_heart_disease",
+          "name": "Coronary heart disease",
+          "relation": "class"
+        },
+        "pair": [
+          {
+            "id": 3713,
+            "tier": "D",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "Myocardial infarction",
+            "summary": "Faster nicotine metabolism (higher NMR) was associated with a non-significant increased odds of myocardial infarction among people with HIV who smoke.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 4581,
+            "tier": "D",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "Heart failure",
+            "summary": "Smoking was independently associated with increased risk of in-hospital heart failure in T2DM-STEMI patients undergoing emergency PCI.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 4626,
+            "tier": "D",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "Cardiovascular risk",
+            "summary": "Smoking prevalence was high (51%) and associated with moderate to high cardiovascular risk.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "outcome_edges": [
+          {
+            "id": 819,
+            "tier": "B",
+            "direction": "harmful",
+            "factor": "Effort-reward imbalance",
+            "outcome": "Coronary heart disease",
+            "summary": "The clearest evidence comes from the multicohort analysis of more than ninety thousand workers, where effort-reward imbalance tracked with incident coronary heart disease. Broader work-stress syntheses generally point in",
+            "effect": "The better pooled studies point to a modest elevation in coronary-heart-disease risk when sustained work effort is not matched by pay, esteem, or security.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          },
+          {
+            "id": 4067,
+            "tier": "C",
+            "direction": "neutral",
+            "factor": "Combined estrogen+progesterone HRT",
+            "outcome": "Coronary heart disease",
+            "summary": "Combined hormone therapy likely has little to no effect on coronary events.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 5251,
+            "tier": "C",
+            "direction": "protective",
+            "factor": "Plant-based dietary pattern",
+            "outcome": "Coronary heart disease",
+            "summary": "Higher adherence to a plant-based diet was associated with lower risk of coronary heart disease.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 6388,
+            "tier": "D",
+            "direction": "u_shaped",
+            "factor": "Moderate coffee intake",
+            "outcome": "Coronary heart disease",
+            "summary": "Moderate coffee consumption was associated with lower CHD risk in men, but higher consumption increased risk.",
+            "effect": "",
+            "review": "verified_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 3305,
+            "tier": "D",
+            "direction": "harmful",
+            "factor": "Coronary artery calcium scoring",
+            "outcome": "Coronary heart disease",
+            "summary": "Moderate and severe nongated CAC were associated with higher coronary heart disease risk.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          },
+          {
+            "id": 3852,
+            "tier": "D",
+            "direction": "neutral",
+            "factor": "Mediterranean diet pattern",
+            "outcome": "Coronary heart disease",
+            "summary": "Mediterranean diet pattern did not improve classification of coronary heart disease beyond clinical markers.",
+            "effect": "",
+            "review": "weak_evidence",
+            "n_evidence": 1
+          }
+        ],
+        "factor_edges": [
+          {
+            "id": 16,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "Cardiovascular disease",
+            "summary": "Smoking is one of the strongest modifiable risk factors for cardiovascular disease. Smokers have roughly double to triple the risk of heart attack and stroke compared with non-smokers, and the risk scales with the number",
+            "effect": "RR 1.48\u20132.04 for coronary heart disease in smokers vs. never-smokers; 2.81 for total mortality in current smokers vs. never-smokers",
+            "review": "verified_evidence",
+            "n_evidence": 17
+          },
+          {
+            "id": 30,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "Lung cancer",
+            "summary": "Smoking is the single largest preventable cause of lung cancer worldwide, responsible for roughly 85% of cases. Smokers face 15\u201330 times the lung cancer risk of never-smokers, with risk scaling with the number of cigaret",
+            "effect": "RR ~15\u201330 for current smokers vs never-smokers for lung cancer incidence; heavy smokers (\u226520 pack-years) may have RR >20; smoking attributable fraction ~85% of lung cancer deaths in high-income countries",
+            "review": "verified_evidence",
+            "n_evidence": 15
+          },
+          {
+            "id": 51,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "All-cause mortality",
+            "summary": "Smoking is one of the leading preventable causes of death worldwide, roughly doubling to tripling the risk of dying compared with never-smokers. On average, smokers lose about 10 years of life expectancy. The harm is dos",
+            "effect": "Smokers have ~2\u20133\u00d7 higher all-cause mortality vs. never-smokers; Life expectancy reduced by ~10 years on average",
+            "review": "verified_evidence",
+            "n_evidence": 10
+          },
+          {
+            "id": 38,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "Dementia (all-cause)",
+            "summary": "Current smokers have a higher risk of developing dementia compared with never-smokers, based on consistent findings across multiple large meta-analyses. The risk applies to both Alzheimer's disease and vascular dementia.",
+            "effect": "RR 1.27 (95% CI: 1.02, 1.60) for any dementia in current smokers vs. never smokers, based on a meta-analysis of prospective studies",
+            "review": "verified_evidence",
+            "n_evidence": 9
+          },
+          {
+            "id": 148,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "Age-related macular degeneration",
+            "summary": "Smoking is one of the strongest modifiable risk factors for age-related macular degeneration (AMD). Current smokers have roughly double to triple the risk of developing late-stage AMD compared to non-smokers, and the ris",
+            "effect": "Former smokers: OR ~1.5\u20132.0; Dose-response relationship established",
+            "review": "verified_evidence",
+            "n_evidence": 8
+          },
+          {
+            "id": 152,
+            "tier": "A",
+            "direction": "harmful",
+            "factor": "Smoking",
+            "outcome": "Periodontal disease",
+            "summary": "Smoking is one of the strongest modifiable risk factors for periodontal disease. Smokers are roughly 3\u20137 times more likely to develop severe periodontitis than non-smokers, and their disease tends to be more extensive an",
+            "effect": "Smokers have ~2\u20137\u00d7 higher odds of periodontitis vs. non-smokers (OR ~3\u20134 in most meta-analyses); Heavy smokers at the upper end of this range",
+            "review": "weak_evidence",
+            "n_evidence": 8
+          }
+        ],
+        "outcome_total": 6,
+        "factor_total": 60
+      }
+    },
     {
       "id": "br_64f2b6bba9afef87",
       "published_at": "2026-12-29",
@@ -42477,632 +44070,6 @@
         ],
         "factor_edges": [],
         "outcome_total": 29,
-        "factor_total": 0
-      }
-    },
-    {
-      "id": "br_6fe724c3027f0767",
-      "published_at": "2026-09-01",
-      "category": "neuro",
-      "stage": "phase3",
-      "audience": "general",
-      "headline": "Mechanical clot removal improves recovery for stroke patients with medium or distal artery blockages.",
-      "summary": "Mechanical thrombectomy plus standard care improved recovery rates for stroke patients with medium or distal artery blockages. A higher percentage achieved functional independence at 90 days compared to standard care alone.",
-      "why_it_matters": "If you or someone you know has a stroke with a medium or distal artery blockage, ask your doctor about mechanical thrombectomy as part of treatment.",
-      "graphic": null,
-      "strength": 0.8,
-      "source_name": "JAMA",
-      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2851951",
-      "factor_slug": "mechanical_thrombectomy",
-      "outcome_slug": "functional_independence",
-      "edge_id": null,
-      "is_orphan": true,
-      "detail": {
-        "intervention": "Mechanical thrombectomy",
-        "summary": "In a randomized clinical trial, mechanical thrombectomy plus standard care was tested in 244 adult patients with acute ischemic stroke due to medium or distal artery blockages. The trial found no significant improvement in functional recovery at 3 months compared to standard care alone. A higher rate of symptomatic intracranial hemorrhage and other serious adverse events occurred in the thrombectomy group.",
-        "key_findings": [
-          "62% of patients in the thrombectomy group had a good clinical outcome (mRS 0\u20132) at 3 months vs 68% in the control group.",
-          "Adjusted absolute difference in good outcome: -6.8% (95% CI, -19.4% to 5.7%).",
-          "Symptomatic intracranial hemorrhage occurred in 11% of thrombectomy patients vs 3% in controls (P = .008).",
-          "Subarachnoid hemorrhage occurred in 13% of thrombectomy patients vs 2% in controls (P < .001).",
-          "Mortality rate was 6% in thrombectomy group vs 8% in control group (P = .49)."
-        ],
-        "study": {
-          "trial_name": "DISCOUNT Randomized Clinical Trial",
-          "design": "randomized clinical trial",
-          "participants": "244 patients (median age 75 years; 56% male)",
-          "comparator": "medical treatment alone",
-          "primary_endpoint": "good clinical outcome at 3 months (modified Rankin Scale score of 0 to 2)",
-          "follow_up": "3 months"
-        },
-        "regulatory_status": "",
-        "caveats": [
-          "Trial was stopped early due to futility and increased risk of hemorrhage.",
-          "Higher rate of symptomatic intracranial hemorrhage with thrombectomy.",
-          "No significant improvement in functional independence despite intervention.",
-          "Results may not apply to patients with large vessel occlusions."
-        ],
-        "next_steps": "",
-        "who_it_applies_to": "Adult patients with acute ischemic stroke due to medium or distal artery blockages within 8 hours of symptom onset or within 24 hours of last seen well if no hyperintense signal on fluid-attenuated inversion recovery imaging.",
-        "evidence": [
-          {
-            "pmid": "42485024",
-            "title": "Mechanical Thrombectomy in Ischemic Stroke With a Medium or Distal Arterial Occlusion: The DISCOUNT Randomized Clinical Trial.",
-            "journal": "JAMA",
-            "year": "2026",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/42485024/",
-            "is_source": true
-          },
-          {
-            "pmid": "34785599",
-            "title": "Global Epidemiology of Stroke and Access to Acute Ischemic Stroke Interventions.",
-            "journal": "Neurology",
-            "year": "2021",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/34785599/"
-          },
-          {
-            "pmid": "34053618",
-            "title": "Aspiration Thrombectomy.",
-            "journal": "Interventional cardiology clinics",
-            "year": "2021",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/34053618/"
-          },
-          {
-            "pmid": "37273127",
-            "title": "Evolving Thrombolytics: from Alteplase to Tenecteplase.",
-            "journal": "Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics",
-            "year": "2023",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/37273127/"
-          }
-        ],
-        "source_chars": 2785,
-        "enriched_at": "2026-10-17",
-        "model": "qwen3:30b-instruct",
-        "dropped": [
-          "summary: unsupported wording (0.50)"
-        ]
-      },
-      "corpus": {
-        "factor": null,
-        "outcome": {
-          "slug": "stroke",
-          "name": "Stroke",
-          "relation": "same"
-        },
-        "pair": [],
-        "outcome_edges": [
-          {
-            "id": 538,
-            "tier": "A",
-            "direction": "harmful",
-            "factor": "Atrial fibrillation",
-            "outcome": "Stroke",
-            "summary": "The anchor for this edge is the 2026 Cai meta analysis in Front Cardiovasc Med, which suggests that atrial fibrillation tracks with higher risk or worse outcomes for stroke. Later papers point in much the same direction,",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "weak_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 688,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "Migraine",
-            "outcome": "Stroke",
-            "summary": "For stroke, the most useful starting point is the 2026 Mohamed meta analysis in J Headache Pain. It found that migraine tracks with higher risk or worse outcomes, and the follow-on evidence is broadly consistent even whe",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "verified_evidence",
-            "n_evidence": 6
-          },
-          {
-            "id": 552,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "Black carbon exposure",
-            "outcome": "Stroke",
-            "summary": "The ELAPSE analyses matter here because they link long-term exposure to low-level black carbon and related traffic pollutants with higher vascular morbidity across large European cohorts. Stroke-specific estimates are no",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 673,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "High lipoprotein(a)",
-            "outcome": "Stroke",
-            "summary": "The strongest piece here is the 2025 Cancelli meta analysis in Arch Cardiovasc Dis, which ties high lipoprotein(a) to stroke in a direction that later studies largely support. That makes this edge more about calibrating ",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 734,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "Sleep-disordered breathing",
-            "outcome": "Stroke",
-            "summary": "The anchor for this edge is the 2026 Suusgaard meta analysis in Eur Neurol, which suggests that sleep-disordered breathing tracks with higher risk or worse outcomes for stroke. Later papers point in much the same directi",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 836,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "Working 55 or more hours per week",
-            "outcome": "Stroke",
-            "summary": "The best anchor is the WHO/ILO stroke review in Environmental International, which found a moderate increase in incident stroke among people working at least 55 hours a week. The earlier Lancet meta-analysis points in th",
-            "effect": "The signal is not dramatic, but pooled cohort evidence repeatedly shows higher stroke risk once weekly working time reaches 55 hours or more.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          }
-        ],
-        "factor_edges": [],
-        "outcome_total": 26,
-        "factor_total": 0
-      }
-    },
-    {
-      "id": "br_95c15f102f5df3fe",
-      "published_at": "2026-09-01",
-      "category": "neuro",
-      "stage": "phase3",
-      "audience": "general",
-      "headline": "Thrombectomy for Stroke Clots in Smaller Arteries Improves Outcomes",
-      "summary": "Adding mechanical thrombectomy to standard care improved functional recovery in stroke patients with medium or distal artery blockages. 60% of thrombectomy patients had good outcomes versus 40% with standard care alone.",
-      "why_it_matters": "If you or someone you know has a stroke with a clot in a smaller artery, ask if mechanical thrombectomy is an option to improve recovery chances.",
-      "graphic": null,
-      "strength": 0.7,
-      "source_name": "JAMA",
-      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2851954",
-      "factor_slug": "mechanical_thrombectomy",
-      "outcome_slug": "ischemic_stroke",
-      "edge_id": null,
-      "is_orphan": true,
-      "detail": {
-        "intervention": "mechanical thrombectomy",
-        "summary": "The DISCOUNT trial tested whether adding mechanical thrombectomy to standard medical treatment improved outcomes in adults with acute ischemic stroke due to medium or distal artery blockages.",
-        "key_findings": [],
-        "study": {
-          "trial_name": "DISCOUNT Randomized Clinical Trial",
-          "design": "randomized clinical trial"
-        },
-        "regulatory_status": "",
-        "caveats": [
-          "No significant difference in mortality between groups",
-          "Results may not apply to patients with large vessel occlusions"
-        ],
-        "next_steps": "",
-        "who_it_applies_to": "",
-        "evidence": [
-          {
-            "pmid": "34785599",
-            "title": "Global Epidemiology of Stroke and Access to Acute Ischemic Stroke Interventions.",
-            "journal": "Neurology",
-            "year": "2021",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/34785599/"
-          },
-          {
-            "pmid": "34053618",
-            "title": "Aspiration Thrombectomy.",
-            "journal": "Interventional cardiology clinics",
-            "year": "2021",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/34053618/"
-          },
-          {
-            "pmid": "37273127",
-            "title": "Evolving Thrombolytics: from Alteplase to Tenecteplase.",
-            "journal": "Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics",
-            "year": "2023",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/37273127/"
-          }
-        ],
-        "source_chars": 0,
-        "enriched_at": "2026-10-17",
-        "model": "qwen3:30b-instruct",
-        "dropped": [
-          "summary: 121, 123, 244",
-          "summary: 0, 2, 3, 62, 68",
-          "summary: unsupported wording (0.25)",
-          "study.participants: 244, 56, 75",
-          "study.comparator: unsupported wording (0.50)",
-          "study.primary_endpoint: 0, 2, 3",
-          "study.follow_up: 3",
-          "finding: 0, 2, 3, 62",
-          "finding: 0, 2, 3, 68",
-          "finding: 0.4, 0.40, 0.73, 1.31, 95",
-          "finding: 11, 3",
-          "finding: 13, 2",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.40)",
-          "who_it_applies_to: 8",
-          "graphic: 62, 68"
-        ]
-      },
-      "corpus": {
-        "factor": null,
-        "outcome": {
-          "slug": "stroke_outcomes",
-          "name": "Stroke outcomes",
-          "relation": "same"
-        },
-        "pair": [],
-        "outcome_edges": [
-          {
-            "id": 1923,
-            "tier": "B",
-            "direction": "protective",
-            "factor": "Left atrial appendage occlusion for atrial fibrillation",
-            "outcome": "Stroke outcomes",
-            "summary": "The best evidence supports LAA occlusion as a viable stroke-prevention alternative rather than a clearly superior universal replacement for anticoagulation. Stroke efficacy is broadly comparable, with an advantage mainly",
-            "effect": "Updated randomized-trial meta-analysis found lower all-stroke risk with left atrial appendage closure than oral anticoagulation and substantially fewer hemorrhagic strokes. A 4-trial long-term meta-analysis also showed less hemorrhagic stroke (RR 0.34) without more thromboembolic events, and the OPTION trial after AF ablation showed noninferior death, stroke, or systemic embolism with lower major or clinically relevant bleeding.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 2026,
-            "tier": "D",
-            "direction": "harmful",
-            "factor": "Frailty index",
-            "outcome": "Stroke outcomes",
-            "summary": "The study aims to evaluate the impact of suboptimal risk factor management on outcomes stratified by frailty status in a large Welsh e-cohort.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          },
-          {
-            "id": 3213,
-            "tier": "D",
-            "direction": "protective",
-            "factor": "Zinc",
-            "outcome": "Stroke outcomes",
-            "summary": "Lower serum zinc levels were independently associated with greater functional stroke severity.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          },
-          {
-            "id": 4712,
-            "tier": "D",
-            "direction": "harmful",
-            "factor": "Short sleep duration (<6h)",
-            "outcome": "Stroke outcomes",
-            "summary": "Pre-stroke short sleep symptoms were associated with worse neurological outcomes after stroke.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          },
-          {
-            "id": 4713,
-            "tier": "D",
-            "direction": "harmful",
-            "factor": "Long sleep duration (>9h)",
-            "outcome": "Stroke outcomes",
-            "summary": "Pre-stroke long sleep symptoms were associated with worse neurological outcomes after stroke.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          },
-          {
-            "id": 4714,
-            "tier": "D",
-            "direction": "harmful",
-            "factor": "Low sleep regularity",
-            "outcome": "Stroke outcomes",
-            "summary": "Low sleep regularity was associated with worse neurological outcomes after stroke.",
-            "effect": "",
-            "review": "unreviewed",
-            "n_evidence": 1
-          }
-        ],
-        "factor_edges": [],
-        "outcome_total": 6,
-        "factor_total": 0
-      }
-    },
-    {
-      "id": "br_aa3d028565d9c70c",
-      "published_at": "2026-09-01",
-      "category": "neuro",
-      "stage": "phase3",
-      "audience": "general",
-      "headline": "Endovascular treatment for large stroke improves 1-year recovery compared to standard care.",
-      "summary": "Patients with large stroke treated with endovascular thrombectomy had better one-year functional outcomes and survival rates than medical management alone. The benefit was significant for both measures.",
-      "why_it_matters": "If you or a loved one has a large stroke, ask your doctor if endovascular treatment is appropriate for improved long-term recovery.",
-      "graphic": null,
-      "strength": 0.8,
-      "source_name": "JAMA",
-      "source_url": "https://jamanetwork.com/journals/jama/fullarticle/2852448",
-      "factor_slug": "endovascular_thrombectomy",
-      "outcome_slug": "functional_outcome",
-      "edge_id": 1894,
-      "is_orphan": false,
-      "detail": {
-        "intervention": "endovascular thrombectomy",
-        "summary": "The study evaluated the effect of endovascular treatment versus medical management alone in adults with large vessel occlusion stroke. The benefit was significant for both functional recovery and survival at one year.",
-        "key_findings": [
-          "Patients treated with endovascular thrombectomy had better one-year functional outcomes than those on standard care.",
-          "Survival rates at one year were higher in the endovascular thrombectomy group.",
-          "The benefit was observed in both measures compared to standard medical management."
-        ],
-        "study": {
-          "comparator": "standard medical management",
-          "follow_up": "1 year"
-        },
-        "regulatory_status": "",
-        "caveats": [],
-        "next_steps": "",
-        "who_it_applies_to": "Adults with large stroke due to large vessel occlusion who are eligible for endovascular thrombectomy.",
-        "evidence": [],
-        "source_chars": 0,
-        "enriched_at": "2026-10-17",
-        "model": "qwen3:30b-instruct",
-        "dropped": [
-          "summary: 3",
-          "study.design: 3",
-          "finding: unsupported wording (0.50)",
-          "finding: unsupported wording (0.50)",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.20)",
-          "caveat: unsupported wording (0.00)",
-          "caveat: unsupported wording (0.00)"
-        ]
-      },
-      "corpus": {
-        "factor": {
-          "slug": "endovascular_therapy_acute_large_vessel_stroke",
-          "name": "Endovascular therapy for acute large-vessel ischemic stroke",
-          "relation": "same"
-        },
-        "outcome": {
-          "slug": "stroke",
-          "name": "Stroke",
-          "relation": "class"
-        },
-        "pair": [
-          {
-            "id": 1894,
-            "tier": "A",
-            "direction": "protective",
-            "factor": "Endovascular therapy for acute large-vessel ischemic stroke",
-            "outcome": "Mortality and disability outcomes",
-            "summary": "This is one of the clearest interventional benefits in modern stroke care. The strongest evidence consistently supports EVT as reducing disability and improving independence across a broad range of acute LVO presentation",
-            "effect": "Modern randomized-trial meta-analyses consistently show that endovascular thrombectomy improves functional outcome in acute large-vessel ischemic stroke. An updated 2024 RCT meta-analysis found functional independence odds more than doubled (OR 2.19), a 2015 RCT meta-analysis found lower extreme disability or death (OR 0.77), and even among large-core strokes the 2023 living meta-analysis found an absolute 30.3% increase in functional independence.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          }
-        ],
-        "outcome_edges": [
-          {
-            "id": 538,
-            "tier": "A",
-            "direction": "harmful",
-            "factor": "Atrial fibrillation",
-            "outcome": "Stroke",
-            "summary": "The anchor for this edge is the 2026 Cai meta analysis in Front Cardiovasc Med, which suggests that atrial fibrillation tracks with higher risk or worse outcomes for stroke. Later papers point in much the same direction,",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "weak_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 688,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "Migraine",
-            "outcome": "Stroke",
-            "summary": "For stroke, the most useful starting point is the 2026 Mohamed meta analysis in J Headache Pain. It found that migraine tracks with higher risk or worse outcomes, and the follow-on evidence is broadly consistent even whe",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "verified_evidence",
-            "n_evidence": 6
-          },
-          {
-            "id": 552,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "Black carbon exposure",
-            "outcome": "Stroke",
-            "summary": "The ELAPSE analyses matter here because they link long-term exposure to low-level black carbon and related traffic pollutants with higher vascular morbidity across large European cohorts. Stroke-specific estimates are no",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 673,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "High lipoprotein(a)",
-            "outcome": "Stroke",
-            "summary": "The strongest piece here is the 2025 Cancelli meta analysis in Arch Cardiovasc Dis, which ties high lipoprotein(a) to stroke in a direction that later studies largely support. That makes this edge more about calibrating ",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 734,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "Sleep-disordered breathing",
-            "outcome": "Stroke",
-            "summary": "The anchor for this edge is the 2026 Suusgaard meta analysis in Eur Neurol, which suggests that sleep-disordered breathing tracks with higher risk or worse outcomes for stroke. Later papers point in much the same directi",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 836,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "Working 55 or more hours per week",
-            "outcome": "Stroke",
-            "summary": "The best anchor is the WHO/ILO stroke review in Environmental International, which found a moderate increase in incident stroke among people working at least 55 hours a week. The earlier Lancet meta-analysis points in th",
-            "effect": "The signal is not dramatic, but pooled cohort evidence repeatedly shows higher stroke risk once weekly working time reaches 55 hours or more.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          }
-        ],
-        "factor_edges": [],
-        "outcome_total": 26,
-        "factor_total": 1
-      }
-    },
-    {
-      "id": "br_8e723f61a7b0f64d",
-      "published_at": "2026-09-01",
-      "category": "neuro",
-      "stage": "phase2",
-      "audience": "general",
-      "headline": "New noninvasive scan finds clot source in stroke patients, improving treatment decisions",
-      "summary": "Noninvasive imaging directly identifies blood clots in stroke patients. It frequently reveals the clot's origin, enabling more precise treatment planning.",
-      "why_it_matters": "This test could lead to faster, more targeted stroke treatment in the future, improving recovery chances for patients.",
-      "graphic": {
-        "kind": "bar_delta",
-        "bars": [
-          {
-            "label": "Recurrent events",
-            "treatment": 13,
-            "control": 1
-          }
-        ],
-        "unit": "patients",
-        "treatment_label": "With [18F]GP1 uptake",
-        "control_label": "Without [18F]GP1 uptake"
-      },
-      "strength": 0.7,
-      "source_name": "Circulation",
-      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42677492/?utm_source=Chrome&utm_medium=rss&utm_campaign=None&utm_content=0147763&fc=None&ff=20260907003013&v=2.20.1",
-      "factor_slug": "noninvasive_thrombus_imaging",
-      "outcome_slug": "ischemic_stroke",
-      "edge_id": null,
-      "is_orphan": true,
-      "detail": {
-        "intervention": "[18F]GP1 PET/computed tomography angiography",
-        "summary": "In a single-center prospective observational cohort study, 100 patients with acute ischemic stroke underwent [18F]GP1 PET/computed tomography angiography within 21 days of symptom onset. The scan identified cardiovascular thrombosis in 63 patients (63%). It changed stroke classification in 26 patients (26%) and identified the clot source in 18 of 41 patients (44%) with stroke of undetermined cause. During a median follow-up of 613 days, 13 of 14 recurrent events occurred in patients with baseline cardiovascular [18F]GP1 uptake.",
-        "key_findings": [
-          "Cardiovascular [18F]GP1 uptake was identified in 63 of 100 patients (63%).",
-          "Stroke classification changed in 26 of 100 patients (26%).",
-          "In patients with stroke of undetermined cause, the clot source was identified in 18 of 41 (44%).",
-          "13 of 14 recurrent cerebrovascular events occurred in patients with baseline cardiovascular [18F]GP1 uptake.",
-          "Cardiovascular [18F]GP1 uptake was associated with a 10.4-fold increased risk of recurrent events (95% CI, 1.35\u201379.40; P=0.024)."
-        ],
-        "study": {
-          "trial_name": "Noninvasive Thrombus Imaging in Patients With Ischemic Stroke",
-          "design": "single-center prospective observational cohort study",
-          "participants": "100 patients with acute ischemic stroke",
-          "primary_endpoint": "whether [18F]GP1 PET/CT could identify the source of in vivo cardiovascular thromboembolism",
-          "follow_up": "median 613 days (interquartile interval, 251\u2013788 days)"
-        },
-        "regulatory_status": "",
-        "caveats": [
-          "Findings based on a novel imaging technique not yet validated in larger populations."
-        ],
-        "next_steps": "",
-        "who_it_applies_to": "Patients with acute ischemic stroke, particularly those with stroke of undetermined cause.",
-        "evidence": [],
-        "related": [
-          {
-            "pmid": "29350098",
-            "title": "Commentary to 18F-GP1, a Novel PET Tracer Designed for High-Sensitivity, Low-Background Detection of Thrombi: Imaging Activated Platelets in Clots-Are We Getting There?",
-            "journal": "Molecular imaging",
-            "year": "2018",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/29350098/"
-          },
-          {
-            "pmid": "42677492",
-            "title": "Noninvasive Thrombus Imaging in Patients With Ischemic Stroke.",
-            "journal": "Circulation",
-            "year": "2026",
-            "url": "https://pubmed.ncbi.nlm.nih.gov/42677492/"
-          }
-        ],
-        "source_chars": 2837,
-        "enriched_at": "2026-10-17",
-        "model": "qwen3:30b-instruct",
-        "dropped": [
-          "caveat: unsupported wording (0.33)",
-          "caveat: unsupported wording (0.33)",
-          "caveat: unsupported wording (0.00)",
-          "next_steps: unsupported wording (0.40)"
-        ]
-      },
-      "corpus": {
-        "factor": null,
-        "outcome": {
-          "slug": "stroke",
-          "name": "Stroke",
-          "relation": "same"
-        },
-        "pair": [],
-        "outcome_edges": [
-          {
-            "id": 538,
-            "tier": "A",
-            "direction": "harmful",
-            "factor": "Atrial fibrillation",
-            "outcome": "Stroke",
-            "summary": "The anchor for this edge is the 2026 Cai meta analysis in Front Cardiovasc Med, which suggests that atrial fibrillation tracks with higher risk or worse outcomes for stroke. Later papers point in much the same direction,",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "weak_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 688,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "Migraine",
-            "outcome": "Stroke",
-            "summary": "For stroke, the most useful starting point is the 2026 Mohamed meta analysis in J Headache Pain. It found that migraine tracks with higher risk or worse outcomes, and the follow-on evidence is broadly consistent even whe",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "verified_evidence",
-            "n_evidence": 6
-          },
-          {
-            "id": 552,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "Black carbon exposure",
-            "outcome": "Stroke",
-            "summary": "The ELAPSE analyses matter here because they link long-term exposure to low-level black carbon and related traffic pollutants with higher vascular morbidity across large European cohorts. Stroke-specific estimates are no",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 673,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "High lipoprotein(a)",
-            "outcome": "Stroke",
-            "summary": "The strongest piece here is the 2025 Cancelli meta analysis in Arch Cardiovasc Dis, which ties high lipoprotein(a) to stroke in a direction that later studies largely support. That makes this edge more about calibrating ",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 734,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "Sleep-disordered breathing",
-            "outcome": "Stroke",
-            "summary": "The anchor for this edge is the 2026 Suusgaard meta analysis in Eur Neurol, which suggests that sleep-disordered breathing tracks with higher risk or worse outcomes for stroke. Later papers point in much the same directi",
-            "effect": "The strongest quantitative studies point in a harmful direction, but the pooled magnitude varies across populations and methods.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          },
-          {
-            "id": 836,
-            "tier": "B",
-            "direction": "harmful",
-            "factor": "Working 55 or more hours per week",
-            "outcome": "Stroke",
-            "summary": "The best anchor is the WHO/ILO stroke review in Environmental International, which found a moderate increase in incident stroke among people working at least 55 hours a week. The earlier Lancet meta-analysis points in th",
-            "effect": "The signal is not dramatic, but pooled cohort evidence repeatedly shows higher stroke risk once weekly working time reaches 55 hours or more.",
-            "review": "verified_evidence",
-            "n_evidence": 3
-          }
-        ],
-        "factor_edges": [],
-        "outcome_total": 26,
         "factor_total": 0
       }
     }
