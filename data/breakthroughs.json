@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "comment": "Daily-refreshed feed of clinical breakthroughs, regulatory events, and guideline shifts. `audience` is 'general' (everyday-actionable, plain-English) or 'technical' (specialist-only). Public surfaces filter to general by default.",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "items": [
     {
       "id": "br_4bdb81c615715945",
@@ -1358,6 +1358,88 @@
         ],
         "factor_edges": [],
         "outcome_total": 30,
+        "factor_total": 0
+      }
+    },
+    {
+      "id": "br_07b5d8ea619e6229",
+      "published_at": "2026-12-31",
+      "category": "cardio",
+      "stage": "phase1",
+      "audience": "general",
+      "headline": "New imaging method shows blood clot activity in aortic aneurysms",
+      "summary": "A new PET/MRI scan can detect fibrin, a key clot protein, in blood clots inside abdominal aortic aneurysms. This is the first time this technique has been used in humans with this condition.",
+      "why_it_matters": "This could help doctors spot dangerous clots earlier and monitor treatment in patients with aortic aneurysms.",
+      "graphic": null,
+      "strength": 0.9,
+      "source_name": "Circulation",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43259605/",
+      "factor_slug": "fibrin_targeted_pet_probe",
+      "outcome_slug": "abdominal_aortic_aneurysm_thrombus",
+      "edge_id": null,
+      "is_orphan": true,
+      "detail": {
+        "intervention": "[64Cu]FBP8 PET/MRI scan",
+        "summary": "A new imaging technique using [64Cu]FBP8, a fibrin-targeted PET probe, was tested in six patients with abdominal aortic aneurysms (AAAs) and confirmed mural thrombus. The scan successfully detected fibrin within the blood clots inside the aneurysms in all participants. Fibrin-avid volume ranged from 14.1 to 33.0 cm\u00b3 (median 30.1 cm\u00b3), and uptake varied across the clot. The method showed that fibrin remains accessible in chronic thrombus, and fibrin-avid volume closely tracked aneurysm volume (\u03c1=0.94, P=0.017).",
+        "key_findings": [
+          "All six patients showed [64Cu]FBP8 uptake in mural thrombus (median fibrin-avid volume: 30.1 cm\u00b3, IQR 14.1\u201333.0 cm\u00b3)",
+          "Maximum standardized uptake value (SUVmax) ranged from 3.2 to 8.0",
+          "Fibrin-avid fraction of thrombus ranged from 29% to 99% in five patients and 193% in one",
+          "Median thrombus-to-blood-pool ratio was 3.64"
+        ],
+        "study": {
+          "trial_name": "Fibrin-Targeted PET/MRI of Mural Thrombus in Abdominal Aortic Aneurysm"
+        },
+        "regulatory_status": "",
+        "caveats": [
+          "Early phase (first-in-disease pilot study)"
+        ],
+        "next_steps": "Larger studies are indicated to further assess the relationship between fibrin-PET avidity and aneurysm growth.",
+        "who_it_applies_to": "Patients with abdominal aortic aneurysms and confirmed mural thrombus",
+        "evidence": [],
+        "related": [
+          {
+            "pmid": "43259605",
+            "title": "Fibrin-Targeted PET/MRI of Mural Thrombus in Abdominal Aortic Aneurysm: A First-in-Disease Pilot Study Using [64Cu]FBP8.",
+            "journal": "Circulation. Cardiovascular imaging",
+            "year": "2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/43259605/"
+          }
+        ],
+        "source_chars": 2608,
+        "enriched_at": "2027-01-01",
+        "model": "qwen3:30b-instruct",
+        "dropped": [
+          "study.design: unsupported wording (0.50)",
+          "finding: unsupported wording (0.40)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.00)",
+          "caveat: unsupported wording (0.33)"
+        ]
+      },
+      "corpus": {
+        "factor": null,
+        "outcome": {
+          "slug": "aortic_aneurysm_risk",
+          "name": "Aortic aneurysm risk",
+          "relation": "same"
+        },
+        "pair": [],
+        "outcome_edges": [
+          {
+            "id": 1588,
+            "tier": "C",
+            "direction": "harmful",
+            "factor": "Systemic fluoroquinolone antibiotics",
+            "outcome": "Aortic aneurysm risk",
+            "summary": "The most boring reading is that this is still a warning signal rather than a settled class harm. Pooled observational studies continue to find an association, but two very large active-comparator analyses weaken the clai",
+            "effect": "Older pooled observational syntheses reported short-term risk elevations after fluoroquinolone exposure, including RR 3.40 within 30 days in a 2026 meta-analysis, but the most rigorous modern active-comparator cohorts attenuate the estimate toward no excess risk.",
+            "review": "verified_evidence",
+            "n_evidence": 3
+          }
+        ],
+        "factor_edges": [],
+        "outcome_total": 1,
         "factor_total": 0
       }
     },
